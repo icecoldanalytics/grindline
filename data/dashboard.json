@@ -1,186 +1,128 @@
 {
-  "date": "2026-11-29",
-  "date_label": "November 29, 2026",
-  "yesterday_label": "November 28",
-  "n_games": 2,
-  "n_rest_edge": 0,
+  "date": "2026-11-30",
+  "date_label": "November 30, 2026",
+  "yesterday_label": "November 29",
+  "n_games": 6,
+  "n_rest_edge": 1,
   "games_tonight": [
     {
-      "away": "MIN",
-      "home": "CHI",
-      "away_city": "Minnesota",
-      "away_name": "Wild",
-      "home_city": "Chicago",
-      "home_name": "Blackhawks",
-      "time_et": "2:00 PM ET",
-      "time_mt": "1:00 PM MT",
-      "signal": "none",
-      "away_b2b": false,
-      "home_b2b": false,
-      "home_rest": 2,
-      "away_ml": "-258",
-      "home_ml": "+210"
-    },
-    {
-      "away": "VAN",
-      "home": "BOS",
-      "away_city": "Vancouver",
-      "away_name": "Canucks",
-      "home_city": "Boston",
-      "home_name": "Bruins",
-      "time_et": "5:00 PM ET",
-      "time_mt": "4:00 PM MT",
-      "signal": "none",
-      "away_b2b": false,
-      "home_b2b": false,
-      "home_rest": 2,
-      "away_ml": "+240",
-      "home_ml": "-298"
-    }
-  ],
-  "last_night": [
-    {
-      "away": "MTL",
-      "home": "VGK",
-      "away_score": 2,
-      "home_score": 6,
-      "signal": "none",
-      "result": "none",
-      "note": "No signal \u00b7 Neither team on B2B",
-      "fade_won": true
-    },
-    {
-      "away": "TBL",
-      "home": "FLA",
-      "away_score": 2,
-      "home_score": 1,
-      "signal": "cancel",
-      "result": "cancel",
-      "note": "Both teams on B2B \u2014 signal cancelled",
-      "fade_won": false
-    },
-    {
-      "away": "NSH",
-      "home": "DET",
-      "away_score": 3,
-      "home_score": 2,
-      "signal": "cancel",
-      "result": "cancel",
-      "note": "Both teams on B2B \u2014 signal cancelled",
-      "fade_won": false
-    },
-    {
-      "away": "WPG",
-      "home": "NJD",
-      "away_score": 1,
-      "home_score": 2,
-      "signal": "cancel",
-      "result": "cancel",
-      "note": "Both teams on B2B \u2014 signal cancelled",
-      "fade_won": true
-    },
-    {
-      "away": "CGY",
-      "home": "NYR",
-      "away_score": 0,
-      "home_score": 1,
-      "signal": "cancel",
-      "result": "cancel",
-      "note": "Both teams on B2B \u2014 signal cancelled",
-      "fade_won": true
-    },
-    {
-      "away": "TOR",
-      "home": "PIT",
-      "away_score": 2,
-      "home_score": 3,
-      "signal": "cancel",
-      "result": "cancel",
-      "note": "Both teams on B2B \u2014 signal cancelled",
-      "fade_won": true
-    },
-    {
-      "away": "OTT",
-      "home": "CAR",
-      "away_score": 2,
-      "home_score": 3,
-      "signal": "none",
-      "result": "none",
-      "note": "No signal \u00b7 Neither team on B2B",
-      "fade_won": true
-    },
-    {
-      "away": "WSH",
-      "home": "STL",
-      "away_score": 4,
-      "home_score": 1,
-      "signal": "cancel",
-      "result": "cancel",
-      "note": "Both teams on B2B \u2014 signal cancelled",
-      "fade_won": false
-    },
-    {
-      "away": "NYI",
-      "home": "PHI",
-      "away_score": 2,
-      "home_score": 1,
-      "signal": "cancel",
-      "result": "cancel",
-      "note": "Both teams on B2B \u2014 signal cancelled",
-      "fade_won": false
-    },
-    {
-      "away": "UTA",
-      "home": "DAL",
-      "away_score": 4,
-      "home_score": 7,
-      "signal": "cancel",
-      "result": "cancel",
-      "note": "Both teams on B2B \u2014 signal cancelled",
-      "fade_won": true
-    },
-    {
-      "away": "SJS",
-      "home": "COL",
-      "away_score": 3,
-      "home_score": 6,
-      "signal": "cancel",
-      "result": "cancel",
-      "note": "Both teams on B2B \u2014 signal cancelled",
-      "fade_won": true
-    },
-    {
-      "away": "ANA",
-      "home": "LAK",
-      "away_score": 4,
-      "home_score": 5,
-      "signal": "cancel",
-      "result": "cancel",
-      "note": "Both teams on B2B \u2014 signal cancelled",
-      "fade_won": true
-    },
-    {
-      "away": "EDM",
-      "home": "SEA",
-      "away_score": 3,
-      "home_score": 2,
-      "signal": "cancel",
-      "result": "cancel",
-      "note": "Both teams on B2B \u2014 signal cancelled",
-      "fade_won": false
-    }
-  ],
-  "lookahead": [
-    {
-      "date": "2026-11-30",
-      "date_label": "Monday, November 30",
       "away": "CHI",
       "home": "WPG",
+      "away_city": "Chicago",
+      "away_name": "Blackhawks",
+      "home_city": "Winnipeg",
+      "home_name": "Jets",
+      "time_et": "7:30 PM ET",
+      "time_mt": "6:30 PM MT",
       "signal": "rest_edge",
       "away_b2b": true,
       "home_b2b": false,
       "home_rest": 2,
-      "time_et": "7:30 PM ET"
+      "away_ml": "+225",
+      "home_ml": "-280"
+    },
+    {
+      "away": "OTT",
+      "home": "NSH",
+      "away_city": "Ottawa",
+      "away_name": "Senators",
+      "home_city": "Nashville",
+      "home_name": "Predators",
+      "time_et": "1:00 PM ET",
+      "time_mt": "12:00 PM MT",
+      "signal": "none",
+      "away_b2b": false,
+      "home_b2b": false,
+      "home_rest": 2,
+      "away_ml": "-138",
+      "home_ml": "+115"
+    },
+    {
+      "away": "CAR",
+      "home": "NYR",
+      "away_city": "Carolina",
+      "away_name": "Hurricanes",
+      "home_city": "New York",
+      "home_name": "Rangers",
+      "time_et": "7:00 PM ET",
+      "time_mt": "6:00 PM MT",
+      "signal": "none",
+      "away_b2b": false,
+      "home_b2b": false,
+      "home_rest": 2,
+      "away_ml": "-200",
+      "home_ml": "+164"
+    },
+    {
+      "away": "CBJ",
+      "home": "PIT",
+      "away_city": "Columbus",
+      "away_name": "Blue Jackets",
+      "home_city": "Pittsburgh",
+      "home_name": "Penguins",
+      "time_et": "7:00 PM ET",
+      "time_mt": "6:00 PM MT",
+      "signal": "none",
+      "away_b2b": false,
+      "home_b2b": false,
+      "home_rest": 2,
+      "away_ml": "-102",
+      "home_ml": "-118"
+    },
+    {
+      "away": "PHI",
+      "home": "TOR",
+      "away_city": "Philadelphia",
+      "away_name": "Flyers",
+      "home_city": "Toronto",
+      "home_name": "Maple Leafs",
+      "time_et": "7:30 PM ET",
+      "time_mt": "6:30 PM MT",
+      "signal": "none",
+      "away_b2b": false,
+      "home_b2b": false,
+      "home_rest": 2,
+      "away_ml": "+112",
+      "home_ml": "-134"
+    },
+    {
+      "away": "MTL",
+      "home": "UTA",
+      "away_city": "Montr\u00e9al",
+      "away_name": "Canadiens",
+      "home_city": "Utah",
+      "home_name": "Mammoth",
+      "time_et": "9:30 PM ET",
+      "time_mt": "8:30 PM MT",
+      "signal": "none",
+      "away_b2b": false,
+      "home_b2b": false,
+      "home_rest": 2,
+      "away_ml": null,
+      "home_ml": null
     }
-  ]
+  ],
+  "last_night": [
+    {
+      "away": "MIN",
+      "home": "CHI",
+      "away_score": 2,
+      "home_score": 3,
+      "signal": "none",
+      "result": "none",
+      "note": "No signal \u00b7 Neither team on B2B",
+      "fade_won": true
+    },
+    {
+      "away": "VAN",
+      "home": "BOS",
+      "away_score": 3,
+      "home_score": 4,
+      "signal": "none",
+      "result": "none",
+      "note": "No signal \u00b7 Neither team on B2B",
+      "fade_won": true
+    }
+  ],
+  "lookahead": []
 }
