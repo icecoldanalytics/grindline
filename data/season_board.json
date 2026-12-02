@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-01",
-  "date_label": "Tuesday, December 1, 2026",
+  "date": "2026-12-02",
+  "date_label": "Wednesday, December 2, 2026",
   "week_start": "2026-11-30",
-  "generated": "2026-12-01 06:20 AM MT",
+  "generated": "2026-12-02 06:20 AM MT",
   "weekly_workload": {
     "teams": [
       {
@@ -187,1000 +187,334 @@
   },
   "games": [
     {
-      "away": "CGY",
-      "home": "DET",
-      "away_full": "Calgary Flames",
-      "home_full": "Detroit Red Wings",
-      "start_time_utc": "2026-12-02T00:00:00Z",
-      "away_games_this_week": 3,
-      "home_games_this_week": 3,
-      "away_rest_days": 3,
-      "home_rest_days": 3,
-      "away_b2b": false,
-      "home_b2b": false,
-      "away_goalie": {
-        "goalie": "D. Wolf",
-        "date": "2026-11-28",
-        "sv_pct": 0.884,
-        "gaa": 3.27,
-        "stat_season": "current"
-      },
-      "home_goalie": {
-        "goalie": "J. Gibson",
-        "date": "2026-11-28",
-        "sv_pct": 0.869,
-        "gaa": 3.27,
-        "stat_season": "current"
-      },
-      "away_usage_leaders": [
-        {
-          "player": "Kevin Bahl",
-          "position": "D",
-          "games_played": 16,
-          "toi_per_game": 21.9,
-          "shots_per_game": 0.75,
-          "stat_season": "current"
-        },
-        {
-          "player": "Simon Nemec",
-          "position": "D",
-          "games_played": 28,
-          "toi_per_game": 21.0,
-          "shots_per_game": 1.54,
-          "stat_season": "current"
-        },
-        {
-          "player": "Zach Whitecloud",
-          "position": "D",
-          "games_played": 28,
-          "toi_per_game": 21.0,
-          "shots_per_game": 0.89,
-          "stat_season": "current"
-        },
-        {
-          "player": "Joel Farabee",
-          "position": "L",
-          "games_played": 28,
-          "toi_per_game": 19.2,
-          "shots_per_game": 2.64,
-          "stat_season": "current"
-        },
-        {
-          "player": "Jake Middleton",
-          "position": "D",
-          "games_played": 28,
-          "toi_per_game": 19.2,
-          "shots_per_game": 1.07,
-          "stat_season": "current"
-        }
-      ],
-      "home_usage_leaders": [
-        {
-          "player": "Moritz Seider",
-          "position": "D",
-          "games_played": 26,
-          "toi_per_game": 25.9,
-          "shots_per_game": 1.73,
-          "stat_season": "current"
-        },
-        {
-          "player": "Justin Faulk",
-          "position": "D",
-          "games_played": 26,
-          "toi_per_game": 21.0,
-          "shots_per_game": 1.46,
-          "stat_season": "current"
-        },
-        {
-          "player": "Ben Chiarot",
-          "position": "D",
-          "games_played": 26,
-          "toi_per_game": 20.8,
-          "shots_per_game": 1.0,
-          "stat_season": "current"
-        },
-        {
-          "player": "Alex DeBrincat",
-          "position": "R",
-          "games_played": 26,
-          "toi_per_game": 19.6,
-          "shots_per_game": 3.42,
-          "stat_season": "current"
-        },
-        {
-          "player": "Lucas Raymond",
-          "position": "L",
-          "games_played": 26,
-          "toi_per_game": 19.6,
-          "shots_per_game": 2.65,
-          "stat_season": "current"
-        }
-      ]
-    },
-    {
-      "away": "FLA",
-      "home": "NYI",
-      "away_full": "Florida Panthers",
-      "home_full": "New York Islanders",
-      "start_time_utc": "2026-12-02T00:00:00Z",
-      "away_games_this_week": 3,
-      "home_games_this_week": 3,
-      "away_rest_days": 3,
-      "home_rest_days": 3,
-      "away_b2b": false,
-      "home_b2b": false,
-      "away_goalie": {
-        "goalie": "A. Schmid",
-        "date": "2026-11-28",
-        "sv_pct": 0.887,
-        "gaa": 2.91,
-        "stat_season": "current"
-      },
-      "home_goalie": {
-        "goalie": "I. Sorokin",
-        "date": "2026-11-28",
-        "sv_pct": 0.919,
-        "gaa": 2.32,
-        "stat_season": "current"
-      },
-      "away_usage_leaders": [
-        {
-          "player": "Seth Jones",
-          "position": "D",
-          "games_played": 27,
-          "toi_per_game": 24.4,
-          "shots_per_game": 2.19,
-          "stat_season": "current"
-        },
-        {
-          "player": "Aaron Ekblad",
-          "position": "D",
-          "games_played": 25,
-          "toi_per_game": 21.3,
-          "shots_per_game": 1.36,
-          "stat_season": "current"
-        },
-        {
-          "player": "Gustav Forsling",
-          "position": "D",
-          "games_played": 26,
-          "toi_per_game": 21.2,
-          "shots_per_game": 1.46,
-          "stat_season": "current"
-        },
-        {
-          "player": "Sam Reinhart",
-          "position": "C",
-          "games_played": 27,
-          "toi_per_game": 20.1,
-          "shots_per_game": 2.96,
-          "stat_season": "current"
-        },
-        {
-          "player": "Niko Mikkola",
-          "position": "D",
-          "games_played": 27,
-          "toi_per_game": 19.6,
-          "shots_per_game": 1.26,
-          "stat_season": "current"
-        }
-      ],
-      "home_usage_leaders": [
-        {
-          "player": "Matthew Schaefer",
-          "position": "D",
-          "games_played": 26,
-          "toi_per_game": 26.8,
-          "shots_per_game": 3.42,
-          "stat_season": "current"
-        },
-        {
-          "player": "Bo Horvat",
-          "position": "C",
-          "games_played": 26,
-          "toi_per_game": 21.0,
-          "shots_per_game": 3.0,
-          "stat_season": "current"
-        },
-        {
-          "player": "Logan Stanley",
-          "position": "D",
-          "games_played": 24,
-          "toi_per_game": 20.9,
-          "shots_per_game": 0.79,
-          "stat_season": "current"
-        },
-        {
-          "player": "Adam Pelech",
-          "position": "D",
-          "games_played": 26,
-          "toi_per_game": 20.2,
-          "shots_per_game": 1.23,
-          "stat_season": "current"
-        },
-        {
-          "player": "Mathew Barzal",
-          "position": "C",
-          "games_played": 8,
-          "toi_per_game": 18.2,
-          "shots_per_game": 2.62,
-          "stat_season": "current"
-        }
-      ]
-    },
-    {
-      "away": "VAN",
-      "home": "WSH",
-      "away_full": "Vancouver Canucks",
-      "home_full": "Washington Capitals",
-      "start_time_utc": "2026-12-02T00:00:00Z",
-      "away_games_this_week": 3,
-      "home_games_this_week": 3,
-      "away_rest_days": 2,
-      "home_rest_days": 3,
-      "away_b2b": false,
-      "home_b2b": false,
-      "away_goalie": {
-        "goalie": "L. Meril\u00e4inen",
-        "date": "2026-11-29",
-        "sv_pct": 0.884,
-        "gaa": 3.61,
-        "stat_season": "current"
-      },
-      "home_goalie": {
-        "goalie": "C. Stevenson",
-        "date": "2026-11-28",
-        "sv_pct": 0.938,
-        "gaa": 1.0,
-        "stat_season": "current"
-      },
-      "away_usage_leaders": [
-        {
-          "player": "Filip Hronek",
-          "position": "D",
-          "games_played": 29,
-          "toi_per_game": 27.1,
-          "shots_per_game": 1.52,
-          "stat_season": "current"
-        },
-        {
-          "player": "Zeev Buium",
-          "position": "D",
-          "games_played": 29,
-          "toi_per_game": 22.1,
-          "shots_per_game": 0.9,
-          "stat_season": "current"
-        },
-        {
-          "player": "Elias Pettersson",
-          "position": "C",
-          "games_played": 24,
-          "toi_per_game": 20.7,
-          "shots_per_game": 1.25,
-          "stat_season": "current"
-        },
-        {
-          "player": "Tom Willander",
-          "position": "D",
-          "games_played": 25,
-          "toi_per_game": 20.0,
-          "shots_per_game": 0.88,
-          "stat_season": "current"
-        },
-        {
-          "player": "Brock Boeser",
-          "position": "R",
-          "games_played": 29,
-          "toi_per_game": 19.7,
-          "shots_per_game": 1.69,
-          "stat_season": "current"
-        }
-      ],
-      "home_usage_leaders": [
-        {
-          "player": "Jakob Chychrun",
-          "position": "D",
-          "games_played": 24,
-          "toi_per_game": 23.4,
-          "shots_per_game": 3.0,
-          "stat_season": "current"
-        },
-        {
-          "player": "Matt Roy",
-          "position": "D",
-          "games_played": 18,
-          "toi_per_game": 21.7,
-          "shots_per_game": 1.44,
-          "stat_season": "current"
-        },
-        {
-          "player": "Martin Feh\u00e9rv\u00e1ry",
-          "position": "D",
-          "games_played": 24,
-          "toi_per_game": 21.0,
-          "shots_per_game": 0.5,
-          "stat_season": "current"
-        },
-        {
-          "player": "Cole Hutson",
-          "position": "D",
-          "games_played": 24,
-          "toi_per_game": 19.6,
-          "shots_per_game": 2.38,
-          "stat_season": "current"
-        },
-        {
-          "player": "Alex Tuch",
-          "position": "R",
-          "games_played": 24,
-          "toi_per_game": 19.2,
-          "shots_per_game": 2.5,
-          "stat_season": "current"
-        }
-      ]
-    },
-    {
-      "away": "SJS",
-      "home": "NJD",
-      "away_full": "San Jose Sharks",
-      "home_full": "New Jersey Devils",
-      "start_time_utc": "2026-12-02T00:30:00Z",
-      "away_games_this_week": 4,
-      "home_games_this_week": 3,
-      "away_rest_days": 3,
-      "home_rest_days": 3,
-      "away_b2b": false,
-      "home_b2b": false,
-      "away_goalie": {
-        "goalie": "A. Nedeljkovic",
-        "date": "2026-11-28",
-        "sv_pct": 0.883,
-        "gaa": 3.6,
-        "stat_season": "current"
-      },
-      "home_goalie": {
-        "goalie": "C. Hellebuyck",
-        "date": "2026-11-28",
-        "sv_pct": 0.907,
-        "gaa": 2.48,
-        "stat_season": "current"
-      },
-      "away_usage_leaders": [
-        {
-          "player": "Macklin Celebrini",
-          "position": "C",
-          "games_played": 27,
-          "toi_per_game": 22.6,
-          "shots_per_game": 4.04,
-          "stat_season": "current"
-        },
-        {
-          "player": "Jacob Trouba",
-          "position": "D",
-          "games_played": 25,
-          "toi_per_game": 22.1,
-          "shots_per_game": 1.64,
-          "stat_season": "current"
-        },
-        {
-          "player": "Darnell Nurse",
-          "position": "D",
-          "games_played": 28,
-          "toi_per_game": 21.5,
-          "shots_per_game": 1.61,
-          "stat_season": "current"
-        },
-        {
-          "player": "Alexander Wennberg",
-          "position": "C",
-          "games_played": 17,
-          "toi_per_game": 19.8,
-          "shots_per_game": 1.59,
-          "stat_season": "current"
-        },
-        {
-          "player": "Michael Kesselring",
-          "position": "D",
-          "games_played": 28,
-          "toi_per_game": 19.0,
-          "shots_per_game": 1.36,
-          "stat_season": "current"
-        }
-      ],
-      "home_usage_leaders": [
-        {
-          "player": "Luke Hughes",
-          "position": "D",
-          "games_played": 27,
-          "toi_per_game": 24.6,
-          "shots_per_game": 2.19,
-          "stat_season": "current"
-        },
-        {
-          "player": "Brett Pesce",
-          "position": "D",
-          "games_played": 25,
-          "toi_per_game": 21.4,
-          "shots_per_game": 0.92,
-          "stat_season": "current"
-        },
-        {
-          "player": "Jack Hughes",
-          "position": "C",
-          "games_played": 27,
-          "toi_per_game": 20.8,
-          "shots_per_game": 3.78,
-          "stat_season": "current"
-        },
-        {
-          "player": "Dougie Hamilton",
-          "position": "D",
-          "games_played": 27,
-          "toi_per_game": 20.8,
-          "shots_per_game": 2.78,
-          "stat_season": "current"
-        },
-        {
-          "player": "Jonas Siegenthaler",
-          "position": "D",
-          "games_played": 27,
-          "toi_per_game": 19.7,
-          "shots_per_game": 0.78,
-          "stat_season": "current"
-        }
-      ]
-    },
-    {
-      "away": "COL",
-      "home": "BOS",
-      "away_full": "Colorado Avalanche",
-      "home_full": "Boston Bruins",
-      "start_time_utc": "2026-12-02T01:00:00Z",
-      "away_games_this_week": 3,
-      "home_games_this_week": 2,
-      "away_rest_days": 3,
+      "away": "TBL",
+      "home": "MTL",
+      "away_full": "Tampa Bay Lightning",
+      "home_full": "Montr\u00e9al Canadiens",
+      "start_time_utc": "2026-12-03T00:30:00Z",
+      "away_games_this_week": 2,
+      "home_games_this_week": 4,
+      "away_rest_days": 4,
       "home_rest_days": 2,
       "away_b2b": false,
       "home_b2b": false,
       "away_goalie": {
-        "goalie": "S. Wedgewood",
+        "goalie": "A. Vasilevskiy",
         "date": "2026-11-28",
-        "sv_pct": 0.885,
-        "gaa": 3.33,
+        "sv_pct": 0.899,
+        "gaa": 2.48,
         "stat_season": "current"
       },
       "home_goalie": {
-        "goalie": "M. DiPietro",
-        "date": "2026-11-29",
-        "sv_pct": 0.917,
-        "gaa": 2.25,
+        "goalie": "J. Fowler",
+        "date": "2026-11-30",
+        "sv_pct": 0.913,
+        "gaa": 2.44,
         "stat_season": "current"
       },
       "away_usage_leaders": [
         {
-          "player": "Cale Makar",
-          "position": "D",
+          "player": "Jake Guentzel",
+          "position": "C",
+          "games_played": 26,
+          "toi_per_game": 21.1,
+          "shots_per_game": 2.58,
+          "stat_season": "current"
+        },
+        {
+          "player": "Nikita Kucherov",
+          "position": "R",
+          "games_played": 26,
+          "toi_per_game": 20.6,
+          "shots_per_game": 2.92,
+          "stat_season": "current"
+        },
+        {
+          "player": "Brandon Hagel",
+          "position": "L",
           "games_played": 22,
-          "toi_per_game": 22.8,
-          "shots_per_game": 2.73,
+          "toi_per_game": 20.5,
+          "shots_per_game": 3.82,
           "stat_season": "current"
         },
         {
-          "player": "Devon Toews",
+          "player": "John Carlson",
           "position": "D",
           "games_played": 26,
-          "toi_per_game": 22.3,
-          "shots_per_game": 1.85,
+          "toi_per_game": 19.7,
+          "shots_per_game": 2.35,
           "stat_season": "current"
         },
         {
-          "player": "Nathan MacKinnon",
-          "position": "C",
-          "games_played": 20,
-          "toi_per_game": 20.2,
-          "shots_per_game": 3.55,
-          "stat_season": "current"
-        },
-        {
-          "player": "Martin Necas",
-          "position": "C",
-          "games_played": 24,
-          "toi_per_game": 19.6,
-          "shots_per_game": 2.25,
-          "stat_season": "current"
-        },
-        {
-          "player": "Brett Kulak",
+          "player": "J.J. Moser",
           "position": "D",
           "games_played": 26,
-          "toi_per_game": 19.0,
+          "toi_per_game": 18.8,
           "shots_per_game": 1.04,
           "stat_season": "current"
         }
       ],
       "home_usage_leaders": [
         {
-          "player": "Charlie McAvoy",
+          "player": "Lane Hutson",
           "position": "D",
-          "games_played": 20,
-          "toi_per_game": 24.5,
-          "shots_per_game": 1.55,
-          "stat_season": "current"
-        },
-        {
-          "player": "Hampus Lindholm",
-          "position": "D",
-          "games_played": 26,
-          "toi_per_game": 20.6,
-          "shots_per_game": 1.27,
-          "stat_season": "current"
-        },
-        {
-          "player": "Nikita Zadorov",
-          "position": "D",
-          "games_played": 25,
-          "toi_per_game": 19.7,
-          "shots_per_game": 1.0,
-          "stat_season": "current"
-        },
-        {
-          "player": "David Pastrnak",
-          "position": "R",
-          "games_played": 25,
-          "toi_per_game": 19.5,
-          "shots_per_game": 3.52,
-          "stat_season": "current"
-        },
-        {
-          "player": "Pavel Zacha",
-          "position": "C",
-          "games_played": 25,
-          "toi_per_game": 19.3,
-          "shots_per_game": 1.76,
-          "stat_season": "current"
-        }
-      ]
-    },
-    {
-      "away": "BUF",
-      "home": "EDM",
-      "away_full": "Buffalo Sabres",
-      "home_full": "Edmonton Oilers",
-      "start_time_utc": "2026-12-02T01:00:00Z",
-      "away_games_this_week": 4,
-      "home_games_this_week": 3,
-      "away_rest_days": 4,
-      "home_rest_days": 3,
-      "away_b2b": false,
-      "home_b2b": false,
-      "away_goalie": {
-        "goalie": "U. Luukkonen",
-        "date": "2026-11-27",
-        "sv_pct": 0.878,
-        "gaa": 3.38,
-        "stat_season": "current"
-      },
-      "home_goalie": {
-        "goalie": "D. Levi",
-        "date": "2026-11-28",
-        "sv_pct": 0.893,
-        "gaa": 2.87,
-        "stat_season": "current"
-      },
-      "away_usage_leaders": [
-        {
-          "player": "Owen Power",
-          "position": "D",
-          "games_played": 26,
-          "toi_per_game": 25.1,
-          "shots_per_game": 1.19,
-          "stat_season": "current"
-        },
-        {
-          "player": "Rasmus Dahlin",
-          "position": "D",
-          "games_played": 23,
-          "toi_per_game": 24.6,
-          "shots_per_game": 2.61,
-          "stat_season": "current"
-        },
-        {
-          "player": "Mattias Samuelsson",
-          "position": "D",
-          "games_played": 26,
-          "toi_per_game": 23.3,
-          "shots_per_game": 1.46,
-          "stat_season": "current"
-        },
-        {
-          "player": "Zach Benson",
-          "position": "L",
-          "games_played": 25,
-          "toi_per_game": 20.3,
-          "shots_per_game": 2.44,
-          "stat_season": "current"
-        },
-        {
-          "player": "Tage Thompson",
-          "position": "C",
-          "games_played": 26,
-          "toi_per_game": 19.7,
-          "shots_per_game": 3.77,
-          "stat_season": "current"
-        }
-      ],
-      "home_usage_leaders": [
-        {
-          "player": "Evan Bouchard",
-          "position": "D",
-          "games_played": 29,
-          "toi_per_game": 25.7,
-          "shots_per_game": 2.55,
-          "stat_season": "current"
-        },
-        {
-          "player": "Connor McDavid",
-          "position": "C",
-          "games_played": 29,
-          "toi_per_game": 23.8,
-          "shots_per_game": 2.62,
-          "stat_season": "current"
-        },
-        {
-          "player": "Ryan Shea",
-          "position": "D",
-          "games_played": 29,
-          "toi_per_game": 22.9,
-          "shots_per_game": 0.9,
-          "stat_season": "current"
-        },
-        {
-          "player": "Leon Draisaitl",
-          "position": "C",
-          "games_played": 29,
-          "toi_per_game": 22.3,
-          "shots_per_game": 3.62,
-          "stat_season": "current"
-        },
-        {
-          "player": "Mattias Ekholm",
-          "position": "D",
-          "games_played": 27,
-          "toi_per_game": 20.8,
-          "shots_per_game": 1.22,
-          "stat_season": "current"
-        }
-      ]
-    },
-    {
-      "away": "DAL",
-      "home": "SEA",
-      "away_full": "Dallas Stars",
-      "home_full": "Seattle Kraken",
-      "start_time_utc": "2026-12-02T02:40:00Z",
-      "away_games_this_week": 3,
-      "home_games_this_week": 4,
-      "away_rest_days": 3,
-      "home_rest_days": 3,
-      "away_b2b": false,
-      "home_b2b": false,
-      "away_goalie": {
-        "goalie": "J. Oettinger",
-        "date": "2026-11-28",
-        "sv_pct": 0.91,
-        "gaa": 2.17,
-        "stat_season": "current"
-      },
-      "home_goalie": {
-        "goalie": "J. Daccord",
-        "date": "2026-11-28",
-        "sv_pct": 0.882,
-        "gaa": 3.52,
-        "stat_season": "current"
-      },
-      "away_usage_leaders": [
-        {
-          "player": "Miro Heiskanen",
-          "position": "D",
-          "games_played": 21,
-          "toi_per_game": 25.5,
-          "shots_per_game": 1.76,
-          "stat_season": "current"
-        },
-        {
-          "player": "Thomas Harley",
-          "position": "D",
-          "games_played": 26,
+          "games_played": 28,
           "toi_per_game": 25.4,
-          "shots_per_game": 1.88,
+          "shots_per_game": 2.14,
           "stat_season": "current"
         },
         {
-          "player": "Esa Lindell",
+          "player": "Mike Matheson",
           "position": "D",
-          "games_played": 21,
-          "toi_per_game": 23.2,
-          "shots_per_game": 1.0,
+          "games_played": 9,
+          "toi_per_game": 23.5,
+          "shots_per_game": 1.78,
           "stat_season": "current"
         },
         {
-          "player": "Mikko Rantanen",
-          "position": "R",
-          "games_played": 26,
-          "toi_per_game": 20.2,
-          "shots_per_game": 2.0,
-          "stat_season": "current"
-        },
-        {
-          "player": "Jason Robertson",
-          "position": "L",
-          "games_played": 26,
-          "toi_per_game": 19.9,
-          "shots_per_game": 3.27,
-          "stat_season": "current"
-        }
-      ],
-      "home_usage_leaders": [
-        {
-          "player": "Brandon Montour",
+          "player": "Kaiden Guhle",
           "position": "D",
-          "games_played": 23,
-          "toi_per_game": 24.4,
-          "shots_per_game": 1.91,
-          "stat_season": "current"
-        },
-        {
-          "player": "Vince Dunn",
-          "position": "D",
-          "games_played": 24,
-          "toi_per_game": 22.7,
-          "shots_per_game": 2.08,
-          "stat_season": "current"
-        },
-        {
-          "player": "Ryker Evans",
-          "position": "D",
-          "games_played": 24,
-          "toi_per_game": 22.5,
-          "shots_per_game": 0.83,
-          "stat_season": "current"
-        },
-        {
-          "player": "Adam Larsson",
-          "position": "D",
-          "games_played": 24,
-          "toi_per_game": 20.9,
-          "shots_per_game": 0.96,
-          "stat_season": "current"
-        },
-        {
-          "player": "Matty Beniers",
-          "position": "C",
-          "games_played": 24,
-          "toi_per_game": 18.3,
-          "shots_per_game": 1.83,
-          "stat_season": "current"
-        }
-      ]
-    },
-    {
-      "away": "MIN",
-      "home": "ANA",
-      "away_full": "Minnesota Wild",
-      "home_full": "Anaheim Ducks",
-      "start_time_utc": "2026-12-02T03:00:00Z",
-      "away_games_this_week": 3,
-      "home_games_this_week": 3,
-      "away_rest_days": 2,
-      "home_rest_days": 3,
-      "away_b2b": false,
-      "home_b2b": false,
-      "away_goalie": {
-        "goalie": "F. Gustavsson",
-        "date": "2026-11-29",
-        "sv_pct": 0.891,
-        "gaa": 2.54,
-        "stat_season": "current"
-      },
-      "home_goalie": {
-        "goalie": "L. Dostal",
-        "date": "2026-11-28",
-        "sv_pct": 0.856,
-        "gaa": 3.97,
-        "stat_season": "current"
-      },
-      "away_usage_leaders": [
-        {
-          "player": "Quinn Hughes",
-          "position": "D",
-          "games_played": 24,
-          "toi_per_game": 27.8,
-          "shots_per_game": 2.62,
-          "stat_season": "current"
-        },
-        {
-          "player": "Brock Faber",
-          "position": "D",
-          "games_played": 8,
-          "toi_per_game": 26.3,
-          "shots_per_game": 1.75,
-          "stat_season": "current"
-        },
-        {
-          "player": "Jonas Brodin",
-          "position": "D",
-          "games_played": 29,
-          "toi_per_game": 22.6,
+          "games_played": 22,
+          "toi_per_game": 21.7,
           "shots_per_game": 1.14,
           "stat_season": "current"
         },
         {
-          "player": "Kirill Kaprizov",
-          "position": "L",
-          "games_played": 29,
-          "toi_per_game": 21.6,
-          "shots_per_game": 2.79,
-          "stat_season": "current"
-        },
-        {
-          "player": "Matt Boldy",
-          "position": "L",
-          "games_played": 29,
-          "toi_per_game": 21.5,
-          "shots_per_game": 3.79,
-          "stat_season": "current"
-        }
-      ],
-      "home_usage_leaders": [
-        {
-          "player": "Jackson LaCombe",
+          "player": "Noah Dobson",
           "position": "D",
           "games_played": 28,
-          "toi_per_game": 26.4,
-          "shots_per_game": 0.89,
+          "toi_per_game": 21.2,
+          "shots_per_game": 2.0,
           "stat_season": "current"
         },
         {
-          "player": "Mikael Granlund",
-          "position": "C",
-          "games_played": 27,
-          "toi_per_game": 20.7,
-          "shots_per_game": 2.07,
-          "stat_season": "current"
-        },
-        {
-          "player": "Tristan Luneau",
+          "player": "Alexandre Carrier",
           "position": "D",
           "games_played": 28,
           "toi_per_game": 20.6,
-          "shots_per_game": 1.54,
-          "stat_season": "current"
-        },
-        {
-          "player": "Beckett Sennecke",
-          "position": "R",
-          "games_played": 24,
-          "toi_per_game": 20.3,
-          "shots_per_game": 2.38,
-          "stat_season": "current"
-        },
-        {
-          "player": "Leo Carlsson",
-          "position": "C",
-          "games_played": 24,
-          "toi_per_game": 19.8,
-          "shots_per_game": 1.71,
+          "shots_per_game": 0.64,
           "stat_season": "current"
         }
       ]
     },
     {
-      "away": "VGK",
-      "home": "LAK",
-      "away_full": "Vegas Golden Knights",
-      "home_full": "Los Angeles Kings",
-      "start_time_utc": "2026-12-02T03:00:00Z",
-      "away_games_this_week": 3,
+      "away": "PIT",
+      "home": "STL",
+      "away_full": "Pittsburgh Penguins",
+      "home_full": "St. Louis Blues",
+      "start_time_utc": "2026-12-03T01:00:00Z",
+      "away_games_this_week": 4,
       "home_games_this_week": 3,
-      "away_rest_days": 3,
-      "home_rest_days": 3,
+      "away_rest_days": 2,
+      "home_rest_days": 4,
       "away_b2b": false,
       "home_b2b": false,
       "away_goalie": {
-        "goalie": "A. Hill",
-        "date": "2026-11-28",
-        "sv_pct": 0.9,
-        "gaa": 2.56,
+        "goalie": "S. Murashov",
+        "date": "2026-11-30",
+        "sv_pct": 0.887,
+        "gaa": 3.38,
         "stat_season": "current"
       },
       "home_goalie": {
-        "goalie": "A. Forsberg",
+        "goalie": "J. Binnington",
         "date": "2026-11-28",
-        "sv_pct": 0.899,
-        "gaa": 2.74,
+        "sv_pct": 0.851,
+        "gaa": 4.67,
         "stat_season": "current"
       },
       "away_usage_leaders": [
         {
-          "player": "Shea Theodore",
+          "player": "Erik Karlsson",
           "position": "D",
-          "games_played": 28,
-          "toi_per_game": 22.3,
-          "shots_per_game": 1.54,
+          "games_played": 27,
+          "toi_per_game": 23.3,
+          "shots_per_game": 2.15,
           "stat_season": "current"
         },
         {
-          "player": "Jack Eichel",
-          "position": "C",
-          "games_played": 28,
-          "toi_per_game": 20.7,
-          "shots_per_game": 2.82,
+          "player": "Kris Letang",
+          "position": "D",
+          "games_played": 27,
+          "toi_per_game": 20.1,
+          "shots_per_game": 2.0,
           "stat_season": "current"
         },
         {
-          "player": "Mitch Marner",
+          "player": "Rickard Rakell",
           "position": "R",
           "games_played": 26,
-          "toi_per_game": 20.7,
-          "shots_per_game": 2.38,
+          "toi_per_game": 19.7,
+          "shots_per_game": 2.62,
           "stat_season": "current"
         },
         {
-          "player": "Noah Hanifin",
-          "position": "D",
-          "games_played": 19,
-          "toi_per_game": 20.4,
-          "shots_per_game": 1.42,
+          "player": "Sidney Crosby",
+          "position": "C",
+          "games_played": 27,
+          "toi_per_game": 19.6,
+          "shots_per_game": 2.0,
           "stat_season": "current"
         },
         {
-          "player": "Brayden McNabb",
+          "player": "Samuel Girard",
           "position": "D",
-          "games_played": 28,
-          "toi_per_game": 20.4,
-          "shots_per_game": 1.04,
+          "games_played": 24,
+          "toi_per_game": 19.1,
+          "shots_per_game": 1.17,
           "stat_season": "current"
         }
       ],
       "home_usage_leaders": [
         {
-          "player": "Drew Doughty",
+          "player": "Philip Broberg",
           "position": "D",
-          "games_played": 23,
-          "toi_per_game": 21.9,
-          "shots_per_game": 0.96,
+          "games_played": 27,
+          "toi_per_game": 25.0,
+          "shots_per_game": 2.07,
           "stat_season": "current"
         },
         {
-          "player": "Artemi Panarin",
+          "player": "Colton Parayko",
+          "position": "D",
+          "games_played": 25,
+          "toi_per_game": 20.8,
+          "shots_per_game": 1.28,
+          "stat_season": "current"
+        },
+        {
+          "player": "Cam Fowler",
+          "position": "D",
+          "games_played": 27,
+          "toi_per_game": 20.7,
+          "shots_per_game": 0.89,
+          "stat_season": "current"
+        },
+        {
+          "player": "Robert Thomas",
+          "position": "C",
+          "games_played": 27,
+          "toi_per_game": 20.2,
+          "shots_per_game": 1.37,
+          "stat_season": "current"
+        },
+        {
+          "player": "Logan Mailloux",
+          "position": "D",
+          "games_played": 10,
+          "toi_per_game": 19.3,
+          "shots_per_game": 2.0,
+          "stat_season": "current"
+        }
+      ]
+    },
+    {
+      "away": "WPG",
+      "home": "UTA",
+      "away_full": "Winnipeg Jets",
+      "home_full": "Utah Mammoth",
+      "start_time_utc": "2026-12-03T02:30:00Z",
+      "away_games_this_week": 4,
+      "home_games_this_week": 4,
+      "away_rest_days": 2,
+      "home_rest_days": 2,
+      "away_b2b": false,
+      "home_b2b": false,
+      "away_goalie": {
+        "goalie": "S. Skinner",
+        "date": "2026-11-30",
+        "sv_pct": 0.889,
+        "gaa": 3.11,
+        "stat_season": "current"
+      },
+      "home_goalie": {
+        "goalie": "K. Vejmelka",
+        "date": "2026-11-30",
+        "sv_pct": 0.877,
+        "gaa": 3.04,
+        "stat_season": "current"
+      },
+      "away_usage_leaders": [
+        {
+          "player": "Josh Morrissey",
+          "position": "D",
+          "games_played": 14,
+          "toi_per_game": 23.8,
+          "shots_per_game": 2.36,
+          "stat_season": "current"
+        },
+        {
+          "player": "Neal Pionk",
+          "position": "D",
+          "games_played": 29,
+          "toi_per_game": 23.8,
+          "shots_per_game": 1.97,
+          "stat_season": "current"
+        },
+        {
+          "player": "Dylan Samberg",
+          "position": "D",
+          "games_played": 29,
+          "toi_per_game": 22.3,
+          "shots_per_game": 1.14,
+          "stat_season": "current"
+        },
+        {
+          "player": "Kyle Connor",
           "position": "L",
-          "games_played": 20,
-          "toi_per_game": 20.9,
-          "shots_per_game": 3.15,
+          "games_played": 29,
+          "toi_per_game": 21.6,
+          "shots_per_game": 4.17,
           "stat_season": "current"
         },
         {
-          "player": "Brandt Clarke",
+          "player": "Mark Scheifele",
+          "position": "C",
+          "games_played": 29,
+          "toi_per_game": 21.5,
+          "shots_per_game": 2.17,
+          "stat_season": "current"
+        }
+      ],
+      "home_usage_leaders": [
+        {
+          "player": "Mikhail Sergachev",
           "position": "D",
-          "games_played": 24,
-          "toi_per_game": 19.9,
-          "shots_per_game": 1.54,
+          "games_played": 28,
+          "toi_per_game": 24.2,
+          "shots_per_game": 2.46,
           "stat_season": "current"
         },
         {
-          "player": "Erik Gustafsson",
+          "player": "MacKenzie Weegar",
           "position": "D",
-          "games_played": 16,
-          "toi_per_game": 19.7,
-          "shots_per_game": 1.0,
+          "games_played": 29,
+          "toi_per_game": 22.3,
+          "shots_per_game": 1.79,
           "stat_season": "current"
         },
         {
-          "player": "Adrian Kempe",
+          "player": "John Marino",
+          "position": "D",
+          "games_played": 9,
+          "toi_per_game": 20.4,
+          "shots_per_game": 0.89,
+          "stat_season": "current"
+        },
+        {
+          "player": "Clayton Keller",
           "position": "R",
-          "games_played": 23,
-          "toi_per_game": 19.6,
-          "shots_per_game": 3.04,
+          "games_played": 28,
+          "toi_per_game": 19.2,
+          "shots_per_game": 2.54,
+          "stat_season": "current"
+        },
+        {
+          "player": "Nate Schmidt",
+          "position": "D",
+          "games_played": 17,
+          "toi_per_game": 19.1,
+          "shots_per_game": 1.0,
           "stat_season": "current"
         }
       ]
