@@ -5561,9 +5561,9 @@
       "side": "Over",
       "price": "-150",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-02",
@@ -5574,9 +5574,9 @@
       "side": "Over",
       "price": "-125",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 3,
+      "hit": true
     },
     {
       "date": "2026-12-02",
@@ -5600,9 +5600,9 @@
       "side": "Over",
       "price": "-250",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
     },
     {
       "date": "2026-12-02",
@@ -5652,6 +5652,110 @@
       "side": "Over",
       "price": "-120",
       "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-03",
+      "game": "San Jose Sharks @ New York Rangers",
+      "player": "Adam Fox",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-120",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-03",
+      "game": "Colorado Avalanche @ Detroit Red Wings",
+      "player": "Alex DeBrincat",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-140",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-03",
+      "game": "Minnesota Wild @ Los Angeles Kings",
+      "player": "Adrian Kempe",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-135",
+      "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-03",
+      "game": "New York Islanders @ Philadelphia Flyers",
+      "player": "Bo Horvat",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-140",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-03",
+      "game": "Columbus Blue Jackets @ Carolina Hurricanes",
+      "player": "Adam Fantilli",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+110",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-03",
+      "game": "Washington Capitals @ Edmonton Oilers",
+      "player": "Alex Ovechkin",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+135",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-03",
+      "game": "New Jersey Devils @ Ottawa Senators",
+      "player": "Claude Giroux",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+110",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-03",
+      "game": "Colorado Avalanche @ Detroit Red Wings",
+      "player": "Alex DeBrincat",
+      "market": "player_shots_on_goal",
+      "line": "3.5",
+      "side": "Over",
+      "price": "+120",
+      "book": "draftkings",
       "graded": false,
       "actual_stat": null,
       "hit": null
