@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02 12:11",
+  "generated": "2026-12-03 12:11",
   "season": "20262027",
   "season_label": "2026-27",
   "prior_seasons": [
@@ -53,8 +53,8 @@
           "date": "2026-12-06",
           "opponent": "WPG",
           "home": true,
-          "opponent_goals_against_per_game": 3.14,
-          "opponent_penalty_kill_pct": 0.738,
+          "opponent_goals_against_per_game": 3.2,
+          "opponent_penalty_kill_pct": 0.75,
           "opponent_stat_season": "current",
           "last_start": null
         }
@@ -203,7 +203,13 @@
           "opponent_goals_against_per_game": 3.31,
           "opponent_penalty_kill_pct": 0.83,
           "opponent_stat_season": "current",
-          "last_start": null
+          "last_start": {
+            "player_id": 8476932,
+            "name": "Anthony Stolarz",
+            "sv_pct": 0.907,
+            "stat_season": "current",
+            "date": "2026-11-30"
+          }
         }
       ]
     },
@@ -217,15 +223,15 @@
           "date": "2026-11-30",
           "opponent": "PIT",
           "home": false,
-          "opponent_goals_against_per_game": 3.56,
-          "opponent_penalty_kill_pct": 0.786,
+          "opponent_goals_against_per_game": 3.5,
+          "opponent_penalty_kill_pct": 0.778,
           "opponent_stat_season": "current",
           "last_start": {
-            "player_id": 8483703,
-            "name": "Sergei Murashov",
-            "sv_pct": 0.887,
+            "player_id": 8481668,
+            "name": "Arturs Silovs",
+            "sv_pct": 0.876,
             "stat_season": "current",
-            "date": "2026-11-30"
+            "date": "2026-12-02"
           }
         },
         {
@@ -317,8 +323,8 @@
           "date": "2026-11-30",
           "opponent": "WPG",
           "home": false,
-          "opponent_goals_against_per_game": 3.14,
-          "opponent_penalty_kill_pct": 0.738,
+          "opponent_goals_against_per_game": 3.2,
+          "opponent_penalty_kill_pct": 0.75,
           "opponent_stat_season": "current",
           "last_start": null
         },
@@ -341,15 +347,15 @@
           "date": "2026-12-04",
           "opponent": "STL",
           "home": false,
-          "opponent_goals_against_per_game": 3.19,
-          "opponent_penalty_kill_pct": 0.811,
+          "opponent_goals_against_per_game": 3.18,
+          "opponent_penalty_kill_pct": 0.813,
           "opponent_stat_season": "current",
           "last_start": {
-            "player_id": 8476412,
-            "name": "Jordan Binnington",
-            "sv_pct": 0.851,
+            "player_id": 8480981,
+            "name": "Joel Hofer",
+            "sv_pct": 0.917,
             "stat_season": "current",
-            "date": "2026-11-28"
+            "date": "2026-12-02"
           }
         },
         {
@@ -585,7 +591,7 @@
           "last_start": {
             "player_id": 8478009,
             "name": "Ilya Sorokin",
-            "sv_pct": 0.912,
+            "sv_pct": 0.913,
             "stat_season": "current",
             "date": "2026-12-01"
           }
@@ -597,21 +603,27 @@
           "opponent_goals_against_per_game": 3.31,
           "opponent_penalty_kill_pct": 0.83,
           "opponent_stat_season": "current",
-          "last_start": null
+          "last_start": {
+            "player_id": 8476932,
+            "name": "Anthony Stolarz",
+            "sv_pct": 0.907,
+            "stat_season": "current",
+            "date": "2026-11-30"
+          }
         },
         {
           "date": "2026-12-05",
           "opponent": "MTL",
           "home": false,
-          "opponent_goals_against_per_game": 3.07,
-          "opponent_penalty_kill_pct": 0.768,
+          "opponent_goals_against_per_game": 3.03,
+          "opponent_penalty_kill_pct": 0.777,
           "opponent_stat_season": "current",
           "last_start": {
             "player_id": 8484170,
             "name": "Jacob Fowler",
             "sv_pct": 0.913,
             "stat_season": "current",
-            "date": "2026-11-30"
+            "date": "2026-12-02"
           }
         }
       ]
@@ -650,10 +662,16 @@
           "date": "2026-12-05",
           "opponent": "UTA",
           "home": true,
-          "opponent_goals_against_per_game": 3.38,
-          "opponent_penalty_kill_pct": 0.717,
+          "opponent_goals_against_per_game": 3.43,
+          "opponent_penalty_kill_pct": 0.719,
           "opponent_stat_season": "current",
-          "last_start": null
+          "last_start": {
+            "player_id": 8478872,
+            "name": "Karel Vejmelka",
+            "sv_pct": 0.872,
+            "stat_season": "current",
+            "date": "2026-12-02"
+          }
         }
       ]
     },
@@ -712,27 +730,39 @@
     },
     "MTL": {
       "full_name": "Montr\u00e9al Canadiens",
-      "goals_for_per_game": 2.79,
-      "power_play_pct": 0.128,
+      "goals_for_per_game": 2.72,
+      "power_play_pct": 0.123,
       "team_stat_season": "current",
       "week_games": [
         {
           "date": "2026-11-30",
           "opponent": "UTA",
           "home": false,
-          "opponent_goals_against_per_game": 3.38,
-          "opponent_penalty_kill_pct": 0.717,
+          "opponent_goals_against_per_game": 3.43,
+          "opponent_penalty_kill_pct": 0.719,
           "opponent_stat_season": "current",
-          "last_start": null
+          "last_start": {
+            "player_id": 8478872,
+            "name": "Karel Vejmelka",
+            "sv_pct": 0.872,
+            "stat_season": "current",
+            "date": "2026-12-02"
+          }
         },
         {
           "date": "2026-12-02",
           "opponent": "TBL",
           "home": true,
-          "opponent_goals_against_per_game": 2.96,
-          "opponent_penalty_kill_pct": 0.765,
+          "opponent_goals_against_per_game": 2.89,
+          "opponent_penalty_kill_pct": 0.775,
           "opponent_stat_season": "current",
-          "last_start": null
+          "last_start": {
+            "player_id": 8476883,
+            "name": "Andrei Vasilevskiy",
+            "sv_pct": 0.901,
+            "stat_season": "current",
+            "date": "2026-12-02"
+          }
         },
         {
           "date": "2026-12-05",
@@ -806,15 +836,15 @@
           "date": "2026-12-05",
           "opponent": "PIT",
           "home": false,
-          "opponent_goals_against_per_game": 3.56,
-          "opponent_penalty_kill_pct": 0.786,
+          "opponent_goals_against_per_game": 3.5,
+          "opponent_penalty_kill_pct": 0.778,
           "opponent_stat_season": "current",
           "last_start": {
-            "player_id": 8483703,
-            "name": "Sergei Murashov",
-            "sv_pct": 0.887,
+            "player_id": 8481668,
+            "name": "Arturs Silovs",
+            "sv_pct": 0.876,
             "stat_season": "current",
-            "date": "2026-11-30"
+            "date": "2026-12-02"
           }
         }
       ]
@@ -874,15 +904,15 @@
           "date": "2026-12-06",
           "opponent": "STL",
           "home": false,
-          "opponent_goals_against_per_game": 3.19,
-          "opponent_penalty_kill_pct": 0.811,
+          "opponent_goals_against_per_game": 3.18,
+          "opponent_penalty_kill_pct": 0.813,
           "opponent_stat_season": "current",
           "last_start": {
-            "player_id": 8476412,
-            "name": "Jordan Binnington",
-            "sv_pct": 0.851,
+            "player_id": 8480981,
+            "name": "Joel Hofer",
+            "sv_pct": 0.917,
             "stat_season": "current",
-            "date": "2026-11-28"
+            "date": "2026-12-02"
           }
         }
       ]
@@ -1033,24 +1063,30 @@
           "date": "2026-12-05",
           "opponent": "TBL",
           "home": true,
-          "opponent_goals_against_per_game": 2.96,
-          "opponent_penalty_kill_pct": 0.765,
+          "opponent_goals_against_per_game": 2.89,
+          "opponent_penalty_kill_pct": 0.775,
           "opponent_stat_season": "current",
-          "last_start": null
+          "last_start": {
+            "player_id": 8476883,
+            "name": "Andrei Vasilevskiy",
+            "sv_pct": 0.901,
+            "stat_season": "current",
+            "date": "2026-12-02"
+          }
         },
         {
           "date": "2026-12-06",
           "opponent": "MTL",
           "home": false,
-          "opponent_goals_against_per_game": 3.07,
-          "opponent_penalty_kill_pct": 0.768,
+          "opponent_goals_against_per_game": 3.03,
+          "opponent_penalty_kill_pct": 0.777,
           "opponent_stat_season": "current",
           "last_start": {
             "player_id": 8484170,
             "name": "Jacob Fowler",
             "sv_pct": 0.913,
             "stat_season": "current",
-            "date": "2026-11-30"
+            "date": "2026-12-02"
           }
         }
       ]
@@ -1068,7 +1104,13 @@
           "opponent_goals_against_per_game": 3.31,
           "opponent_penalty_kill_pct": 0.83,
           "opponent_stat_season": "current",
-          "last_start": null
+          "last_start": {
+            "player_id": 8476932,
+            "name": "Anthony Stolarz",
+            "sv_pct": 0.907,
+            "stat_season": "current",
+            "date": "2026-11-30"
+          }
         },
         {
           "date": "2026-12-03",
@@ -1080,7 +1122,7 @@
           "last_start": {
             "player_id": 8478009,
             "name": "Ilya Sorokin",
-            "sv_pct": 0.912,
+            "sv_pct": 0.913,
             "stat_season": "current",
             "date": "2026-12-01"
           }
@@ -1105,7 +1147,7 @@
     "PIT": {
       "full_name": "Pittsburgh Penguins",
       "goals_for_per_game": 2.96,
-      "power_play_pct": 0.189,
+      "power_play_pct": 0.187,
       "team_stat_season": "current",
       "week_games": [
         {
@@ -1127,15 +1169,15 @@
           "date": "2026-12-02",
           "opponent": "STL",
           "home": false,
-          "opponent_goals_against_per_game": 3.19,
-          "opponent_penalty_kill_pct": 0.811,
+          "opponent_goals_against_per_game": 3.18,
+          "opponent_penalty_kill_pct": 0.813,
           "opponent_stat_season": "current",
           "last_start": {
-            "player_id": 8476412,
-            "name": "Jordan Binnington",
-            "sv_pct": 0.851,
+            "player_id": 8480981,
+            "name": "Joel Hofer",
+            "sv_pct": 0.917,
             "stat_season": "current",
-            "date": "2026-11-28"
+            "date": "2026-12-02"
           }
         },
         {
@@ -1284,7 +1326,7 @@
           "last_start": {
             "player_id": 8478009,
             "name": "Ilya Sorokin",
-            "sv_pct": 0.912,
+            "sv_pct": 0.913,
             "stat_season": "current",
             "date": "2026-12-01"
           }
@@ -1293,38 +1335,38 @@
           "date": "2026-12-06",
           "opponent": "PIT",
           "home": false,
-          "opponent_goals_against_per_game": 3.56,
-          "opponent_penalty_kill_pct": 0.786,
+          "opponent_goals_against_per_game": 3.5,
+          "opponent_penalty_kill_pct": 0.778,
           "opponent_stat_season": "current",
           "last_start": {
-            "player_id": 8483703,
-            "name": "Sergei Murashov",
-            "sv_pct": 0.887,
+            "player_id": 8481668,
+            "name": "Arturs Silovs",
+            "sv_pct": 0.876,
             "stat_season": "current",
-            "date": "2026-11-30"
+            "date": "2026-12-02"
           }
         }
       ]
     },
     "STL": {
       "full_name": "St. Louis Blues",
-      "goals_for_per_game": 3.26,
-      "power_play_pct": 0.211,
+      "goals_for_per_game": 3.21,
+      "power_play_pct": 0.219,
       "team_stat_season": "current",
       "week_games": [
         {
           "date": "2026-12-02",
           "opponent": "PIT",
           "home": true,
-          "opponent_goals_against_per_game": 3.56,
-          "opponent_penalty_kill_pct": 0.786,
+          "opponent_goals_against_per_game": 3.5,
+          "opponent_penalty_kill_pct": 0.778,
           "opponent_stat_season": "current",
           "last_start": {
-            "player_id": 8483703,
-            "name": "Sergei Murashov",
-            "sv_pct": 0.887,
+            "player_id": 8481668,
+            "name": "Arturs Silovs",
+            "sv_pct": 0.876,
             "stat_season": "current",
-            "date": "2026-11-30"
+            "date": "2026-12-02"
           }
         },
         {
@@ -1361,23 +1403,23 @@
     },
     "TBL": {
       "full_name": "Tampa Bay Lightning",
-      "goals_for_per_game": 3.42,
-      "power_play_pct": 0.205,
+      "goals_for_per_game": 3.37,
+      "power_play_pct": 0.195,
       "team_stat_season": "current",
       "week_games": [
         {
           "date": "2026-12-02",
           "opponent": "MTL",
           "home": false,
-          "opponent_goals_against_per_game": 3.07,
-          "opponent_penalty_kill_pct": 0.768,
+          "opponent_goals_against_per_game": 3.03,
+          "opponent_penalty_kill_pct": 0.777,
           "opponent_stat_season": "current",
           "last_start": {
             "player_id": 8484170,
             "name": "Jacob Fowler",
             "sv_pct": 0.913,
             "stat_season": "current",
-            "date": "2026-11-30"
+            "date": "2026-12-02"
           }
         },
         {
@@ -1452,31 +1494,31 @@
     },
     "UTA": {
       "full_name": "Utah Mammoth",
-      "goals_for_per_game": 3.31,
-      "power_play_pct": 0.308,
+      "goals_for_per_game": 3.37,
+      "power_play_pct": 0.295,
       "team_stat_season": "current",
       "week_games": [
         {
           "date": "2026-11-30",
           "opponent": "MTL",
           "home": true,
-          "opponent_goals_against_per_game": 3.07,
-          "opponent_penalty_kill_pct": 0.768,
+          "opponent_goals_against_per_game": 3.03,
+          "opponent_penalty_kill_pct": 0.777,
           "opponent_stat_season": "current",
           "last_start": {
             "player_id": 8484170,
             "name": "Jacob Fowler",
             "sv_pct": 0.913,
             "stat_season": "current",
-            "date": "2026-11-30"
+            "date": "2026-12-02"
           }
         },
         {
           "date": "2026-12-02",
           "opponent": "WPG",
           "home": true,
-          "opponent_goals_against_per_game": 3.14,
-          "opponent_penalty_kill_pct": 0.738,
+          "opponent_goals_against_per_game": 3.2,
+          "opponent_penalty_kill_pct": 0.75,
           "opponent_stat_season": "current",
           "last_start": null
         },
@@ -1578,17 +1620,23 @@
           "date": "2026-12-03",
           "opponent": "UTA",
           "home": true,
-          "opponent_goals_against_per_game": 3.38,
-          "opponent_penalty_kill_pct": 0.717,
+          "opponent_goals_against_per_game": 3.43,
+          "opponent_penalty_kill_pct": 0.719,
           "opponent_stat_season": "current",
-          "last_start": null
+          "last_start": {
+            "player_id": 8478872,
+            "name": "Karel Vejmelka",
+            "sv_pct": 0.872,
+            "stat_season": "current",
+            "date": "2026-12-02"
+          }
         },
         {
           "date": "2026-12-05",
           "opponent": "WPG",
           "home": true,
-          "opponent_goals_against_per_game": 3.14,
-          "opponent_penalty_kill_pct": 0.738,
+          "opponent_goals_against_per_game": 3.2,
+          "opponent_penalty_kill_pct": 0.75,
           "opponent_stat_season": "current",
           "last_start": null
         }
@@ -1596,8 +1644,8 @@
     },
     "WPG": {
       "full_name": "Winnipeg Jets",
-      "goals_for_per_game": 3.03,
-      "power_play_pct": 0.225,
+      "goals_for_per_game": 3.1,
+      "power_play_pct": 0.226,
       "team_stat_season": "current",
       "week_games": [
         {
@@ -1619,10 +1667,16 @@
           "date": "2026-12-02",
           "opponent": "UTA",
           "home": false,
-          "opponent_goals_against_per_game": 3.38,
-          "opponent_penalty_kill_pct": 0.717,
+          "opponent_goals_against_per_game": 3.43,
+          "opponent_penalty_kill_pct": 0.719,
           "opponent_stat_season": "current",
-          "last_start": null
+          "last_start": {
+            "player_id": 8478872,
+            "name": "Karel Vejmelka",
+            "sv_pct": 0.872,
+            "stat_season": "current",
+            "date": "2026-12-02"
+          }
         },
         {
           "date": "2026-12-05",
@@ -3101,10 +3155,10 @@
           "points": 3,
           "goals": 1,
           "assists": 2,
-          "shots": 17,
+          "shots": 18,
           "blocked_shots": 0,
           "points_per_game": 0.231,
-          "shots_per_game": 1.308,
+          "shots_per_game": 1.385,
           "label": "2026-27"
         },
         "20252026": {
@@ -3556,7 +3610,7 @@
           "goals": 5,
           "assists": 10,
           "shots": 81,
-          "blocked_shots": 117,
+          "blocked_shots": 0,
           "points_per_game": 0.179,
           "shots_per_game": 0.964,
           "label": "2024-25"
@@ -7732,7 +7786,7 @@
           "goals": 3,
           "assists": 17,
           "shots": 82,
-          "blocked_shots": 116,
+          "blocked_shots": 0,
           "points_per_game": 0.274,
           "shots_per_game": 1.123,
           "label": "2024-25"
@@ -8068,7 +8122,7 @@
           "goals": 4,
           "assists": 9,
           "shots": 72,
-          "blocked_shots": 103,
+          "blocked_shots": 0,
           "points_per_game": 0.176,
           "shots_per_game": 0.973,
           "label": "2024-25"
@@ -14141,10 +14195,10 @@
           "points": 26,
           "goals": 12,
           "assists": 14,
-          "shots": 82,
+          "shots": 83,
           "blocked_shots": 0,
           "points_per_game": 0.929,
-          "shots_per_game": 2.929,
+          "shots_per_game": 2.964,
           "label": "2026-27"
         },
         "20252026": {
@@ -14333,10 +14387,10 @@
           "points": 24,
           "goals": 12,
           "assists": 12,
-          "shots": 64,
+          "shots": 65,
           "blocked_shots": 0,
           "points_per_game": 0.857,
-          "shots_per_game": 2.286,
+          "shots_per_game": 2.321,
           "label": "2026-27"
         },
         "20252026": {
@@ -15763,54 +15817,6 @@
         "projected_points": 1.52
       }
     },
-    "8482922": {
-      "name": "Kirill Kirsanov",
-      "team": "LAK",
-      "position": "D",
-      "seasons": {
-        "20262027": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2026-27"
-        },
-        "20252026": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2025-26"
-        },
-        "20242025": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2024-25"
-        }
-      },
-      "projection": {
-        "games_this_week": 3,
-        "weight_this_season": 0.0,
-        "prior_points_per_game": null,
-        "prior_games_pooled": 0,
-        "blended_points_per_game": null,
-        "projected_points": null
-      }
-    },
     "8481557": {
       "name": "Matt Boldy",
       "team": "MIN",
@@ -16873,14 +16879,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 19,
+          "games_played": 20,
           "points": 12,
           "goals": 8,
           "assists": 4,
-          "shots": 35,
+          "shots": 36,
           "blocked_shots": 0,
-          "points_per_game": 0.632,
-          "shots_per_game": 1.842,
+          "points_per_game": 0.6,
+          "shots_per_game": 1.8,
           "label": "2026-27"
         },
         "20252026": {
@@ -16908,11 +16914,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 0.95,
+        "weight_this_season": 1.0,
         "prior_points_per_game": 0.327,
         "prior_games_pooled": 153,
-        "blended_points_per_game": 0.617,
-        "projected_points": 2.47
+        "blended_points_per_game": 0.6,
+        "projected_points": 2.4
       }
     },
     "8483424": {
@@ -16961,54 +16967,6 @@
         "prior_games_pooled": 27,
         "blended_points_per_game": 0.222,
         "projected_points": 0.89
-      }
-    },
-    "8482132": {
-      "name": "Brett Berard",
-      "team": "MTL",
-      "position": "L",
-      "seasons": {
-        "20262027": {
-          "games_played": 3,
-          "points": 1,
-          "goals": 0,
-          "assists": 1,
-          "shots": 2,
-          "blocked_shots": 0,
-          "points_per_game": 0.333,
-          "shots_per_game": 0.667,
-          "label": "2026-27"
-        },
-        "20252026": {
-          "games_played": 13,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 10,
-          "blocked_shots": 0,
-          "points_per_game": 0.0,
-          "shots_per_game": 0.769,
-          "label": "2025-26"
-        },
-        "20242025": {
-          "games_played": 35,
-          "points": 10,
-          "goals": 6,
-          "assists": 4,
-          "shots": 59,
-          "blocked_shots": 0,
-          "points_per_game": 0.286,
-          "shots_per_game": 1.686,
-          "label": "2024-25"
-        }
-      },
-      "projection": {
-        "games_this_week": 4,
-        "weight_this_season": 0.15,
-        "prior_points_per_game": 0.208,
-        "prior_games_pooled": 48,
-        "blended_points_per_game": 0.227,
-        "projected_points": 0.91
       }
     },
     "8482737": {
@@ -17065,14 +17023,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 28,
+          "games_played": 29,
           "points": 21,
           "goals": 12,
           "assists": 9,
-          "shots": 84,
+          "shots": 86,
           "blocked_shots": 0,
-          "points_per_game": 0.75,
-          "shots_per_game": 3.0,
+          "points_per_game": 0.724,
+          "shots_per_game": 2.966,
           "label": "2026-27"
         },
         "20252026": {
@@ -17103,8 +17061,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.969,
         "prior_games_pooled": 163,
-        "blended_points_per_game": 0.75,
-        "projected_points": 3.0
+        "blended_points_per_game": 0.724,
+        "projected_points": 2.9
       }
     },
     "8476479": {
@@ -17113,14 +17071,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 28,
+          "games_played": 29,
           "points": 9,
           "goals": 3,
           "assists": 6,
           "shots": 40,
           "blocked_shots": 0,
-          "points_per_game": 0.321,
-          "shots_per_game": 1.429,
+          "points_per_game": 0.31,
+          "shots_per_game": 1.379,
           "label": "2026-27"
         },
         "20252026": {
@@ -17151,8 +17109,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.387,
         "prior_games_pooled": 155,
-        "blended_points_per_game": 0.321,
-        "projected_points": 1.28
+        "blended_points_per_game": 0.31,
+        "projected_points": 1.24
       }
     },
     "8484984": {
@@ -17161,14 +17119,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 3,
+          "games_played": 4,
           "points": 2,
           "goals": 1,
           "assists": 1,
-          "shots": 8,
+          "shots": 12,
           "blocked_shots": 0,
-          "points_per_game": 0.667,
-          "shots_per_game": 2.667,
+          "points_per_game": 0.5,
+          "shots_per_game": 3.0,
           "label": "2026-27"
         },
         "20252026": {
@@ -17196,11 +17154,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 0.15,
+        "weight_this_season": 0.2,
         "prior_points_per_game": 0.762,
         "prior_games_pooled": 84,
-        "blended_points_per_game": 0.748,
-        "projected_points": 2.99
+        "blended_points_per_game": 0.71,
+        "projected_points": 2.84
       }
     },
     "8478133": {
@@ -17209,14 +17167,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 28,
+          "games_played": 29,
           "points": 11,
           "goals": 4,
           "assists": 7,
-          "shots": 26,
+          "shots": 27,
           "blocked_shots": 0,
-          "points_per_game": 0.393,
-          "shots_per_game": 0.929,
+          "points_per_game": 0.379,
+          "shots_per_game": 0.931,
           "label": "2026-27"
         },
         "20252026": {
@@ -17247,8 +17205,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.4,
         "prior_games_pooled": 150,
-        "blended_points_per_game": 0.393,
-        "projected_points": 1.57
+        "blended_points_per_game": 0.379,
+        "projected_points": 1.52
       }
     },
     "8482775": {
@@ -17257,14 +17215,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 21,
+          "games_played": 22,
           "points": 4,
           "goals": 2,
           "assists": 2,
-          "shots": 23,
+          "shots": 24,
           "blocked_shots": 0,
-          "points_per_game": 0.19,
-          "shots_per_game": 1.095,
+          "points_per_game": 0.182,
+          "shots_per_game": 1.091,
           "label": "2026-27"
         },
         "20252026": {
@@ -17295,8 +17253,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.39,
         "prior_games_pooled": 100,
-        "blended_points_per_game": 0.19,
-        "projected_points": 0.76
+        "blended_points_per_game": 0.182,
+        "projected_points": 0.73
       }
     },
     "8475184": {
@@ -17353,14 +17311,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 4,
+          "games_played": 5,
           "points": 2,
           "goals": 0,
           "assists": 2,
           "shots": 11,
           "blocked_shots": 0,
-          "points_per_game": 0.5,
-          "shots_per_game": 2.75,
+          "points_per_game": 0.4,
+          "shots_per_game": 2.2,
           "label": "2026-27"
         },
         "20252026": {
@@ -17388,11 +17346,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 0.2,
+        "weight_this_season": 0.25,
         "prior_points_per_game": 0.878,
         "prior_games_pooled": 156,
-        "blended_points_per_game": 0.802,
-        "projected_points": 3.21
+        "blended_points_per_game": 0.758,
+        "projected_points": 3.03
       }
     },
     "8481618": {
@@ -17401,14 +17359,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 28,
+          "games_played": 29,
           "points": 13,
           "goals": 7,
           "assists": 6,
-          "shots": 33,
+          "shots": 35,
           "blocked_shots": 0,
-          "points_per_game": 0.464,
-          "shots_per_game": 1.179,
+          "points_per_game": 0.448,
+          "shots_per_game": 1.207,
           "label": "2026-27"
         },
         "20252026": {
@@ -17439,8 +17397,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.411,
         "prior_games_pooled": 124,
-        "blended_points_per_game": 0.464,
-        "projected_points": 1.86
+        "blended_points_per_game": 0.448,
+        "projected_points": 1.79
       }
     },
     "8483515": {
@@ -17449,14 +17407,14 @@
       "position": "L",
       "seasons": {
         "20262027": {
-          "games_played": 28,
-          "points": 15,
-          "goals": 3,
+          "games_played": 29,
+          "points": 16,
+          "goals": 4,
           "assists": 12,
-          "shots": 61,
+          "shots": 63,
           "blocked_shots": 0,
-          "points_per_game": 0.536,
-          "shots_per_game": 2.179,
+          "points_per_game": 0.552,
+          "shots_per_game": 2.172,
           "label": "2026-27"
         },
         "20252026": {
@@ -17487,8 +17445,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.77,
         "prior_games_pooled": 161,
-        "blended_points_per_game": 0.536,
-        "projected_points": 2.14
+        "blended_points_per_game": 0.552,
+        "projected_points": 2.21
       }
     },
     "8480018": {
@@ -17497,14 +17455,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 22,
+          "games_played": 23,
           "points": 21,
           "goals": 10,
           "assists": 11,
-          "shots": 58,
+          "shots": 59,
           "blocked_shots": 0,
-          "points_per_game": 0.955,
-          "shots_per_game": 2.636,
+          "points_per_game": 0.913,
+          "shots_per_game": 2.565,
           "label": "2026-27"
         },
         "20252026": {
@@ -17535,8 +17493,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 1.159,
         "prior_games_pooled": 164,
-        "blended_points_per_game": 0.955,
-        "projected_points": 3.82
+        "blended_points_per_game": 0.913,
+        "projected_points": 3.65
       }
     },
     "8480074": {
@@ -17545,14 +17503,14 @@
       "position": "L",
       "seasons": {
         "20262027": {
-          "games_played": 28,
+          "games_played": 29,
           "points": 6,
           "goals": 2,
           "assists": 4,
           "shots": 54,
           "blocked_shots": 0,
-          "points_per_game": 0.214,
-          "shots_per_game": 1.929,
+          "points_per_game": 0.207,
+          "shots_per_game": 1.862,
           "label": "2026-27"
         },
         "20252026": {
@@ -17583,8 +17541,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.39,
         "prior_games_pooled": 82,
-        "blended_points_per_game": 0.214,
-        "projected_points": 0.86
+        "blended_points_per_game": 0.207,
+        "projected_points": 0.83
       }
     },
     "8484403": {
@@ -17593,14 +17551,14 @@
       "position": "L",
       "seasons": {
         "20262027": {
-          "games_played": 14,
+          "games_played": 15,
           "points": 3,
           "goals": 1,
           "assists": 2,
-          "shots": 16,
+          "shots": 17,
           "blocked_shots": 0,
-          "points_per_game": 0.214,
-          "shots_per_game": 1.143,
+          "points_per_game": 0.2,
+          "shots_per_game": 1.133,
           "label": "2026-27"
         },
         "20252026": {
@@ -17631,8 +17589,8 @@
         "weight_this_season": 1.0,
         "prior_points_per_game": null,
         "prior_games_pooled": 5,
-        "blended_points_per_game": 0.214,
-        "projected_points": 0.86
+        "blended_points_per_game": 0.2,
+        "projected_points": 0.8
       }
     },
     "8478851": {
@@ -17641,14 +17599,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 28,
+          "games_played": 29,
           "points": 8,
           "goals": 1,
           "assists": 7,
           "shots": 18,
           "blocked_shots": 51,
-          "points_per_game": 0.286,
-          "shots_per_game": 0.643,
+          "points_per_game": 0.276,
+          "shots_per_game": 0.621,
           "label": "2026-27"
         },
         "20252026": {
@@ -17679,8 +17637,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.309,
         "prior_games_pooled": 152,
-        "blended_points_per_game": 0.286,
-        "projected_points": 1.14
+        "blended_points_per_game": 0.276,
+        "projected_points": 1.1
       }
     },
     "8480865": {
@@ -17689,13 +17647,13 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 28,
+          "games_played": 29,
           "points": 9,
           "goals": 0,
           "assists": 9,
-          "shots": 56,
-          "blocked_shots": 39,
-          "points_per_game": 0.321,
+          "shots": 58,
+          "blocked_shots": 40,
+          "points_per_game": 0.31,
           "shots_per_game": 2.0,
           "label": "2026-27"
         },
@@ -17727,8 +17685,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.57,
         "prior_games_pooled": 151,
-        "blended_points_per_game": 0.321,
-        "projected_points": 1.28
+        "blended_points_per_game": 0.31,
+        "projected_points": 1.24
       }
     },
     "8483686": {
@@ -17737,14 +17695,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 20,
+          "games_played": 21,
           "points": 2,
           "goals": 1,
           "assists": 1,
           "shots": 16,
-          "blocked_shots": 8,
-          "points_per_game": 0.1,
-          "shots_per_game": 0.8,
+          "blocked_shots": 9,
+          "points_per_game": 0.095,
+          "shots_per_game": 0.762,
           "label": "2026-27"
         },
         "20252026": {
@@ -17775,8 +17733,8 @@
         "weight_this_season": 1.0,
         "prior_points_per_game": null,
         "prior_games_pooled": 15,
-        "blended_points_per_game": 0.1,
-        "projected_points": 0.4
+        "blended_points_per_game": 0.095,
+        "projected_points": 0.38
       }
     },
     "8482087": {
@@ -17833,14 +17791,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 28,
-          "points": 24,
+          "games_played": 29,
+          "points": 25,
           "goals": 5,
-          "assists": 19,
-          "shots": 60,
+          "assists": 20,
+          "shots": 63,
           "blocked_shots": 46,
-          "points_per_game": 0.857,
-          "shots_per_game": 2.143,
+          "points_per_game": 0.862,
+          "shots_per_game": 2.172,
           "label": "2026-27"
         },
         "20252026": {
@@ -17871,8 +17829,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.878,
         "prior_games_pooled": 164,
-        "blended_points_per_game": 0.857,
-        "projected_points": 3.43
+        "blended_points_per_game": 0.862,
+        "projected_points": 3.45
       }
     },
     "8476875": {
@@ -17897,7 +17855,7 @@
           "goals": 7,
           "assists": 30,
           "shots": 114,
-          "blocked_shots": 0,
+          "blocked_shots": 150,
           "points_per_game": 0.474,
           "shots_per_game": 1.462,
           "label": "2025-26"
@@ -17929,14 +17887,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 4,
-          "points": 0,
+          "games_played": 5,
+          "points": 1,
           "goals": 0,
-          "assists": 0,
+          "assists": 1,
           "shots": 6,
           "blocked_shots": 1,
-          "points_per_game": 0.0,
-          "shots_per_game": 1.5,
+          "points_per_game": 0.2,
+          "shots_per_game": 1.2,
           "label": "2026-27"
         },
         "20252026": {
@@ -17967,8 +17925,8 @@
         "weight_this_season": 1.0,
         "prior_points_per_game": null,
         "prior_games_pooled": 2,
-        "blended_points_per_game": 0.0,
-        "projected_points": 0.0
+        "blended_points_per_game": 0.2,
+        "projected_points": 0.8
       }
     },
     "8482964": {
@@ -17977,14 +17935,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 27,
+          "games_played": 28,
           "points": 5,
           "goals": 1,
           "assists": 4,
-          "shots": 25,
+          "shots": 28,
           "blocked_shots": 18,
-          "points_per_game": 0.185,
-          "shots_per_game": 0.926,
+          "points_per_game": 0.179,
+          "shots_per_game": 1.0,
           "label": "2026-27"
         },
         "20252026": {
@@ -18015,8 +17973,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.074,
         "prior_games_pooled": 135,
-        "blended_points_per_game": 0.185,
-        "projected_points": 0.74
+        "blended_points_per_game": 0.179,
+        "projected_points": 0.72
       }
     },
     "8480003": {
@@ -18269,10 +18227,10 @@
           "points": 20,
           "goals": 9,
           "assists": 11,
-          "shots": 68,
+          "shots": 67,
           "blocked_shots": 0,
           "points_per_game": 0.714,
-          "shots_per_game": 2.429,
+          "shots_per_game": 2.393,
           "label": "2026-27"
         },
         "20252026": {
@@ -18305,6 +18263,54 @@
         "prior_games_pooled": 66,
         "blended_points_per_game": 0.714,
         "projected_points": 2.14
+      }
+    },
+    "8484177": {
+      "name": "Lenni Hameenaho",
+      "team": "NJD",
+      "position": "R",
+      "seasons": {
+        "20262027": {
+          "games_played": 4,
+          "points": 5,
+          "goals": 2,
+          "assists": 3,
+          "shots": 5,
+          "blocked_shots": 0,
+          "points_per_game": 1.25,
+          "shots_per_game": 1.25,
+          "label": "2026-27"
+        },
+        "20252026": {
+          "games_played": 33,
+          "points": 8,
+          "goals": 2,
+          "assists": 6,
+          "shots": 47,
+          "blocked_shots": 0,
+          "points_per_game": 0.242,
+          "shots_per_game": 1.424,
+          "label": "2025-26"
+        },
+        "20242025": {
+          "games_played": 0,
+          "points": 0,
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "blocked_shots": 0,
+          "points_per_game": null,
+          "shots_per_game": null,
+          "label": "2024-25"
+        }
+      },
+      "projection": {
+        "games_this_week": 3,
+        "weight_this_season": 0.2,
+        "prior_points_per_game": 0.242,
+        "prior_games_pooled": 33,
+        "blended_points_per_game": 0.444,
+        "projected_points": 1.33
       }
     },
     "8480002": {
@@ -21101,10 +21107,10 @@
           "points": 26,
           "goals": 9,
           "assists": 17,
-          "shots": 90,
+          "shots": 91,
           "blocked_shots": 31,
           "points_per_game": 0.963,
-          "shots_per_game": 3.333,
+          "shots_per_game": 3.37,
           "label": "2026-27"
         },
         "20252026": {
@@ -23779,54 +23785,6 @@
         "projected_points": 0.68
       }
     },
-    "8483787": {
-      "name": "Cole Knuble",
-      "team": "PHI",
-      "position": "R",
-      "seasons": {
-        "20262027": {
-          "games_played": 16,
-          "points": 6,
-          "goals": 5,
-          "assists": 1,
-          "shots": 24,
-          "blocked_shots": 0,
-          "points_per_game": 0.375,
-          "shots_per_game": 1.5,
-          "label": "2026-27"
-        },
-        "20252026": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2025-26"
-        },
-        "20242025": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2024-25"
-        }
-      },
-      "projection": {
-        "games_this_week": 3,
-        "weight_this_season": 1.0,
-        "prior_points_per_game": null,
-        "prior_games_pooled": 0,
-        "blended_points_per_game": 0.375,
-        "projected_points": 1.12
-      }
-    },
     "8478439": {
       "name": "Travis Konecny",
       "team": "PHI",
@@ -24505,14 +24463,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 3,
+          "games_played": 4,
           "points": 0,
           "goals": 0,
           "assists": 0,
           "shots": 3,
           "blocked_shots": 0,
           "points_per_game": 0.0,
-          "shots_per_game": 1.0,
+          "shots_per_game": 0.75,
           "label": "2026-27"
         },
         "20252026": {
@@ -24601,14 +24559,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 27,
-          "points": 17,
+          "games_played": 28,
+          "points": 18,
           "goals": 6,
-          "assists": 11,
-          "shots": 54,
+          "assists": 12,
+          "shots": 55,
           "blocked_shots": 0,
-          "points_per_game": 0.63,
-          "shots_per_game": 2.0,
+          "points_per_game": 0.643,
+          "shots_per_game": 1.964,
           "label": "2026-27"
         },
         "20252026": {
@@ -24639,8 +24597,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 1.115,
         "prior_games_pooled": 148,
-        "blended_points_per_game": 0.63,
-        "projected_points": 2.52
+        "blended_points_per_game": 0.643,
+        "projected_points": 2.57
       }
     },
     "8480980": {
@@ -24649,14 +24607,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 27,
+          "games_played": 28,
           "points": 7,
           "goals": 3,
           "assists": 4,
-          "shots": 31,
+          "shots": 32,
           "blocked_shots": 0,
-          "points_per_game": 0.259,
-          "shots_per_game": 1.148,
+          "points_per_game": 0.25,
+          "shots_per_game": 1.143,
           "label": "2026-27"
         },
         "20252026": {
@@ -24687,56 +24645,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.317,
         "prior_games_pooled": 126,
-        "blended_points_per_game": 0.259,
-        "projected_points": 1.04
-      }
-    },
-    "8482993": {
-      "name": "Avery Hayes",
-      "team": "PIT",
-      "position": "R",
-      "seasons": {
-        "20262027": {
-          "games_played": 6,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 12,
-          "blocked_shots": 0,
-          "points_per_game": 0.0,
-          "shots_per_game": 2.0,
-          "label": "2026-27"
-        },
-        "20252026": {
-          "games_played": 16,
-          "points": 5,
-          "goals": 5,
-          "assists": 0,
-          "shots": 25,
-          "blocked_shots": 0,
-          "points_per_game": 0.312,
-          "shots_per_game": 1.562,
-          "label": "2025-26"
-        },
-        "20242025": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2024-25"
-        }
-      },
-      "projection": {
-        "games_this_week": 4,
-        "weight_this_season": 1.0,
-        "prior_points_per_game": null,
-        "prior_games_pooled": 16,
-        "blended_points_per_game": 0.0,
-        "projected_points": 0.0
+        "blended_points_per_game": 0.25,
+        "projected_points": 1.0
       }
     },
     "8485414": {
@@ -24745,14 +24655,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 24,
-          "points": 14,
-          "goals": 5,
-          "assists": 9,
-          "shots": 53,
+          "games_played": 25,
+          "points": 16,
+          "goals": 6,
+          "assists": 10,
+          "shots": 58,
           "blocked_shots": 0,
-          "points_per_game": 0.583,
-          "shots_per_game": 2.208,
+          "points_per_game": 0.64,
+          "shots_per_game": 2.32,
           "label": "2026-27"
         },
         "20252026": {
@@ -24783,8 +24693,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.455,
         "prior_games_pooled": 77,
-        "blended_points_per_game": 0.583,
-        "projected_points": 2.33
+        "blended_points_per_game": 0.64,
+        "projected_points": 2.56
       }
     },
     "8482758": {
@@ -24793,14 +24703,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 23,
+          "games_played": 24,
           "points": 9,
           "goals": 3,
           "assists": 6,
-          "shots": 22,
+          "shots": 24,
           "blocked_shots": 0,
-          "points_per_game": 0.391,
-          "shots_per_game": 0.957,
+          "points_per_game": 0.375,
+          "shots_per_game": 1.0,
           "label": "2026-27"
         },
         "20252026": {
@@ -24831,8 +24741,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.298,
         "prior_games_pooled": 47,
-        "blended_points_per_game": 0.391,
-        "projected_points": 1.56
+        "blended_points_per_game": 0.375,
+        "projected_points": 1.5
       }
     },
     "8482148": {
@@ -24841,14 +24751,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 22,
+          "games_played": 23,
           "points": 10,
           "goals": 4,
           "assists": 6,
           "shots": 26,
           "blocked_shots": 0,
-          "points_per_game": 0.455,
-          "shots_per_game": 1.182,
+          "points_per_game": 0.435,
+          "shots_per_game": 1.13,
           "label": "2026-27"
         },
         "20252026": {
@@ -24879,8 +24789,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.238,
         "prior_games_pooled": 101,
-        "blended_points_per_game": 0.455,
-        "projected_points": 1.82
+        "blended_points_per_game": 0.435,
+        "projected_points": 1.74
       }
     },
     "8481481": {
@@ -24889,14 +24799,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 27,
+          "games_played": 28,
           "points": 7,
           "goals": 1,
           "assists": 6,
-          "shots": 30,
+          "shots": 32,
           "blocked_shots": 0,
-          "points_per_game": 0.259,
-          "shots_per_game": 1.111,
+          "points_per_game": 0.25,
+          "shots_per_game": 1.143,
           "label": "2026-27"
         },
         "20252026": {
@@ -24927,8 +24837,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.342,
         "prior_games_pooled": 114,
-        "blended_points_per_game": 0.259,
-        "projected_points": 1.04
+        "blended_points_per_game": 0.25,
+        "projected_points": 1.0
       }
     },
     "8471215": {
@@ -24937,14 +24847,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 23,
-          "points": 23,
-          "goals": 9,
-          "assists": 14,
-          "shots": 52,
+          "games_played": 24,
+          "points": 25,
+          "goals": 10,
+          "assists": 15,
+          "shots": 53,
           "blocked_shots": 0,
-          "points_per_game": 1.0,
-          "shots_per_game": 2.261,
+          "points_per_game": 1.042,
+          "shots_per_game": 2.208,
           "label": "2026-27"
         },
         "20252026": {
@@ -24975,8 +24885,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.895,
         "prior_games_pooled": 124,
-        "blended_points_per_game": 1.0,
-        "projected_points": 4.0
+        "blended_points_per_game": 1.042,
+        "projected_points": 4.17
       }
     },
     "8483487": {
@@ -24985,14 +24895,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 11,
+          "games_played": 12,
           "points": 4,
           "goals": 1,
           "assists": 3,
           "shots": 13,
           "blocked_shots": 0,
-          "points_per_game": 0.364,
-          "shots_per_game": 1.182,
+          "points_per_game": 0.333,
+          "shots_per_game": 1.083,
           "label": "2026-27"
         },
         "20252026": {
@@ -25020,11 +24930,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 0.55,
+        "weight_this_season": 0.6,
         "prior_points_per_game": 0.281,
         "prior_games_pooled": 32,
-        "blended_points_per_game": 0.327,
-        "projected_points": 1.31
+        "blended_points_per_game": 0.312,
+        "projected_points": 1.25
       }
     },
     "8478438": {
@@ -25033,14 +24943,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 27,
+          "games_played": 28,
           "points": 19,
           "goals": 10,
           "assists": 9,
-          "shots": 49,
+          "shots": 50,
           "blocked_shots": 0,
-          "points_per_game": 0.704,
-          "shots_per_game": 1.815,
+          "points_per_game": 0.679,
+          "shots_per_game": 1.786,
           "label": "2026-27"
         },
         "20252026": {
@@ -25071,8 +24981,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.471,
         "prior_games_pooled": 136,
-        "blended_points_per_game": 0.704,
-        "projected_points": 2.82
+        "blended_points_per_game": 0.679,
+        "projected_points": 2.72
       }
     },
     "8476483": {
@@ -25081,14 +24991,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 26,
-          "points": 15,
+          "games_played": 27,
+          "points": 16,
           "goals": 9,
-          "assists": 6,
-          "shots": 68,
+          "assists": 7,
+          "shots": 69,
           "blocked_shots": 0,
-          "points_per_game": 0.577,
-          "shots_per_game": 2.615,
+          "points_per_game": 0.593,
+          "shots_per_game": 2.556,
           "label": "2026-27"
         },
         "20252026": {
@@ -25119,8 +25029,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.837,
         "prior_games_pooled": 141,
-        "blended_points_per_game": 0.577,
-        "projected_points": 2.31
+        "blended_points_per_game": 0.593,
+        "projected_points": 2.37
       }
     },
     "8481582": {
@@ -25177,14 +25087,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 8,
+          "games_played": 9,
           "points": 5,
           "goals": 3,
           "assists": 2,
-          "shots": 11,
+          "shots": 17,
           "blocked_shots": 0,
-          "points_per_game": 0.625,
-          "shots_per_game": 1.375,
+          "points_per_game": 0.556,
+          "shots_per_game": 1.889,
           "label": "2026-27"
         },
         "20252026": {
@@ -25212,11 +25122,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 0.4,
+        "weight_this_season": 0.45,
         "prior_points_per_game": 0.909,
         "prior_games_pooled": 143,
-        "blended_points_per_game": 0.795,
-        "projected_points": 3.18
+        "blended_points_per_game": 0.75,
+        "projected_points": 3.0
       }
     },
     "8481725": {
@@ -25321,14 +25231,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 24,
+          "games_played": 25,
           "points": 10,
           "goals": 4,
           "assists": 6,
           "shots": 28,
-          "blocked_shots": 32,
-          "points_per_game": 0.417,
-          "shots_per_game": 1.167,
+          "blocked_shots": 39,
+          "points_per_game": 0.4,
+          "shots_per_game": 1.12,
           "label": "2026-27"
         },
         "20252026": {
@@ -25359,8 +25269,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.323,
         "prior_games_pooled": 133,
-        "blended_points_per_game": 0.417,
-        "projected_points": 1.67
+        "blended_points_per_game": 0.4,
+        "projected_points": 1.6
       }
     },
     "8474578": {
@@ -25369,14 +25279,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 27,
-          "points": 22,
+          "games_played": 28,
+          "points": 23,
           "goals": 3,
-          "assists": 19,
-          "shots": 58,
-          "blocked_shots": 17,
-          "points_per_game": 0.815,
-          "shots_per_game": 2.148,
+          "assists": 20,
+          "shots": 60,
+          "blocked_shots": 18,
+          "points_per_game": 0.821,
+          "shots_per_game": 2.143,
           "label": "2026-27"
         },
         "20252026": {
@@ -25407,8 +25317,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.758,
         "prior_games_pooled": 157,
-        "blended_points_per_game": 0.815,
-        "projected_points": 3.26
+        "blended_points_per_game": 0.821,
+        "projected_points": 3.28
       }
     },
     "8481527": {
@@ -25417,14 +25327,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 27,
-          "points": 13,
+          "games_played": 28,
+          "points": 14,
           "goals": 0,
-          "assists": 13,
-          "shots": 28,
+          "assists": 14,
+          "shots": 29,
           "blocked_shots": 38,
-          "points_per_game": 0.481,
-          "shots_per_game": 1.037,
+          "points_per_game": 0.5,
+          "shots_per_game": 1.036,
           "label": "2026-27"
         },
         "20252026": {
@@ -25455,8 +25365,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.22,
         "prior_games_pooled": 118,
-        "blended_points_per_game": 0.481,
-        "projected_points": 1.92
+        "blended_points_per_game": 0.5,
+        "projected_points": 2.0
       }
     },
     "8471724": {
@@ -25465,14 +25375,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 27,
+          "games_played": 28,
           "points": 13,
           "goals": 3,
           "assists": 10,
-          "shots": 54,
+          "shots": 57,
           "blocked_shots": 29,
-          "points_per_game": 0.481,
-          "shots_per_game": 2.0,
+          "points_per_game": 0.464,
+          "shots_per_game": 2.036,
           "label": "2026-27"
         },
         "20252026": {
@@ -25503,8 +25413,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.432,
         "prior_games_pooled": 148,
-        "blended_points_per_game": 0.481,
-        "projected_points": 1.92
+        "blended_points_per_game": 0.464,
+        "projected_points": 1.86
       }
     },
     "8481056": {
@@ -25513,14 +25423,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 18,
-          "points": 3,
-          "goals": 0,
+          "games_played": 19,
+          "points": 4,
+          "goals": 1,
           "assists": 3,
-          "shots": 17,
+          "shots": 19,
           "blocked_shots": 16,
-          "points_per_game": 0.167,
-          "shots_per_game": 0.944,
+          "points_per_game": 0.211,
+          "shots_per_game": 1.0,
           "label": "2026-27"
         },
         "20252026": {
@@ -25548,11 +25458,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 0.9,
+        "weight_this_season": 0.95,
         "prior_points_per_game": 0.146,
         "prior_games_pooled": 89,
-        "blended_points_per_game": 0.165,
-        "projected_points": 0.66
+        "blended_points_per_game": 0.208,
+        "projected_points": 0.83
       }
     },
     "8477845": {
@@ -25561,14 +25471,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 12,
+          "games_played": 13,
           "points": 1,
           "goals": 0,
           "assists": 1,
           "shots": 10,
           "blocked_shots": 21,
-          "points_per_game": 0.083,
-          "shots_per_game": 0.833,
+          "points_per_game": 0.077,
+          "shots_per_game": 0.769,
           "label": "2026-27"
         },
         "20252026": {
@@ -25596,11 +25506,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 0.6,
+        "weight_this_season": 0.65,
         "prior_points_per_game": 0.233,
         "prior_games_pooled": 150,
-        "blended_points_per_game": 0.143,
-        "projected_points": 0.57
+        "blended_points_per_game": 0.132,
+        "projected_points": 0.53
       }
     },
     "8482665": {
@@ -27581,10 +27491,10 @@
           "points": 2,
           "goals": 1,
           "assists": 1,
-          "shots": 23,
+          "shots": 24,
           "blocked_shots": 12,
           "points_per_game": 0.167,
-          "shots_per_game": 1.917,
+          "shots_per_game": 2.0,
           "label": "2026-27"
         },
         "20252026": {
@@ -27913,14 +27823,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 24,
+          "games_played": 25,
           "points": 12,
           "goals": 5,
           "assists": 7,
           "shots": 37,
           "blocked_shots": 0,
-          "points_per_game": 0.5,
-          "shots_per_game": 1.542,
+          "points_per_game": 0.48,
+          "shots_per_game": 1.48,
           "label": "2026-27"
         },
         "20252026": {
@@ -27951,8 +27861,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.365,
         "prior_games_pooled": 126,
-        "blended_points_per_game": 0.5,
-        "projected_points": 1.5
+        "blended_points_per_game": 0.48,
+        "projected_points": 1.44
       }
     },
     "8477402": {
@@ -27961,14 +27871,14 @@
       "position": "L",
       "seasons": {
         "20262027": {
-          "games_played": 25,
-          "points": 14,
+          "games_played": 26,
+          "points": 15,
           "goals": 7,
-          "assists": 7,
+          "assists": 8,
           "shots": 39,
           "blocked_shots": 0,
-          "points_per_game": 0.56,
-          "shots_per_game": 1.56,
+          "points_per_game": 0.577,
+          "shots_per_game": 1.5,
           "label": "2026-27"
         },
         "20252026": {
@@ -27999,8 +27909,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.669,
         "prior_games_pooled": 157,
-        "blended_points_per_game": 0.56,
-        "projected_points": 1.68
+        "blended_points_per_game": 0.577,
+        "projected_points": 1.73
       }
     },
     "8479346": {
@@ -28057,14 +27967,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 26,
+          "games_played": 27,
           "points": 8,
           "goals": 6,
           "assists": 2,
-          "shots": 37,
+          "shots": 38,
           "blocked_shots": 0,
-          "points_per_game": 0.308,
-          "shots_per_game": 1.423,
+          "points_per_game": 0.296,
+          "shots_per_game": 1.407,
           "label": "2026-27"
         },
         "20252026": {
@@ -28095,8 +28005,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.288,
         "prior_games_pooled": 73,
-        "blended_points_per_game": 0.308,
-        "projected_points": 0.92
+        "blended_points_per_game": 0.296,
+        "projected_points": 0.89
       }
     },
     "8482077": {
@@ -28105,14 +28015,14 @@
       "position": "L",
       "seasons": {
         "20262027": {
-          "games_played": 27,
+          "games_played": 28,
           "points": 22,
           "goals": 9,
           "assists": 13,
-          "shots": 64,
+          "shots": 66,
           "blocked_shots": 0,
-          "points_per_game": 0.815,
-          "shots_per_game": 2.37,
+          "points_per_game": 0.786,
+          "shots_per_game": 2.357,
           "label": "2026-27"
         },
         "20252026": {
@@ -28143,8 +28053,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.838,
         "prior_games_pooled": 136,
-        "blended_points_per_game": 0.815,
-        "projected_points": 2.44
+        "blended_points_per_game": 0.786,
+        "projected_points": 2.36
       }
     },
     "8477527": {
@@ -28201,14 +28111,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 16,
-          "points": 6,
+          "games_played": 17,
+          "points": 7,
           "goals": 2,
-          "assists": 4,
-          "shots": 21,
+          "assists": 5,
+          "shots": 22,
           "blocked_shots": 0,
-          "points_per_game": 0.375,
-          "shots_per_game": 1.312,
+          "points_per_game": 0.412,
+          "shots_per_game": 1.294,
           "label": "2026-27"
         },
         "20252026": {
@@ -28239,8 +28149,8 @@
         "weight_this_season": 1.0,
         "prior_points_per_game": null,
         "prior_games_pooled": 5,
-        "blended_points_per_game": 0.375,
-        "projected_points": 1.12
+        "blended_points_per_game": 0.412,
+        "projected_points": 1.24
       }
     },
     "8481580": {
@@ -28249,14 +28159,14 @@
       "position": "L",
       "seasons": {
         "20262027": {
-          "games_played": 24,
+          "games_played": 25,
           "points": 11,
           "goals": 3,
           "assists": 8,
-          "shots": 32,
+          "shots": 34,
           "blocked_shots": 0,
-          "points_per_game": 0.458,
-          "shots_per_game": 1.333,
+          "points_per_game": 0.44,
+          "shots_per_game": 1.36,
           "label": "2026-27"
         },
         "20252026": {
@@ -28287,8 +28197,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.644,
         "prior_games_pooled": 160,
-        "blended_points_per_game": 0.458,
-        "projected_points": 1.37
+        "blended_points_per_game": 0.44,
+        "projected_points": 1.32
       }
     },
     "8482745": {
@@ -28297,14 +28207,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 27,
+          "games_played": 28,
           "points": 15,
           "goals": 9,
           "assists": 6,
-          "shots": 60,
+          "shots": 63,
           "blocked_shots": 0,
-          "points_per_game": 0.556,
-          "shots_per_game": 2.222,
+          "points_per_game": 0.536,
+          "shots_per_game": 2.25,
           "label": "2026-27"
         },
         "20252026": {
@@ -28335,8 +28245,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.616,
         "prior_games_pooled": 151,
-        "blended_points_per_game": 0.556,
-        "projected_points": 1.67
+        "blended_points_per_game": 0.536,
+        "projected_points": 1.61
       }
     },
     "8482089": {
@@ -28345,14 +28255,14 @@
       "position": "L",
       "seasons": {
         "20262027": {
-          "games_played": 27,
-          "points": 21,
-          "goals": 5,
+          "games_played": 28,
+          "points": 22,
+          "goals": 6,
           "assists": 16,
-          "shots": 43,
+          "shots": 45,
           "blocked_shots": 0,
-          "points_per_game": 0.778,
-          "shots_per_game": 1.593,
+          "points_per_game": 0.786,
+          "shots_per_game": 1.607,
           "label": "2026-27"
         },
         "20252026": {
@@ -28383,8 +28293,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.543,
         "prior_games_pooled": 151,
-        "blended_points_per_game": 0.778,
-        "projected_points": 2.33
+        "blended_points_per_game": 0.786,
+        "projected_points": 2.36
       }
     },
     "8483516": {
@@ -28393,14 +28303,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 24,
-          "points": 20,
+          "games_played": 25,
+          "points": 21,
           "goals": 14,
-          "assists": 6,
-          "shots": 53,
+          "assists": 7,
+          "shots": 56,
           "blocked_shots": 0,
-          "points_per_game": 0.833,
-          "shots_per_game": 2.208,
+          "points_per_game": 0.84,
+          "shots_per_game": 2.24,
           "label": "2026-27"
         },
         "20252026": {
@@ -28431,8 +28341,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.714,
         "prior_games_pooled": 77,
-        "blended_points_per_game": 0.833,
-        "projected_points": 2.5
+        "blended_points_per_game": 0.84,
+        "projected_points": 2.52
       }
     },
     "8484230": {
@@ -28489,14 +28399,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 27,
+          "games_played": 28,
           "points": 10,
           "goals": 5,
           "assists": 5,
-          "shots": 32,
+          "shots": 33,
           "blocked_shots": 0,
-          "points_per_game": 0.37,
-          "shots_per_game": 1.185,
+          "points_per_game": 0.357,
+          "shots_per_game": 1.179,
           "label": "2026-27"
         },
         "20252026": {
@@ -28527,8 +28437,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.517,
         "prior_games_pooled": 145,
-        "blended_points_per_game": 0.37,
-        "projected_points": 1.11
+        "blended_points_per_game": 0.357,
+        "projected_points": 1.07
       }
     },
     "8480023": {
@@ -28537,14 +28447,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 27,
+          "games_played": 28,
           "points": 28,
           "goals": 6,
           "assists": 22,
           "shots": 37,
           "blocked_shots": 0,
-          "points_per_game": 1.037,
-          "shots_per_game": 1.37,
+          "points_per_game": 1.0,
+          "shots_per_game": 1.321,
           "label": "2026-27"
         },
         "20252026": {
@@ -28575,8 +28485,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 1.082,
         "prior_games_pooled": 134,
-        "blended_points_per_game": 1.037,
-        "projected_points": 3.11
+        "blended_points_per_game": 1.0,
+        "projected_points": 3.0
       }
     },
     "8480281": {
@@ -28585,14 +28495,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 17,
+          "games_played": 18,
           "points": 3,
           "goals": 0,
           "assists": 3,
           "shots": 18,
           "blocked_shots": 0,
-          "points_per_game": 0.176,
-          "shots_per_game": 1.059,
+          "points_per_game": 0.167,
+          "shots_per_game": 1.0,
           "label": "2026-27"
         },
         "20252026": {
@@ -28620,11 +28530,11 @@
       },
       "projection": {
         "games_this_week": 3,
-        "weight_this_season": 0.85,
+        "weight_this_season": 0.9,
         "prior_points_per_game": 0.2,
         "prior_games_pooled": 145,
-        "blended_points_per_game": 0.18,
-        "projected_points": 0.54
+        "blended_points_per_game": 0.17,
+        "projected_points": 0.51
       }
     },
     "8482111": {
@@ -28633,14 +28543,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 24,
+          "games_played": 25,
           "points": 15,
           "goals": 4,
           "assists": 11,
-          "shots": 35,
+          "shots": 37,
           "blocked_shots": 29,
-          "points_per_game": 0.625,
-          "shots_per_game": 1.458,
+          "points_per_game": 0.6,
+          "shots_per_game": 1.48,
           "label": "2026-27"
         },
         "20252026": {
@@ -28671,8 +28581,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.193,
         "prior_games_pooled": 114,
-        "blended_points_per_game": 0.625,
-        "projected_points": 1.88
+        "blended_points_per_game": 0.6,
+        "projected_points": 1.8
       }
     },
     "8481598": {
@@ -28681,14 +28591,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 27,
-          "points": 19,
+          "games_played": 28,
+          "points": 20,
           "goals": 8,
-          "assists": 11,
-          "shots": 56,
-          "blocked_shots": 39,
-          "points_per_game": 0.704,
-          "shots_per_game": 2.074,
+          "assists": 12,
+          "shots": 58,
+          "blocked_shots": 40,
+          "points_per_game": 0.714,
+          "shots_per_game": 2.071,
           "label": "2026-27"
         },
         "20252026": {
@@ -28719,8 +28629,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.423,
         "prior_games_pooled": 149,
-        "blended_points_per_game": 0.704,
-        "projected_points": 2.11
+        "blended_points_per_game": 0.714,
+        "projected_points": 2.14
       }
     },
     "8478443": {
@@ -28729,14 +28639,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 24,
+          "games_played": 25,
           "points": 4,
           "goals": 1,
           "assists": 3,
           "shots": 23,
-          "blocked_shots": 30,
-          "points_per_game": 0.167,
-          "shots_per_game": 0.958,
+          "blocked_shots": 31,
+          "points_per_game": 0.16,
+          "shots_per_game": 0.92,
           "label": "2026-27"
         },
         "20252026": {
@@ -28745,7 +28655,7 @@
           "goals": 0,
           "assists": 7,
           "shots": 66,
-          "blocked_shots": 98,
+          "blocked_shots": 0,
           "points_per_game": 0.127,
           "shots_per_game": 1.2,
           "label": "2025-26"
@@ -28767,8 +28677,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.138,
         "prior_games_pooled": 138,
-        "blended_points_per_game": 0.167,
-        "projected_points": 0.5
+        "blended_points_per_game": 0.16,
+        "projected_points": 0.48
       }
     },
     "8475764": {
@@ -28777,14 +28687,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 27,
+          "games_played": 28,
           "points": 6,
           "goals": 0,
           "assists": 6,
           "shots": 24,
-          "blocked_shots": 28,
-          "points_per_game": 0.222,
-          "shots_per_game": 0.889,
+          "blocked_shots": 30,
+          "points_per_game": 0.214,
+          "shots_per_game": 0.857,
           "label": "2026-27"
         },
         "20252026": {
@@ -28815,8 +28725,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.467,
         "prior_games_pooled": 150,
-        "blended_points_per_game": 0.222,
-        "projected_points": 0.67
+        "blended_points_per_game": 0.214,
+        "projected_points": 0.64
       }
     },
     "8484790": {
@@ -28873,14 +28783,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 10,
+          "games_played": 11,
           "points": 9,
           "goals": 2,
           "assists": 7,
           "shots": 20,
           "blocked_shots": 7,
-          "points_per_game": 0.9,
-          "shots_per_game": 2.0,
+          "points_per_game": 0.818,
+          "shots_per_game": 1.818,
           "label": "2026-27"
         },
         "20252026": {
@@ -28908,11 +28818,11 @@
       },
       "projection": {
         "games_this_week": 3,
-        "weight_this_season": 0.5,
+        "weight_this_season": 0.55,
         "prior_points_per_game": 0.23,
         "prior_games_pooled": 74,
-        "blended_points_per_game": 0.565,
-        "projected_points": 1.69
+        "blended_points_per_game": 0.553,
+        "projected_points": 1.66
       }
     },
     "8476892": {
@@ -28921,14 +28831,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 25,
-          "points": 6,
-          "goals": 0,
+          "games_played": 26,
+          "points": 7,
+          "goals": 1,
           "assists": 6,
-          "shots": 32,
-          "blocked_shots": 52,
-          "points_per_game": 0.24,
-          "shots_per_game": 1.28,
+          "shots": 35,
+          "blocked_shots": 53,
+          "points_per_game": 0.269,
+          "shots_per_game": 1.346,
           "label": "2026-27"
         },
         "20252026": {
@@ -28959,56 +28869,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.383,
         "prior_games_pooled": 141,
-        "blended_points_per_game": 0.24,
-        "projected_points": 0.72
-      }
-    },
-    "8480157": {
-      "name": "Calle Rosen",
-      "team": "STL",
-      "position": "D",
-      "seasons": {
-        "20262027": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2026-27"
-        },
-        "20252026": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2025-26"
-        },
-        "20242025": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2024-25"
-        }
-      },
-      "projection": {
-        "games_this_week": 3,
-        "weight_this_season": 0.0,
-        "prior_points_per_game": null,
-        "prior_games_pooled": 0,
-        "blended_points_per_game": null,
-        "projected_points": null
+        "blended_points_per_game": 0.269,
+        "projected_points": 0.81
       }
     },
     "8481006": {
@@ -29057,6 +28919,54 @@
         "prior_games_pooled": 107,
         "blended_points_per_game": 0.224,
         "projected_points": 0.67
+      }
+    },
+    "8481720": {
+      "name": "Nick Abruzzese",
+      "team": "TBL",
+      "position": "C",
+      "seasons": {
+        "20262027": {
+          "games_played": 1,
+          "points": 0,
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "blocked_shots": 0,
+          "points_per_game": 0.0,
+          "shots_per_game": 1.0,
+          "label": "2026-27"
+        },
+        "20252026": {
+          "games_played": 0,
+          "points": 0,
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "blocked_shots": 0,
+          "points_per_game": null,
+          "shots_per_game": null,
+          "label": "2025-26"
+        },
+        "20242025": {
+          "games_played": 0,
+          "points": 0,
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "blocked_shots": 0,
+          "points_per_game": null,
+          "shots_per_game": null,
+          "label": "2024-25"
+        }
+      },
+      "projection": {
+        "games_this_week": 2,
+        "weight_this_season": 1.0,
+        "prior_points_per_game": null,
+        "prior_games_pooled": 0,
+        "blended_points_per_game": 0.0,
+        "projected_points": 0.0
       }
     },
     "8478519": {
@@ -29161,14 +29071,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 21,
+          "games_played": 22,
           "points": 4,
           "goals": 1,
           "assists": 3,
-          "shots": 34,
+          "shots": 36,
           "blocked_shots": 0,
-          "points_per_game": 0.19,
-          "shots_per_game": 1.619,
+          "points_per_game": 0.182,
+          "shots_per_game": 1.636,
           "label": "2026-27"
         },
         "20252026": {
@@ -29199,8 +29109,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.167,
         "prior_games_pooled": 156,
-        "blended_points_per_game": 0.19,
-        "projected_points": 0.38
+        "blended_points_per_game": 0.182,
+        "projected_points": 0.36
       }
     },
     "8482201": {
@@ -29209,13 +29119,13 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 23,
+          "games_played": 24,
           "points": 5,
           "goals": 2,
           "assists": 3,
-          "shots": 23,
+          "shots": 24,
           "blocked_shots": 0,
-          "points_per_game": 0.217,
+          "points_per_game": 0.208,
           "shots_per_game": 1.0,
           "label": "2026-27"
         },
@@ -29247,8 +29157,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.396,
         "prior_games_pooled": 134,
-        "blended_points_per_game": 0.217,
-        "projected_points": 0.43
+        "blended_points_per_game": 0.208,
+        "projected_points": 0.42
       }
     },
     "8476826": {
@@ -29257,14 +29167,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 9,
+          "games_played": 10,
           "points": 2,
           "goals": 1,
           "assists": 1,
-          "shots": 11,
+          "shots": 12,
           "blocked_shots": 0,
-          "points_per_game": 0.222,
-          "shots_per_game": 1.222,
+          "points_per_game": 0.2,
+          "shots_per_game": 1.2,
           "label": "2026-27"
         },
         "20252026": {
@@ -29292,11 +29202,11 @@
       },
       "projection": {
         "games_this_week": 2,
-        "weight_this_season": 0.45,
+        "weight_this_season": 0.5,
         "prior_points_per_game": 0.424,
         "prior_games_pooled": 139,
-        "blended_points_per_game": 0.333,
-        "projected_points": 0.67
+        "blended_points_per_game": 0.312,
+        "projected_points": 0.62
       }
     },
     "8477404": {
@@ -29305,14 +29215,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 26,
-          "points": 32,
+          "games_played": 27,
+          "points": 33,
           "goals": 15,
-          "assists": 17,
-          "shots": 67,
+          "assists": 18,
+          "shots": 69,
           "blocked_shots": 0,
-          "points_per_game": 1.231,
-          "shots_per_game": 2.577,
+          "points_per_game": 1.222,
+          "shots_per_game": 2.556,
           "label": "2026-27"
         },
         "20252026": {
@@ -29343,8 +29253,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 1.043,
         "prior_games_pooled": 161,
-        "blended_points_per_game": 1.231,
-        "projected_points": 2.46
+        "blended_points_per_game": 1.222,
+        "projected_points": 2.44
       }
     },
     "8479542": {
@@ -29443,6 +29353,54 @@
         "projected_points": 1.08
       }
     },
+    "8483752": {
+      "name": "Dominic James",
+      "team": "TBL",
+      "position": "C",
+      "seasons": {
+        "20262027": {
+          "games_played": 7,
+          "points": 2,
+          "goals": 0,
+          "assists": 2,
+          "shots": 7,
+          "blocked_shots": 0,
+          "points_per_game": 0.286,
+          "shots_per_game": 1.0,
+          "label": "2026-27"
+        },
+        "20252026": {
+          "games_played": 43,
+          "points": 15,
+          "goals": 7,
+          "assists": 8,
+          "shots": 56,
+          "blocked_shots": 0,
+          "points_per_game": 0.349,
+          "shots_per_game": 1.302,
+          "label": "2025-26"
+        },
+        "20242025": {
+          "games_played": 0,
+          "points": 0,
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "blocked_shots": 0,
+          "points_per_game": null,
+          "shots_per_game": null,
+          "label": "2024-25"
+        }
+      },
+      "projection": {
+        "games_this_week": 2,
+        "weight_this_season": 0.35,
+        "prior_points_per_game": 0.349,
+        "prior_games_pooled": 43,
+        "blended_points_per_game": 0.327,
+        "projected_points": 0.65
+      }
+    },
     "8476453": {
       "name": "Nikita Kucherov",
       "team": "TBL",
@@ -29497,13 +29455,13 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 1,
-          "points": 0,
-          "goals": 0,
+          "games_played": 2,
+          "points": 1,
+          "goals": 1,
           "assists": 0,
-          "shots": 2,
+          "shots": 4,
           "blocked_shots": 0,
-          "points_per_game": 0.0,
+          "points_per_game": 0.5,
           "shots_per_game": 2.0,
           "label": "2026-27"
         },
@@ -29535,8 +29493,8 @@
         "weight_this_season": 1.0,
         "prior_points_per_game": null,
         "prior_games_pooled": 0,
-        "blended_points_per_game": 0.0,
-        "projected_points": 0.0
+        "blended_points_per_game": 0.5,
+        "projected_points": 1.0
       }
     },
     "8481624": {
@@ -29545,14 +29503,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 26,
+          "games_played": 27,
           "points": 8,
           "goals": 5,
           "assists": 3,
-          "shots": 35,
+          "shots": 38,
           "blocked_shots": 0,
-          "points_per_game": 0.308,
-          "shots_per_game": 1.346,
+          "points_per_game": 0.296,
+          "shots_per_game": 1.407,
           "label": "2026-27"
         },
         "20252026": {
@@ -29583,8 +29541,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.446,
         "prior_games_pooled": 157,
-        "blended_points_per_game": 0.308,
-        "projected_points": 0.62
+        "blended_points_per_game": 0.296,
+        "projected_points": 0.59
       }
     },
     "8484770": {
@@ -29593,14 +29551,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 9,
-          "points": 3,
-          "goals": 2,
+          "games_played": 10,
+          "points": 4,
+          "goals": 3,
           "assists": 1,
-          "shots": 7,
+          "shots": 8,
           "blocked_shots": 0,
-          "points_per_game": 0.333,
-          "shots_per_game": 0.778,
+          "points_per_game": 0.4,
+          "shots_per_game": 0.8,
           "label": "2026-27"
         },
         "20252026": {
@@ -29631,8 +29589,8 @@
         "weight_this_season": 1.0,
         "prior_points_per_game": null,
         "prior_games_pooled": 0,
-        "blended_points_per_game": 0.333,
-        "projected_points": 0.67
+        "blended_points_per_game": 0.4,
+        "projected_points": 0.8
       }
     },
     "8478010": {
@@ -29641,14 +29599,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 23,
-          "points": 19,
+          "games_played": 24,
+          "points": 20,
           "goals": 5,
-          "assists": 14,
-          "shots": 48,
+          "assists": 15,
+          "shots": 49,
           "blocked_shots": 0,
-          "points_per_game": 0.826,
-          "shots_per_game": 2.087,
+          "points_per_game": 0.833,
+          "shots_per_game": 2.042,
           "label": "2026-27"
         },
         "20252026": {
@@ -29679,8 +29637,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.943,
         "prior_games_pooled": 140,
-        "blended_points_per_game": 0.826,
-        "projected_points": 1.65
+        "blended_points_per_game": 0.833,
+        "projected_points": 1.67
       }
     },
     "8477149": {
@@ -29689,14 +29647,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 10,
-          "points": 2,
+          "games_played": 11,
+          "points": 3,
           "goals": 1,
-          "assists": 1,
-          "shots": 6,
+          "assists": 2,
+          "shots": 7,
           "blocked_shots": 0,
-          "points_per_game": 0.2,
-          "shots_per_game": 0.6,
+          "points_per_game": 0.273,
+          "shots_per_game": 0.636,
           "label": "2026-27"
         },
         "20252026": {
@@ -29724,11 +29682,11 @@
       },
       "projection": {
         "games_this_week": 2,
-        "weight_this_season": 0.5,
+        "weight_this_season": 0.55,
         "prior_points_per_game": 0.185,
         "prior_games_pooled": 27,
-        "blended_points_per_game": 0.193,
-        "projected_points": 0.39
+        "blended_points_per_game": 0.233,
+        "projected_points": 0.47
       }
     },
     "8479705": {
@@ -29737,14 +29695,14 @@
       "position": "L",
       "seasons": {
         "20262027": {
-          "games_played": 23,
+          "games_played": 24,
           "points": 3,
           "goals": 0,
           "assists": 3,
           "shots": 21,
           "blocked_shots": 0,
-          "points_per_game": 0.13,
-          "shots_per_game": 0.913,
+          "points_per_game": 0.125,
+          "shots_per_game": 0.875,
           "label": "2026-27"
         },
         "20252026": {
@@ -29775,8 +29733,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.2,
         "prior_games_pooled": 50,
-        "blended_points_per_game": 0.13,
-        "projected_points": 0.26
+        "blended_points_per_game": 0.125,
+        "projected_points": 0.25
       }
     },
     "8474590": {
@@ -29785,14 +29743,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 26,
-          "points": 21,
+          "games_played": 27,
+          "points": 22,
           "goals": 7,
-          "assists": 14,
-          "shots": 61,
+          "assists": 15,
+          "shots": 62,
           "blocked_shots": 28,
-          "points_per_game": 0.808,
-          "shots_per_game": 2.346,
+          "points_per_game": 0.815,
+          "shots_per_game": 2.296,
           "label": "2026-27"
         },
         "20252026": {
@@ -29823,8 +29781,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.74,
         "prior_games_pooled": 150,
-        "blended_points_per_game": 0.808,
-        "projected_points": 1.62
+        "blended_points_per_game": 0.815,
+        "projected_points": 1.63
       }
     },
     "8478416": {
@@ -29881,14 +29839,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 15,
+          "games_played": 16,
           "points": 4,
           "goals": 0,
           "assists": 4,
           "shots": 25,
           "blocked_shots": 20,
-          "points_per_game": 0.267,
-          "shots_per_game": 1.667,
+          "points_per_game": 0.25,
+          "shots_per_game": 1.562,
           "label": "2026-27"
         },
         "20252026": {
@@ -29916,11 +29874,11 @@
       },
       "projection": {
         "games_this_week": 2,
-        "weight_this_season": 0.75,
+        "weight_this_season": 0.8,
         "prior_points_per_game": 0.25,
         "prior_games_pooled": 40,
-        "blended_points_per_game": 0.263,
-        "projected_points": 0.53
+        "blended_points_per_game": 0.25,
+        "projected_points": 0.5
       }
     },
     "8480426": {
@@ -29929,14 +29887,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 25,
+          "games_played": 26,
           "points": 14,
           "goals": 4,
           "assists": 10,
           "shots": 36,
-          "blocked_shots": 33,
-          "points_per_game": 0.56,
-          "shots_per_game": 1.44,
+          "blocked_shots": 34,
+          "points_per_game": 0.538,
+          "shots_per_game": 1.385,
           "label": "2026-27"
         },
         "20252026": {
@@ -29967,8 +29925,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.414,
         "prior_games_pooled": 70,
-        "blended_points_per_game": 0.56,
-        "projected_points": 1.12
+        "blended_points_per_game": 0.538,
+        "projected_points": 1.08
       }
     },
     "8475167": {
@@ -30025,14 +29983,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 11,
+          "games_played": 12,
           "points": 0,
           "goals": 0,
           "assists": 0,
-          "shots": 3,
-          "blocked_shots": 4,
+          "shots": 4,
+          "blocked_shots": 5,
           "points_per_game": 0.0,
-          "shots_per_game": 0.273,
+          "shots_per_game": 0.333,
           "label": "2026-27"
         },
         "20252026": {
@@ -30060,11 +30018,11 @@
       },
       "projection": {
         "games_this_week": 2,
-        "weight_this_season": 0.55,
+        "weight_this_season": 0.6,
         "prior_points_per_game": 0.246,
         "prior_games_pooled": 126,
-        "blended_points_per_game": 0.111,
-        "projected_points": 0.22
+        "blended_points_per_game": 0.098,
+        "projected_points": 0.2
       }
     },
     "8474151": {
@@ -30073,14 +30031,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 26,
+          "games_played": 27,
           "points": 6,
           "goals": 2,
           "assists": 4,
           "shots": 19,
-          "blocked_shots": 30,
-          "points_per_game": 0.231,
-          "shots_per_game": 0.731,
+          "blocked_shots": 31,
+          "points_per_game": 0.222,
+          "shots_per_game": 0.704,
           "label": "2026-27"
         },
         "20252026": {
@@ -30111,8 +30069,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.4,
         "prior_games_pooled": 130,
-        "blended_points_per_game": 0.231,
-        "projected_points": 0.46
+        "blended_points_per_game": 0.222,
+        "projected_points": 0.44
       }
     },
     "8482655": {
@@ -30121,14 +30079,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 26,
+          "games_played": 27,
           "points": 1,
           "goals": 0,
           "assists": 1,
-          "shots": 27,
-          "blocked_shots": 33,
-          "points_per_game": 0.038,
-          "shots_per_game": 1.038,
+          "shots": 28,
+          "blocked_shots": 36,
+          "points_per_game": 0.037,
+          "shots_per_game": 1.037,
           "label": "2026-27"
         },
         "20252026": {
@@ -30159,8 +30117,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.323,
         "prior_games_pooled": 133,
-        "blended_points_per_game": 0.038,
-        "projected_points": 0.08
+        "blended_points_per_game": 0.037,
+        "projected_points": 0.07
       }
     },
     "8476927": {
@@ -31156,7 +31114,7 @@
           "goals": 7,
           "assists": 34,
           "shots": 126,
-          "blocked_shots": 0,
+          "blocked_shots": 131,
           "points_per_game": 0.5,
           "shots_per_game": 1.537,
           "label": "2024-25"
@@ -31252,7 +31210,7 @@
           "goals": 3,
           "assists": 4,
           "shots": 55,
-          "blocked_shots": 66,
+          "blocked_shots": 0,
           "points_per_game": 0.106,
           "shots_per_game": 0.833,
           "label": "2024-25"
@@ -31321,14 +31279,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 2,
+          "games_played": 3,
           "points": 1,
           "goals": 1,
           "assists": 0,
-          "shots": 3,
+          "shots": 7,
           "blocked_shots": 0,
-          "points_per_game": 0.5,
-          "shots_per_game": 1.5,
+          "points_per_game": 0.333,
+          "shots_per_game": 2.333,
           "label": "2026-27"
         },
         "20252026": {
@@ -31359,8 +31317,8 @@
         "weight_this_season": 1.0,
         "prior_points_per_game": null,
         "prior_games_pooled": 0,
-        "blended_points_per_game": 0.5,
-        "projected_points": 2.0
+        "blended_points_per_game": 0.333,
+        "projected_points": 1.33
       }
     },
     "8484388": {
@@ -31465,14 +31423,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 25,
+          "games_played": 26,
           "points": 31,
           "goals": 15,
           "assists": 16,
-          "shots": 43,
+          "shots": 47,
           "blocked_shots": 0,
-          "points_per_game": 1.24,
-          "shots_per_game": 1.72,
+          "points_per_game": 1.192,
+          "shots_per_game": 1.808,
           "label": "2026-27"
         },
         "20252026": {
@@ -31503,8 +31461,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.837,
         "prior_games_pooled": 129,
-        "blended_points_per_game": 1.24,
-        "projected_points": 4.96
+        "blended_points_per_game": 1.192,
+        "projected_points": 4.77
       }
     },
     "8478474": {
@@ -31513,14 +31471,14 @@
       "position": "L",
       "seasons": {
         "20262027": {
-          "games_played": 29,
+          "games_played": 30,
           "points": 10,
           "goals": 5,
           "assists": 5,
-          "shots": 49,
+          "shots": 51,
           "blocked_shots": 0,
-          "points_per_game": 0.345,
-          "shots_per_game": 1.69,
+          "points_per_game": 0.333,
+          "shots_per_game": 1.7,
           "label": "2026-27"
         },
         "20252026": {
@@ -31551,8 +31509,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.383,
         "prior_games_pooled": 162,
-        "blended_points_per_game": 0.345,
-        "projected_points": 1.38
+        "blended_points_per_game": 0.333,
+        "projected_points": 1.33
       }
     },
     "8482699": {
@@ -31561,14 +31519,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 23,
-          "points": 17,
+          "games_played": 24,
+          "points": 18,
           "goals": 7,
-          "assists": 10,
-          "shots": 58,
+          "assists": 11,
+          "shots": 62,
           "blocked_shots": 0,
-          "points_per_game": 0.739,
-          "shots_per_game": 2.522,
+          "points_per_game": 0.75,
+          "shots_per_game": 2.583,
           "label": "2026-27"
         },
         "20252026": {
@@ -31599,8 +31557,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.893,
         "prior_games_pooled": 149,
-        "blended_points_per_game": 0.739,
-        "projected_points": 2.96
+        "blended_points_per_game": 0.75,
+        "projected_points": 3.0
       }
     },
     "8480849": {
@@ -31609,14 +31567,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 29,
+          "games_played": 30,
           "points": 14,
           "goals": 4,
           "assists": 10,
-          "shots": 60,
+          "shots": 62,
           "blocked_shots": 0,
-          "points_per_game": 0.483,
-          "shots_per_game": 2.069,
+          "points_per_game": 0.467,
+          "shots_per_game": 2.067,
           "label": "2026-27"
         },
         "20252026": {
@@ -31647,8 +31605,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.477,
         "prior_games_pooled": 149,
-        "blended_points_per_game": 0.483,
-        "projected_points": 1.93
+        "blended_points_per_game": 0.467,
+        "projected_points": 1.87
       }
     },
     "8479343": {
@@ -31657,14 +31615,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 28,
-          "points": 31,
-          "goals": 6,
+          "games_played": 29,
+          "points": 33,
+          "goals": 8,
           "assists": 25,
-          "shots": 71,
+          "shots": 74,
           "blocked_shots": 0,
-          "points_per_game": 1.107,
-          "shots_per_game": 2.536,
+          "points_per_game": 1.138,
+          "shots_per_game": 2.552,
           "label": "2026-27"
         },
         "20252026": {
@@ -31695,8 +31653,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 1.092,
         "prior_games_pooled": 163,
-        "blended_points_per_game": 1.107,
-        "projected_points": 4.43
+        "blended_points_per_game": 1.138,
+        "projected_points": 4.55
       }
     },
     "8475314": {
@@ -31705,14 +31663,14 @@
       "position": "L",
       "seasons": {
         "20262027": {
-          "games_played": 29,
-          "points": 14,
-          "goals": 5,
-          "assists": 9,
-          "shots": 62,
+          "games_played": 30,
+          "points": 16,
+          "goals": 6,
+          "assists": 10,
+          "shots": 63,
           "blocked_shots": 0,
-          "points_per_game": 0.483,
-          "shots_per_game": 2.138,
+          "points_per_game": 0.533,
+          "shots_per_game": 2.1,
           "label": "2026-27"
         },
         "20252026": {
@@ -31743,8 +31701,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.585,
         "prior_games_pooled": 164,
-        "blended_points_per_game": 0.483,
-        "projected_points": 1.93
+        "blended_points_per_game": 0.533,
+        "projected_points": 2.13
       }
     },
     "8480855": {
@@ -31753,14 +31711,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 29,
-          "points": 8,
+          "games_played": 30,
+          "points": 10,
           "goals": 4,
-          "assists": 4,
-          "shots": 27,
+          "assists": 6,
+          "shots": 28,
           "blocked_shots": 0,
-          "points_per_game": 0.276,
-          "shots_per_game": 0.931,
+          "points_per_game": 0.333,
+          "shots_per_game": 0.933,
           "label": "2026-27"
         },
         "20252026": {
@@ -31791,8 +31749,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.331,
         "prior_games_pooled": 157,
-        "blended_points_per_game": 0.276,
-        "projected_points": 1.1
+        "blended_points_per_game": 0.333,
+        "projected_points": 1.33
       }
     },
     "8477070": {
@@ -31897,14 +31855,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 29,
-          "points": 8,
+          "games_played": 30,
+          "points": 9,
           "goals": 2,
-          "assists": 6,
-          "shots": 28,
+          "assists": 7,
+          "shots": 30,
           "blocked_shots": 0,
-          "points_per_game": 0.276,
-          "shots_per_game": 0.966,
+          "points_per_game": 0.3,
+          "shots_per_game": 1.0,
           "label": "2026-27"
         },
         "20252026": {
@@ -31935,8 +31893,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.284,
         "prior_games_pooled": 162,
-        "blended_points_per_game": 0.276,
-        "projected_points": 1.1
+        "blended_points_per_game": 0.3,
+        "projected_points": 1.2
       }
     },
     "8476389": {
@@ -31945,14 +31903,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 29,
-          "points": 18,
-          "goals": 7,
-          "assists": 11,
-          "shots": 59,
+          "games_played": 30,
+          "points": 21,
+          "goals": 9,
+          "assists": 12,
+          "shots": 62,
           "blocked_shots": 0,
-          "points_per_game": 0.621,
-          "shots_per_game": 2.034,
+          "points_per_game": 0.7,
+          "shots_per_game": 2.067,
           "label": "2026-27"
         },
         "20252026": {
@@ -31983,8 +31941,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.752,
         "prior_games_pooled": 149,
-        "blended_points_per_game": 0.621,
-        "projected_points": 2.48
+        "blended_points_per_game": 0.7,
+        "projected_points": 2.8
       }
     },
     "8479977": {
@@ -31993,14 +31951,14 @@
       "position": "R",
       "seasons": {
         "20262027": {
-          "games_played": 20,
+          "games_played": 21,
           "points": 13,
           "goals": 3,
           "assists": 10,
-          "shots": 32,
+          "shots": 33,
           "blocked_shots": 0,
-          "points_per_game": 0.65,
-          "shots_per_game": 1.6,
+          "points_per_game": 0.619,
+          "shots_per_game": 1.571,
           "label": "2026-27"
         },
         "20252026": {
@@ -32028,11 +31986,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 1.0,
+        "weight_this_season": 1,
         "prior_points_per_game": 0.366,
         "prior_games_pooled": 71,
-        "blended_points_per_game": 0.65,
-        "projected_points": 2.6
+        "blended_points_per_game": 0.619,
+        "projected_points": 2.48
       }
     },
     "8485010": {
@@ -32041,14 +31999,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 3,
-          "points": 0,
+          "games_played": 4,
+          "points": 1,
           "goals": 0,
-          "assists": 0,
-          "shots": 2,
+          "assists": 1,
+          "shots": 4,
           "blocked_shots": 0,
-          "points_per_game": 0.0,
-          "shots_per_game": 0.667,
+          "points_per_game": 0.25,
+          "shots_per_game": 1.0,
           "label": "2026-27"
         },
         "20252026": {
@@ -32079,8 +32037,8 @@
         "weight_this_season": 1.0,
         "prior_points_per_game": null,
         "prior_games_pooled": 0,
-        "blended_points_per_game": 0.0,
-        "projected_points": 0.0
+        "blended_points_per_game": 0.25,
+        "projected_points": 1.0
       }
     },
     "8480084": {
@@ -32089,14 +32047,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 14,
+          "games_played": 15,
           "points": 0,
           "goals": 0,
           "assists": 0,
-          "shots": 8,
+          "shots": 10,
           "blocked_shots": 9,
           "points_per_game": 0.0,
-          "shots_per_game": 0.571,
+          "shots_per_game": 0.667,
           "label": "2026-27"
         },
         "20252026": {
@@ -32124,11 +32082,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 0.7,
+        "weight_this_season": 0.75,
         "prior_points_per_game": 0.233,
         "prior_games_pooled": 60,
-        "blended_points_per_game": 0.07,
-        "projected_points": 0.28
+        "blended_points_per_game": 0.058,
+        "projected_points": 0.23
       }
     },
     "8483436": {
@@ -32137,14 +32095,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 7,
+          "games_played": 8,
           "points": 0,
           "goals": 0,
           "assists": 0,
           "shots": 7,
           "blocked_shots": 2,
           "points_per_game": 0.0,
-          "shots_per_game": 1.0,
+          "shots_per_game": 0.875,
           "label": "2026-27"
         },
         "20252026": {
@@ -32185,14 +32143,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 10,
+          "games_played": 11,
           "points": 3,
           "goals": 2,
           "assists": 1,
-          "shots": 15,
-          "blocked_shots": 10,
-          "points_per_game": 0.3,
-          "shots_per_game": 1.5,
+          "shots": 17,
+          "blocked_shots": 12,
+          "points_per_game": 0.273,
+          "shots_per_game": 1.545,
           "label": "2026-27"
         },
         "20252026": {
@@ -32220,11 +32178,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 0.5,
+        "weight_this_season": 0.55,
         "prior_points_per_game": 0.239,
         "prior_games_pooled": 46,
-        "blended_points_per_game": 0.269,
-        "projected_points": 1.08
+        "blended_points_per_game": 0.258,
+        "projected_points": 1.03
       }
     },
     "8483472": {
@@ -32329,14 +32287,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 29,
+          "games_played": 30,
           "points": 12,
           "goals": 4,
           "assists": 8,
           "shots": 27,
-          "blocked_shots": 40,
-          "points_per_game": 0.414,
-          "shots_per_game": 0.931,
+          "blocked_shots": 42,
+          "points_per_game": 0.4,
+          "shots_per_game": 0.9,
           "label": "2026-27"
         },
         "20252026": {
@@ -32367,8 +32325,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.203,
         "prior_games_pooled": 153,
-        "blended_points_per_game": 0.414,
-        "projected_points": 1.66
+        "blended_points_per_game": 0.4,
+        "projected_points": 1.6
       }
     },
     "8477220": {
@@ -32473,14 +32431,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 29,
+          "games_played": 30,
           "points": 10,
           "goals": 6,
           "assists": 4,
-          "shots": 31,
-          "blocked_shots": 26,
-          "points_per_game": 0.345,
-          "shots_per_game": 1.069,
+          "shots": 35,
+          "blocked_shots": 29,
+          "points_per_game": 0.333,
+          "shots_per_game": 1.167,
           "label": "2026-27"
         },
         "20252026": {
@@ -32511,8 +32469,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.036,
         "prior_games_pooled": 28,
-        "blended_points_per_game": 0.345,
-        "projected_points": 1.38
+        "blended_points_per_game": 0.333,
+        "projected_points": 1.33
       }
     },
     "8477346": {
@@ -32521,14 +32479,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 29,
+          "games_played": 30,
           "points": 9,
           "goals": 2,
           "assists": 7,
-          "shots": 52,
-          "blocked_shots": 77,
-          "points_per_game": 0.31,
-          "shots_per_game": 1.793,
+          "shots": 53,
+          "blocked_shots": 79,
+          "points_per_game": 0.3,
+          "shots_per_game": 1.767,
           "label": "2026-27"
         },
         "20252026": {
@@ -32559,8 +32517,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.469,
         "prior_games_pooled": 160,
-        "blended_points_per_game": 0.31,
-        "projected_points": 1.24
+        "blended_points_per_game": 0.3,
+        "projected_points": 1.2
       }
     },
     "8483395": {
@@ -33677,10 +33635,10 @@
           "points": 4,
           "goals": 0,
           "assists": 4,
-          "shots": 11,
+          "shots": 10,
           "blocked_shots": 26,
           "points_per_game": 0.222,
-          "shots_per_game": 0.611,
+          "shots_per_game": 0.556,
           "label": "2026-27"
         },
         "20252026": {
@@ -34660,7 +34618,7 @@
           "goals": 7,
           "assists": 50,
           "shots": 128,
-          "blocked_shots": 82,
+          "blocked_shots": 0,
           "points_per_game": 0.851,
           "shots_per_game": 1.91,
           "label": "2024-25"
@@ -34729,14 +34687,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 29,
-          "points": 13,
-          "goals": 6,
+          "games_played": 30,
+          "points": 14,
+          "goals": 7,
           "assists": 7,
-          "shots": 48,
+          "shots": 51,
           "blocked_shots": 0,
-          "points_per_game": 0.448,
-          "shots_per_game": 1.655,
+          "points_per_game": 0.467,
+          "shots_per_game": 1.7,
           "label": "2026-27"
         },
         "20252026": {
@@ -34767,8 +34725,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.273,
         "prior_games_pooled": 139,
-        "blended_points_per_game": 0.448,
-        "projected_points": 1.79
+        "blended_points_per_game": 0.467,
+        "projected_points": 1.87
       }
     },
     "8486025": {
@@ -34777,14 +34735,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 29,
-          "points": 7,
+          "games_played": 30,
+          "points": 8,
           "goals": 2,
-          "assists": 5,
+          "assists": 6,
           "shots": 26,
           "blocked_shots": 0,
-          "points_per_game": 0.241,
-          "shots_per_game": 0.897,
+          "points_per_game": 0.267,
+          "shots_per_game": 0.867,
           "label": "2026-27"
         },
         "20252026": {
@@ -34815,8 +34773,8 @@
         "weight_this_season": 1.0,
         "prior_points_per_game": null,
         "prior_games_pooled": 0,
-        "blended_points_per_game": 0.241,
-        "projected_points": 0.96
+        "blended_points_per_game": 0.267,
+        "projected_points": 1.07
       }
     },
     "8478398": {
@@ -34825,14 +34783,14 @@
       "position": "L",
       "seasons": {
         "20262027": {
-          "games_played": 29,
+          "games_played": 30,
           "points": 38,
           "goals": 22,
           "assists": 16,
-          "shots": 121,
+          "shots": 123,
           "blocked_shots": 0,
-          "points_per_game": 1.31,
-          "shots_per_game": 4.172,
+          "points_per_game": 1.267,
+          "shots_per_game": 4.1,
           "label": "2026-27"
         },
         "20252026": {
@@ -34863,8 +34821,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 1.152,
         "prior_games_pooled": 164,
-        "blended_points_per_game": 1.31,
-        "projected_points": 5.24
+        "blended_points_per_game": 1.267,
+        "projected_points": 5.07
       }
     },
     "8480113": {
@@ -34873,14 +34831,14 @@
       "position": "L",
       "seasons": {
         "20262027": {
-          "games_played": 29,
-          "points": 8,
-          "goals": 4,
-          "assists": 4,
-          "shots": 31,
+          "games_played": 30,
+          "points": 10,
+          "goals": 5,
+          "assists": 5,
+          "shots": 32,
           "blocked_shots": 0,
-          "points_per_game": 0.276,
-          "shots_per_game": 1.069,
+          "points_per_game": 0.333,
+          "shots_per_game": 1.067,
           "label": "2026-27"
         },
         "20252026": {
@@ -34911,8 +34869,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.373,
         "prior_games_pooled": 161,
-        "blended_points_per_game": 0.276,
-        "projected_points": 1.1
+        "blended_points_per_game": 0.333,
+        "projected_points": 1.33
       }
     },
     "8481043": {
@@ -34921,13 +34879,13 @@
       "position": "L",
       "seasons": {
         "20262027": {
-          "games_played": 23,
+          "games_played": 24,
           "points": 4,
           "goals": 3,
           "assists": 1,
-          "shots": 23,
+          "shots": 24,
           "blocked_shots": 0,
-          "points_per_game": 0.174,
+          "points_per_game": 0.167,
           "shots_per_game": 1.0,
           "label": "2026-27"
         },
@@ -34959,8 +34917,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.245,
         "prior_games_pooled": 139,
-        "blended_points_per_game": 0.174,
-        "projected_points": 0.7
+        "blended_points_per_game": 0.167,
+        "projected_points": 0.67
       }
     },
     "8476392": {
@@ -34969,14 +34927,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 29,
-          "points": 10,
-          "goals": 3,
+          "games_played": 30,
+          "points": 12,
+          "goals": 5,
           "assists": 7,
-          "shots": 29,
+          "shots": 31,
           "blocked_shots": 0,
-          "points_per_game": 0.345,
-          "shots_per_game": 1.0,
+          "points_per_game": 0.4,
+          "shots_per_game": 1.033,
           "label": "2026-27"
         },
         "20252026": {
@@ -35007,8 +34965,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.385,
         "prior_games_pooled": 143,
-        "blended_points_per_game": 0.345,
-        "projected_points": 1.38
+        "blended_points_per_game": 0.4,
+        "projected_points": 1.6
       }
     },
     "8482110": {
@@ -35017,14 +34975,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 19,
-          "points": 10,
+          "games_played": 20,
+          "points": 11,
           "goals": 6,
-          "assists": 4,
-          "shots": 29,
+          "assists": 5,
+          "shots": 30,
           "blocked_shots": 0,
-          "points_per_game": 0.526,
-          "shots_per_game": 1.526,
+          "points_per_game": 0.55,
+          "shots_per_game": 1.5,
           "label": "2026-27"
         },
         "20252026": {
@@ -35052,11 +35010,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 0.95,
+        "weight_this_season": 1.0,
         "prior_points_per_game": 0.476,
         "prior_games_pooled": 164,
-        "blended_points_per_game": 0.523,
-        "projected_points": 2.09
+        "blended_points_per_game": 0.55,
+        "projected_points": 2.2
       }
     },
     "8476480": {
@@ -35161,14 +35119,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 29,
-          "points": 22,
+          "games_played": 30,
+          "points": 23,
           "goals": 10,
-          "assists": 12,
-          "shots": 73,
+          "assists": 13,
+          "shots": 78,
           "blocked_shots": 0,
-          "points_per_game": 0.759,
-          "shots_per_game": 2.517,
+          "points_per_game": 0.767,
+          "shots_per_game": 2.6,
           "label": "2026-27"
         },
         "20252026": {
@@ -35199,8 +35157,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.547,
         "prior_games_pooled": 150,
-        "blended_points_per_game": 0.759,
-        "projected_points": 3.04
+        "blended_points_per_game": 0.767,
+        "projected_points": 3.07
       }
     },
     "8482765": {
@@ -35257,14 +35215,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 29,
+          "games_played": 30,
           "points": 35,
           "goals": 9,
           "assists": 26,
-          "shots": 63,
+          "shots": 65,
           "blocked_shots": 0,
-          "points_per_game": 1.207,
-          "shots_per_game": 2.172,
+          "points_per_game": 1.167,
+          "shots_per_game": 2.167,
           "label": "2026-27"
         },
         "20252026": {
@@ -35295,8 +35253,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 1.159,
         "prior_games_pooled": 164,
-        "blended_points_per_game": 1.207,
-        "projected_points": 4.83
+        "blended_points_per_game": 1.167,
+        "projected_points": 4.67
       }
     },
     "8480014": {
@@ -35305,14 +35263,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 29,
+          "games_played": 30,
           "points": 22,
           "goals": 7,
           "assists": 15,
-          "shots": 59,
+          "shots": 61,
           "blocked_shots": 0,
-          "points_per_game": 0.759,
-          "shots_per_game": 2.034,
+          "points_per_game": 0.733,
+          "shots_per_game": 2.033,
           "label": "2026-27"
         },
         "20252026": {
@@ -35343,8 +35301,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.85,
         "prior_games_pooled": 153,
-        "blended_points_per_game": 0.759,
-        "projected_points": 3.04
+        "blended_points_per_game": 0.733,
+        "projected_points": 2.93
       }
     },
     "8484242": {
@@ -35353,14 +35311,14 @@
       "position": "C",
       "seasons": {
         "20262027": {
-          "games_played": 14,
-          "points": 2,
+          "games_played": 15,
+          "points": 3,
           "goals": 1,
-          "assists": 1,
-          "shots": 14,
+          "assists": 2,
+          "shots": 17,
           "blocked_shots": 0,
-          "points_per_game": 0.143,
-          "shots_per_game": 1.0,
+          "points_per_game": 0.2,
+          "shots_per_game": 1.133,
           "label": "2026-27"
         },
         "20252026": {
@@ -35391,8 +35349,8 @@
         "weight_this_season": 1.0,
         "prior_points_per_game": null,
         "prior_games_pooled": 3,
-        "blended_points_per_game": 0.143,
-        "projected_points": 0.57
+        "blended_points_per_game": 0.2,
+        "projected_points": 0.8
       }
     },
     "8482459": {
@@ -35401,14 +35359,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 22,
+          "games_played": 23,
           "points": 2,
           "goals": 1,
           "assists": 1,
           "shots": 9,
           "blocked_shots": 12,
-          "points_per_game": 0.091,
-          "shots_per_game": 0.409,
+          "points_per_game": 0.087,
+          "shots_per_game": 0.391,
           "label": "2026-27"
         },
         "20252026": {
@@ -35439,8 +35397,8 @@
         "weight_this_season": 1.0,
         "prior_points_per_game": null,
         "prior_games_pooled": 0,
-        "blended_points_per_game": 0.091,
-        "projected_points": 0.36
+        "blended_points_per_game": 0.087,
+        "projected_points": 0.35
       }
     },
     "8476331": {
@@ -35497,14 +35455,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 29,
+          "games_played": 30,
           "points": 4,
           "goals": 2,
           "assists": 2,
-          "shots": 32,
-          "blocked_shots": 49,
-          "points_per_game": 0.138,
-          "shots_per_game": 1.103,
+          "shots": 33,
+          "blocked_shots": 53,
+          "points_per_game": 0.133,
+          "shots_per_game": 1.1,
           "label": "2026-27"
         },
         "20252026": {
@@ -35535,8 +35493,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.25,
         "prior_games_pooled": 160,
-        "blended_points_per_game": 0.138,
-        "projected_points": 0.55
+        "blended_points_per_game": 0.133,
+        "projected_points": 0.53
       }
     },
     "8477938": {
@@ -35593,14 +35551,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 14,
+          "games_played": 15,
           "points": 11,
           "goals": 2,
           "assists": 9,
-          "shots": 33,
-          "blocked_shots": 22,
-          "points_per_game": 0.786,
-          "shots_per_game": 2.357,
+          "shots": 37,
+          "blocked_shots": 24,
+          "points_per_game": 0.733,
+          "shots_per_game": 2.467,
           "label": "2026-27"
         },
         "20252026": {
@@ -35628,11 +35586,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 0.7,
+        "weight_this_season": 0.75,
         "prior_points_per_game": 0.745,
         "prior_games_pooled": 157,
-        "blended_points_per_game": 0.774,
-        "projected_points": 3.1
+        "blended_points_per_game": 0.736,
+        "projected_points": 2.94
       }
     },
     "8480145": {
@@ -35641,14 +35599,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 29,
-          "points": 15,
+          "games_played": 30,
+          "points": 16,
           "goals": 5,
-          "assists": 10,
-          "shots": 57,
-          "blocked_shots": 29,
-          "points_per_game": 0.517,
-          "shots_per_game": 1.966,
+          "assists": 11,
+          "shots": 58,
+          "blocked_shots": 30,
+          "points_per_game": 0.533,
+          "shots_per_game": 1.933,
           "label": "2026-27"
         },
         "20252026": {
@@ -35679,8 +35637,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.425,
         "prior_games_pooled": 120,
-        "blended_points_per_game": 0.517,
-        "projected_points": 2.07
+        "blended_points_per_game": 0.533,
+        "projected_points": 2.13
       }
     },
     "8483510": {
@@ -35689,14 +35647,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 12,
-          "points": 1,
+          "games_played": 13,
+          "points": 2,
           "goals": 0,
-          "assists": 1,
-          "shots": 20,
+          "assists": 2,
+          "shots": 21,
           "blocked_shots": 9,
-          "points_per_game": 0.083,
-          "shots_per_game": 1.667,
+          "points_per_game": 0.154,
+          "shots_per_game": 1.615,
           "label": "2026-27"
         },
         "20252026": {
@@ -35724,11 +35682,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 0.6,
+        "weight_this_season": 0.65,
         "prior_points_per_game": 0.156,
         "prior_games_pooled": 32,
-        "blended_points_per_game": 0.112,
-        "projected_points": 0.45
+        "blended_points_per_game": 0.155,
+        "projected_points": 0.62
       }
     },
     "8480049": {
@@ -35737,14 +35695,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 29,
-          "points": 13,
-          "goals": 3,
-          "assists": 10,
-          "shots": 33,
+          "games_played": 30,
+          "points": 15,
+          "goals": 4,
+          "assists": 11,
+          "shots": 34,
           "blocked_shots": 42,
-          "points_per_game": 0.448,
-          "shots_per_game": 1.138,
+          "points_per_game": 0.5,
+          "shots_per_game": 1.133,
           "label": "2026-27"
         },
         "20252026": {
@@ -35775,8 +35733,8 @@
         "weight_this_season": 1,
         "prior_points_per_game": 0.27,
         "prior_games_pooled": 126,
-        "blended_points_per_game": 0.448,
-        "projected_points": 1.79
+        "blended_points_per_game": 0.5,
+        "projected_points": 2.0
       }
     },
     "8481567": {
@@ -35785,14 +35743,14 @@
       "position": "D",
       "seasons": {
         "20262027": {
-          "games_played": 8,
+          "games_played": 9,
           "points": 0,
           "goals": 0,
           "assists": 0,
           "shots": 3,
-          "blocked_shots": 8,
+          "blocked_shots": 9,
           "points_per_game": 0.0,
-          "shots_per_game": 0.375,
+          "shots_per_game": 0.333,
           "label": "2026-27"
         },
         "20252026": {
@@ -35820,11 +35778,11 @@
       },
       "projection": {
         "games_this_week": 4,
-        "weight_this_season": 0.4,
+        "weight_this_season": 0.45,
         "prior_points_per_game": 0.188,
         "prior_games_pooled": 64,
-        "blended_points_per_game": 0.113,
-        "projected_points": 0.45
+        "blended_points_per_game": 0.103,
+        "projected_points": 0.41
       }
     },
     "8478463": {
@@ -36499,6 +36457,54 @@
         "projected_points": 1.08
       }
     },
+    "8483430": {
+      "name": "Ryan Chesley",
+      "team": "WSH",
+      "position": "D",
+      "seasons": {
+        "20262027": {
+          "games_played": 0,
+          "points": 0,
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "blocked_shots": 0,
+          "points_per_game": null,
+          "shots_per_game": null,
+          "label": "2026-27"
+        },
+        "20252026": {
+          "games_played": 0,
+          "points": 0,
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "blocked_shots": 0,
+          "points_per_game": null,
+          "shots_per_game": null,
+          "label": "2025-26"
+        },
+        "20242025": {
+          "games_played": 0,
+          "points": 0,
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "blocked_shots": 0,
+          "points_per_game": null,
+          "shots_per_game": null,
+          "label": "2024-25"
+        }
+      },
+      "projection": {
+        "games_this_week": 3,
+        "weight_this_season": 0.0,
+        "prior_points_per_game": null,
+        "prior_games_pooled": 0,
+        "blended_points_per_game": null,
+        "projected_points": null
+      }
+    },
     "8479345": {
       "name": "Jakob Chychrun",
       "team": "WSH",
@@ -36641,54 +36647,6 @@
         "prior_games_pooled": 162,
         "blended_points_per_game": 0.24,
         "projected_points": 0.72
-      }
-    },
-    "8475718": {
-      "name": "Justin Holl",
-      "team": "WSH",
-      "position": "D",
-      "seasons": {
-        "20262027": {
-          "games_played": 5,
-          "points": 2,
-          "goals": 2,
-          "assists": 0,
-          "shots": 2,
-          "blocked_shots": 4,
-          "points_per_game": 0.4,
-          "shots_per_game": 0.4,
-          "label": "2026-27"
-        },
-        "20252026": {
-          "games_played": 9,
-          "points": 2,
-          "goals": 1,
-          "assists": 1,
-          "shots": 7,
-          "blocked_shots": 5,
-          "points_per_game": 0.222,
-          "shots_per_game": 0.778,
-          "label": "2025-26"
-        },
-        "20242025": {
-          "games_played": 73,
-          "points": 8,
-          "goals": 2,
-          "assists": 6,
-          "shots": 41,
-          "blocked_shots": 78,
-          "points_per_game": 0.11,
-          "shots_per_game": 0.562,
-          "label": "2024-25"
-        }
-      },
-      "projection": {
-        "games_this_week": 3,
-        "weight_this_season": 0.25,
-        "prior_points_per_game": 0.122,
-        "prior_games_pooled": 82,
-        "blended_points_per_game": 0.192,
-        "projected_points": 0.58
       }
     },
     "8484873": {
@@ -38235,48 +38193,6 @@
       "games_this_week": 3,
       "last_start_date": null
     },
-    "8475717": {
-      "name": "Calvin Pickard",
-      "team": "MIN",
-      "position": "G",
-      "seasons": {
-        "20262027": {
-          "games_played": 3,
-          "games_started": 3,
-          "wins": 1,
-          "losses": 1,
-          "ot_losses": 1,
-          "shutouts": 0,
-          "save_pct": 0.855,
-          "gaa": 3.6,
-          "label": "2026-27"
-        },
-        "20252026": {
-          "games_played": 16,
-          "games_started": 13,
-          "wins": 5,
-          "losses": 6,
-          "ot_losses": 2,
-          "shutouts": 0,
-          "save_pct": 0.871,
-          "gaa": 3.68,
-          "label": "2025-26"
-        },
-        "20242025": {
-          "games_played": 36,
-          "games_started": 31,
-          "wins": 22,
-          "losses": 10,
-          "ot_losses": 1,
-          "shutouts": 0,
-          "save_pct": 0.9,
-          "gaa": 2.71,
-          "label": "2024-25"
-        }
-      },
-      "games_this_week": 3,
-      "last_start_date": null
-    },
     "8482661": {
       "name": "Jesper Wallstedt",
       "team": "MIN",
@@ -38367,14 +38283,14 @@
       "position": "G",
       "seasons": {
         "20262027": {
-          "games_played": 17,
-          "games_started": 17,
+          "games_played": 18,
+          "games_started": 18,
           "wins": 10,
-          "losses": 4,
+          "losses": 5,
           "ot_losses": 3,
           "shutouts": 2,
           "save_pct": 0.913,
-          "gaa": 2.44,
+          "gaa": 2.42,
           "label": "2026-27"
         },
         "20252026": {
@@ -38583,7 +38499,7 @@
           "losses": 6,
           "ot_losses": 2,
           "shutouts": 1,
-          "save_pct": 0.912,
+          "save_pct": 0.913,
           "gaa": 2.51,
           "label": "2026-27"
         },
@@ -38997,14 +38913,14 @@
       "position": "G",
       "seasons": {
         "20262027": {
-          "games_played": 16,
-          "games_started": 16,
-          "wins": 6,
+          "games_played": 17,
+          "games_started": 17,
+          "wins": 7,
           "losses": 9,
           "ot_losses": 1,
           "shutouts": 2,
-          "save_pct": 0.874,
-          "gaa": 3.28,
+          "save_pct": 0.876,
+          "gaa": 3.2,
           "label": "2026-27"
         },
         "20252026": {
@@ -39291,14 +39207,14 @@
       "position": "G",
       "seasons": {
         "20262027": {
-          "games_played": 19,
-          "games_started": 19,
+          "games_played": 20,
+          "games_started": 20,
           "wins": 11,
-          "losses": 6,
+          "losses": 7,
           "ot_losses": 2,
           "shutouts": 2,
-          "save_pct": 0.919,
-          "gaa": 2.36,
+          "save_pct": 0.917,
+          "gaa": 2.39,
           "label": "2026-27"
         },
         "20252026": {
@@ -39375,14 +39291,14 @@
       "position": "G",
       "seasons": {
         "20262027": {
-          "games_played": 19,
-          "games_started": 19,
-          "wins": 12,
+          "games_played": 20,
+          "games_started": 20,
+          "wins": 13,
           "losses": 6,
           "ot_losses": 1,
           "shutouts": 0,
-          "save_pct": 0.899,
-          "gaa": 2.48,
+          "save_pct": 0.901,
+          "gaa": 2.41,
           "label": "2026-27"
         },
         "20252026": {
@@ -39543,14 +39459,14 @@
       "position": "G",
       "seasons": {
         "20262027": {
-          "games_played": 19,
-          "games_started": 18,
-          "wins": 9,
+          "games_played": 20,
+          "games_started": 19,
+          "wins": 10,
           "losses": 7,
           "ot_losses": 2,
           "shutouts": 3,
-          "save_pct": 0.874,
-          "gaa": 3.04,
+          "save_pct": 0.872,
+          "gaa": 3.13,
           "label": "2026-27"
         },
         "20252026": {
@@ -39837,14 +39753,14 @@
       "position": "G",
       "seasons": {
         "20262027": {
-          "games_played": 20,
-          "games_started": 20,
+          "games_played": 21,
+          "games_started": 21,
           "wins": 9,
           "losses": 6,
-          "ot_losses": 4,
+          "ot_losses": 5,
           "shutouts": 0,
-          "save_pct": 0.889,
-          "gaa": 3.11,
+          "save_pct": 0.888,
+          "gaa": 3.2,
           "label": "2026-27"
         },
         "20252026": {
