@@ -5665,9 +5665,9 @@
       "side": "Over",
       "price": "-120",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 2,
+      "hit": true
     },
     {
       "date": "2026-12-03",
@@ -5678,9 +5678,9 @@
       "side": "Over",
       "price": "-140",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-03",
@@ -5691,9 +5691,9 @@
       "side": "Over",
       "price": "-135",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-03",
@@ -5704,9 +5704,9 @@
       "side": "Over",
       "price": "-140",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-03",
@@ -5717,9 +5717,9 @@
       "side": "Over",
       "price": "+110",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-03",
@@ -5730,9 +5730,9 @@
       "side": "Over",
       "price": "+135",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-03",
@@ -5743,9 +5743,9 @@
       "side": "Over",
       "price": "+110",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-03",
@@ -5756,6 +5756,110 @@
       "side": "Over",
       "price": "+120",
       "book": "draftkings",
+      "graded": true,
+      "actual_stat": 3,
+      "hit": false
+    },
+    {
+      "date": "2026-12-04",
+      "game": "Seattle Kraken @ Anaheim Ducks",
+      "player": "Beckett Sennecke",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-192",
+      "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-04",
+      "game": "Buffalo Sabres @ Vancouver Canucks",
+      "player": "Brock Boeser",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-150",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-04",
+      "game": "San Jose Sharks @ New York Islanders",
+      "player": "Bo Horvat",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-185",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-04",
+      "game": "Chicago Blackhawks @ St Louis Blues",
+      "player": "Anton Frondell",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-180",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-04",
+      "game": "San Jose Sharks @ New York Islanders",
+      "player": "Alex Wennberg",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+174",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-04",
+      "game": "San Jose Sharks @ New York Islanders",
+      "player": "Brayden Schenn",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-130",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-04",
+      "game": "Chicago Blackhawks @ St Louis Blues",
+      "player": "Colton Parayko",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+180",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-04",
+      "game": "Seattle Kraken @ Anaheim Ducks",
+      "player": "Beckett Sennecke",
+      "market": "player_goal_scorer_anytime",
+      "line": "Anytime",
+      "side": "Yes",
+      "price": "+170",
+      "book": "fanduel",
       "graded": false,
       "actual_stat": null,
       "hit": null
