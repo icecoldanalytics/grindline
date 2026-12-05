@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-04 06:05 AM MT",
+  "generated": "2026-12-05 06:05 AM MT",
   "season": "2025-26",
-  "through_date": "2026-12-03",
+  "through_date": "2026-12-04",
   "pricing": {
     "method": "Real home moneyline, average across every US bookmaker the Odds API returns for that game (typically 9-11 books, not a fixed list \u2014 see rest_edge.home_ml_average), captured by the morning capture job. Never a fixed assumed time like 7 AM \u2014 each game's exact capture time is logged and shown per game in the results below.",
     "assumed_odds_used": false
   },
   "rest_edge": {
-    "games": 161,
-    "wins": 104,
+    "games": 162,
+    "wins": 105,
     "losses": 57,
-    "win_rate": 64.6,
-    "roi": 9.7,
-    "avg_odds": -124.0,
-    "breakeven_rate": 55.4,
-    "sd_above_breakeven": 2.3,
+    "win_rate": 64.8,
+    "roi": 9.8,
+    "avg_odds": -125.0,
+    "breakeven_rate": 55.5,
+    "sd_above_breakeven": 2.4,
     "sample_ok": true,
     "label": "Away B2B + Home Rested 2 Days",
-    "streak": "1W",
+    "streak": "2W",
     "best_month": "Feb 2026",
     "monthly": [
       {
@@ -76,9 +76,9 @@
       },
       {
         "month": "2026-12",
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "roi": 53.7
+        "roi": 44.8
       }
     ],
     "cumulative": [
@@ -725,6 +725,10 @@
       {
         "date": "2026-12-03",
         "units": 15.56
+      },
+      {
+        "date": "2026-12-04",
+        "units": 15.92
       }
     ],
     "status": "Active"
@@ -817,18 +821,9 @@
     ]
   },
   "summary": {
-    "total_rest_edge_games": 161,
+    "total_rest_edge_games": 162,
     "cancelled_both_b2b": 0,
     "last5_rest_edge": [
-      {
-        "date": "2026-11-08",
-        "away": "PIT",
-        "home": "ANA",
-        "score": "2-5",
-        "odds": -120.8,
-        "fade_won": true,
-        "price_time": "6:00 AM MT"
-      },
       {
         "date": "2026-11-09",
         "away": "PHI",
@@ -862,6 +857,15 @@
         "home": "VGK",
         "score": "1-6",
         "odds": -186.2,
+        "fade_won": true,
+        "price_time": "6:00 AM MT"
+      },
+      {
+        "date": "2026-12-04",
+        "away": "CHI",
+        "home": "STL",
+        "score": "0-3",
+        "odds": -279.2,
         "fade_won": true,
         "price_time": "6:00 AM MT"
       }
