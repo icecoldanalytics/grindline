@@ -5886,9 +5886,9 @@
       "side": "Over",
       "price": "-156",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 3,
+      "hit": true
     },
     {
       "date": "2026-12-05",
@@ -5899,9 +5899,9 @@
       "side": "Yes",
       "price": "+185",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-05",
@@ -5912,9 +5912,9 @@
       "side": "Over",
       "price": "-175",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-05",
@@ -5925,9 +5925,9 @@
       "side": "Under",
       "price": "-345",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": true
     },
     {
       "date": "2026-12-05",
@@ -5938,9 +5938,9 @@
       "side": "Over",
       "price": "-125",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-05",
@@ -5951,9 +5951,9 @@
       "side": "Over",
       "price": "+145",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 4,
+      "hit": true
     },
     {
       "date": "2026-12-05",
@@ -5964,6 +5964,110 @@
       "side": "Over",
       "price": "-145",
       "book": "williamhill_us",
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
+    },
+    {
+      "date": "2026-12-06",
+      "game": "Edmonton Oilers @ Chicago Blackhawks",
+      "player": "Connor McDavid",
+      "market": "player_points",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-125",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-06",
+      "game": "Ottawa Senators @ Montr\u00e9al Canadiens",
+      "player": "Cole Caufield",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "-125",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-06",
+      "game": "San Jose Sharks @ Pittsburgh Penguins",
+      "player": "Alex Wennberg",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-105",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-06",
+      "game": "Buffalo Sabres @ Seattle Kraken",
+      "player": "Chandler Stephenson",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+155",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-06",
+      "game": "Ottawa Senators @ Montr\u00e9al Canadiens",
+      "player": "Claude Giroux",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+210",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-06",
+      "game": "Buffalo Sabres @ Seattle Kraken",
+      "player": "Brandon Montour",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+132",
+      "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-06",
+      "game": "Nashville Predators @ St Louis Blues",
+      "player": "Connor McMichael",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+100",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-06",
+      "game": "Winnipeg Jets @ Anaheim Ducks",
+      "player": "Alex Killorn",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-105",
+      "book": "betonlineag",
       "graded": false,
       "actual_stat": null,
       "hit": null
