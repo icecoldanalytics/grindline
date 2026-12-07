@@ -5977,9 +5977,9 @@
       "side": "Over",
       "price": "-125",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 2,
+      "hit": true
     },
     {
       "date": "2026-12-06",
@@ -6003,9 +6003,9 @@
       "side": "Over",
       "price": "-105",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-06",
@@ -6016,9 +6016,9 @@
       "side": "Over",
       "price": "+155",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-06",
@@ -6042,9 +6042,9 @@
       "side": "Over",
       "price": "+132",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 3,
+      "hit": true
     },
     {
       "date": "2026-12-06",
@@ -6068,6 +6068,110 @@
       "side": "Over",
       "price": "-105",
       "book": "betonlineag",
+      "graded": true,
+      "actual_stat": 3,
+      "hit": true
+    },
+    {
+      "date": "2026-12-07",
+      "game": "Washington Capitals @ Vancouver Canucks",
+      "player": "Alex Tuch",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+105",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-07",
+      "game": "Columbus Blue Jackets @ Tampa Bay Lightning",
+      "player": "Brayden Point",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-200",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-07",
+      "game": "Columbus Blue Jackets @ Tampa Bay Lightning",
+      "player": "Brayden Point",
+      "market": "player_goal_scorer_anytime",
+      "line": "N/A",
+      "side": "Yes",
+      "price": "+165",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-07",
+      "game": "New Jersey Devils @ New York Rangers",
+      "player": "Adam Fox",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-152",
+      "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-07",
+      "game": "Colorado Avalanche @ New York Islanders",
+      "player": "Artturi Lehkonen",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-225",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-07",
+      "game": "New Jersey Devils @ New York Rangers",
+      "player": "Alexis Lafreni\u00e8re",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+130",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-07",
+      "game": "Columbus Blue Jackets @ Tampa Bay Lightning",
+      "player": "Adam Fantilli",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+110",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-07",
+      "game": "Washington Capitals @ Vancouver Canucks",
+      "player": "Alex Tuch",
+      "market": "player_goal_scorer_anytime",
+      "line": "N/A",
+      "side": "Yes",
+      "price": "+143",
+      "book": "betrivers",
       "graded": false,
       "actual_stat": null,
       "hit": null
