@@ -6185,9 +6185,9 @@
       "side": "Over",
       "price": "+105",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-08",
@@ -6198,9 +6198,9 @@
       "side": "Over",
       "price": "+110",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-08",
@@ -6224,9 +6224,9 @@
       "side": "Over",
       "price": "-185",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
     },
     {
       "date": "2026-12-08",
@@ -6237,9 +6237,9 @@
       "side": "Over",
       "price": "-160",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 2,
+      "hit": true
     },
     {
       "date": "2026-12-08",
@@ -6250,9 +6250,9 @@
       "side": "Over",
       "price": "+110",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 2,
+      "hit": true
     },
     {
       "date": "2026-12-08",
@@ -6263,9 +6263,9 @@
       "side": "Over",
       "price": "-180",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 4,
+      "hit": true
     },
     {
       "date": "2026-12-08",
@@ -6276,6 +6276,110 @@
       "side": "Over",
       "price": "+126",
       "book": "betonlineag",
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
+    },
+    {
+      "date": "2026-12-09",
+      "game": "Toronto Maple Leafs @ Dallas Stars",
+      "player": "Auston Matthews",
+      "market": "player_goal_scorer_anytime",
+      "line": "Anytime",
+      "side": "Yes",
+      "price": "+156",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-09",
+      "game": "Toronto Maple Leafs @ Dallas Stars",
+      "player": "Auston Matthews",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+140",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-09",
+      "game": "Toronto Maple Leafs @ Dallas Stars",
+      "player": "Auston Matthews",
+      "market": "player_shots_on_goal",
+      "line": "3.5",
+      "side": "Over",
+      "price": "+135",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-09",
+      "game": "Detroit Red Wings @ New Jersey Devils",
+      "player": "Alex DeBrincat",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+185",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-09",
+      "game": "Detroit Red Wings @ New Jersey Devils",
+      "player": "Alex DeBrincat",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-125",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-09",
+      "game": "San Jose Sharks @ Los Angeles Kings",
+      "player": "Adrian Kempe",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+115",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-09",
+      "game": "Toronto Maple Leafs @ Dallas Stars",
+      "player": "Darren Raddysh",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+145",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-09",
+      "game": "Detroit Red Wings @ New Jersey Devils",
+      "player": "Arseny Gritsyuk",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+125",
+      "book": "betmgm",
       "graded": false,
       "actual_stat": null,
       "hit": null
