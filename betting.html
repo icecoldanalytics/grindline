@@ -499,6 +499,7 @@ footer p{font-size:0.72rem;color:var(--muted);line-height:1.8;}
           <div class="stat-row"><span class="stat-label">ROI (real prices)</span><span class="stat-val good" id="t-rest2-roi">—</span></div>
           <div class="stat-row"><span class="stat-label">Above Breakeven</span><span class="stat-val" id="t-rest2-sd">—</span></div>
           <div class="stat-row"><span class="stat-label">Current Streak</span><span class="stat-val" id="t-rest2-streak">—</span></div>
+          <div id="t-rest2-split" style="font-size:0.72rem;color:var(--muted);line-height:1.5;margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,0.07);"></div>
         </div>
       </div>
 
@@ -920,6 +921,23 @@ function runAnalysis() {
 </script>
 
 <script>
+// ── SHARED: sportsbook abbreviation for best-odds attribution (Finding #34/#35)
+// The ticker and the dashboard both show the best moneyline per side plus the
+// book that offered it; abbreviate the common books so the display stays tight.
+const BOOK_ABBREV = {
+  'DraftKings': 'DK', 'FanDuel': 'FD', 'BetMGM': 'MGM', 'Caesars': 'CZR',
+  'BetRivers': 'BR', 'PointsBet': 'PB', 'Bovada': 'BV', 'BetOnline.ag': 'BOL',
+  'WynnBET': 'WYN', 'Unibet': 'UNI', 'SuperBook': 'SB', 'Fanatics': 'FAN',
+  'ESPN BET': 'ESPN', 'Hard Rock Bet': 'HR', 'Fliff': 'FLF'
+};
+function bookTag(book) {
+  if (!book) return '';
+  const label = BOOK_ABBREV[book] || book;
+  return ` <span style="color:var(--muted);font-size:0.82em;font-weight:400;" title="${String(book).replace(/"/g, '&quot;')}">(${label})</span>`;
+}
+</script>
+
+<script>
 // ── DYNAMIC TICKER ─────────────────────────────────────────────────────────
 async function buildTicker() {
   try {
@@ -944,9 +962,16 @@ async function buildTicker() {
     for (const g of data.games) {
       let oddsHtml = '';
       if (g.away_ml && g.home_ml) {
-        oddsHtml = ` · <span style="color:var(--cyan)">${g.away} ${g.away_ml}</span> · <span style="color:var(--cyan)">${g.home} ${g.home_ml}</span>`;
+        // Finding #34/#35: show the best price per side AND which book offered it.
+        oddsHtml = ` · <span style="color:var(--cyan)">${g.away} ${g.away_ml}${bookTag(g.away_ml_book)}</span> · <span style="color:var(--cyan)">${g.home} ${g.home_ml}${bookTag(g.home_ml_book)}</span>`;
       }
       items.push(`<span>🏒 ${g.away} @ ${g.home} · <span class="t-live">${g.time}</span>${oddsHtml}</span>`);
+      items.push('<span class="t-sep">·</span>');
+    }
+
+    // Finding #61: odds are a morning snapshot, not live — say when they were pulled.
+    if (data.odds_as_of_label) {
+      items.push(`<span style="color:var(--muted);">Odds as of ${data.odds_as_of_label}</span>`);
       items.push('<span class="t-sep">·</span>');
     }
 
@@ -1029,7 +1054,7 @@ async function buildDashboard() {
                            g.home_rest >= 3 ? `<span class="tag tag-rest3">3+ Days Rest</span>` :
                            g.home_rest === 2 ? `<span class="tag tag-rest2">2 Days Rest</span>` : '';
           const oddsHtml = g.away_ml && g.home_ml
-            ? `<div class="gc-odds">${g.away} <span>${g.away_ml}</span> · ${g.home} <span>${g.home_ml}</span></div>`
+            ? `<div class="gc-odds">${g.away} <span>${g.away_ml}</span>${bookTag(g.away_ml_book)} · ${g.home} <span>${g.home_ml}</span>${bookTag(g.home_ml_book)}</div>`
             : '';
 
           let signalBadge, signalFade, signalNote;
@@ -1540,6 +1565,18 @@ async function buildROI() {
     set('t-rest2-roi', r2.games ? fmtPct(r2.roi) : '—');
     set('t-rest2-sd', r2.games ? `${r2.sd_above_breakeven >= 0 ? '+' : ''}${r2.sd_above_breakeven} SD` : '—');
     set('t-rest2-streak', r2.streak || '—');
+
+    // Finding #25: the headline above is the full validated sample (four
+    // backfilled seasons + live). Break it into the live-tracked record and
+    // the backfilled record so the live-only edge is visible on its own.
+    const splitEl = document.getElementById('t-rest2-split');
+    if (splitEl) {
+      const sp = r2.split || {};
+      const line = (label, s) => s && s.games
+        ? `<div><strong style="color:var(--text);">${label}:</strong> ${s.games} games · ${s.win_rate}% · ${s.roi >= 0 ? '+' : ''}${s.roi}% ROI</div>`
+        : `<div><strong style="color:var(--text);">${label}:</strong> no games yet</div>`;
+      splitEl.innerHTML = line('Live tracked this season', sp.live) + line('Backfilled (four seasons)', sp.backfilled);
+    }
 
     set('t-season', d.season || '—');
     set('t-updated', d.generated || '—');
