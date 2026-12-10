@@ -6289,9 +6289,9 @@
       "side": "Yes",
       "price": "+156",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-09",
@@ -6302,9 +6302,9 @@
       "side": "Over",
       "price": "+140",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-09",
@@ -6315,9 +6315,9 @@
       "side": "Over",
       "price": "+135",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 2,
+      "hit": false
     },
     {
       "date": "2026-12-09",
@@ -6328,9 +6328,9 @@
       "side": "Over",
       "price": "+185",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-09",
@@ -6341,9 +6341,9 @@
       "side": "Over",
       "price": "-125",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-09",
@@ -6354,9 +6354,9 @@
       "side": "Over",
       "price": "+115",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-09",
@@ -6367,9 +6367,9 @@
       "side": "Over",
       "price": "+145",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 3,
+      "hit": true
     },
     {
       "date": "2026-12-09",
@@ -6379,6 +6379,110 @@
       "line": "2.5",
       "side": "Over",
       "price": "+125",
+      "book": "betmgm",
+      "graded": true,
+      "actual_stat": 2,
+      "hit": false
+    },
+    {
+      "date": "2026-12-10",
+      "game": "Edmonton Oilers @ Buffalo Sabres",
+      "player": "Connor McDavid",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-210",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-10",
+      "game": "Boston Bruins @ Tampa Bay Lightning",
+      "player": "Brayden Point",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+115",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-10",
+      "game": "Nashville Predators @ Vancouver Canucks",
+      "player": "Brock Boeser",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-179",
+      "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-10",
+      "game": "Vegas Golden Knights @ Ottawa Senators",
+      "player": "Drake Batherson",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-138",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-10",
+      "game": "Washington Capitals @ Seattle Kraken",
+      "player": "Alex Tuch",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-185",
+      "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-10",
+      "game": "Edmonton Oilers @ Buffalo Sabres",
+      "player": "Connor McDavid",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "-150",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-10",
+      "game": "Pittsburgh Penguins @ Florida Panthers",
+      "player": "Aleksander Barkov",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-160",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-10",
+      "game": "Calgary Flames @ New York Islanders",
+      "player": "Bo Horvat",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-175",
       "book": "betmgm",
       "graded": false,
       "actual_stat": null,
