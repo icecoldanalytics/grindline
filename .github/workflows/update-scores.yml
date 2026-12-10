@@ -1,27 +1,28 @@
 name: Update Live Scores
 on:
-  schedule:
-    # Every 15 minutes from 5 PM to midnight MT (23:00 - 06:00 UTC).
-    # Offset to :09/:24/:39/:54 rather than the exact quarter-hour marks
-    # on purpose - GitHub's scheduler queues jobs landing on round minutes
-    # behind every other repo's jobs at that same instant platform-wide;
-    # confirmed live this pattern elsewhere in this repo at the exact hour
-    # mark (minute 0) causing multi-hour delays on once-daily jobs.
-    #
-    # Kept on GitHub's own scheduler (unlike the once-daily jobs) rather
-    # than moved to external triggering: 15-minute in-game score polling
-    # doesn't need the same clock-time precision the morning pipeline
-    # does, and ~52 external dispatch calls/day is a lot to hand to a
-    # free cron service for marginal benefit here.
-    - cron: '9-59/15 23 * * *'
-    - cron: '9-59/15 0-6 * * *'
-  workflow_dispatch:  # manual/ad-hoc trigger, e.g. to backfill a missed run
+  # Triggered by a cron-job.org job (workflow_dispatch) every 15 minutes
+  # during game hours (about 17:00 - 01:00 MT).
+  #
+  # Moved OFF GitHub's own scheduler: it was set to every 15 min from 23:09
+  # to 06:54 UTC, but over the last 30 runs (to 2026-12-07) GitHub actually
+  # started them at times like 07:07, 11:30, 15:51 and 21:21 UTC - mostly
+  # hours after the games had ended - so the site's "live" scoreboard was
+  # rarely live. Same scheduler delay that moved the daily jobs to
+  # cron-job.org.
+  workflow_dispatch:
+
+concurrency:
+  group: live-scores          # a slow run is never overlapped by the next one
+  cancel-in-progress: false
 
 jobs:
   update-scores:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
+    env:
+      PYTHONIOENCODING: utf-8
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -32,15 +33,55 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install requests pytz
+        run: pip install requests==2.34.2
 
-      - name: Fetch live scores
-        run: python .github/scripts/update_scores.py
+      - name: Fetch live scores (1 NHL call)
+        # Saves data/raw/live_scores.json; on failure it logs the error in
+        # data/raw/error_log.json and exits 1 (the job stops, run is red).
+        id: fetch
+        run: python .github/scripts/prod/fetch_data.py live_scores
+
+      - name: Build scores.json
+        # Stops (exit 1, previous scores.json kept) if live_scores.json is
+        # not today's or more than 20 minutes old.
+        id: build
+        run: python .github/scripts/prod/update_scores.py
 
       - name: Commit scores
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/scores.json
+          # Only the page's file and the error log - not data/raw/live_scores.json
+          # or manifest.json, which change every run (a raw-data commit every 15
+          # minutes) and are only needed inside this job. error_log.json changes
+          # only when something failed, so a failure is kept on record.
+          git add data/scores.json data/raw/error_log.json
           git diff --staged --quiet || git commit -m "Update scores $(date -u '+%H:%M')"
+          git checkout -- data/     # drop the uncommitted raw files before pulling
+
+          set +e
+          git pull --rebase --autostash -X theirs
+          PULL_STATUS=$?
           git push
+          PUSH_STATUS=$?
+          set -e
+          if [ "$PULL_STATUS" -ne 0 ] || [ "$PUSH_STATUS" -ne 0 ] || git stash list | grep -q .; then
+            echo "::error::Commit did not finish cleanly (pull exit $PULL_STATUS, push exit $PUSH_STATUS) and/or left entries in 'git stash list'."
+            exit 1
+          fi
+
+      - name: Alert on failure
+        # Live Scores runs every ~15 min during games, so a game-hours outage
+        # can send several emails before it's fixed - the subject is kept
+        # constant so a mail client threads them rather than scattering. A
+        # single failed run is often just one transient NHL call; treat a
+        # repeat as the real signal. (monitor.py alert no-ops without the
+        # secrets, so a missing key never hides the failure.)
+        if: failure()
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          GRINDLINE_ALERT_TO: ${{ secrets.GRINDLINE_ALERT_TO }}
+        run: |
+          msg="Live Scores run failed. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          python .github/scripts/prod/monitor.py alert "Grindline: Live Scores failed" "$msg" || true
