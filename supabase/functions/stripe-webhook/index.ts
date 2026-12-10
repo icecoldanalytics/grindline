@@ -178,6 +178,38 @@ Deno.serve(async (req) => {
         break;
       }
 
+      case "customer.subscription.updated": {
+        // Finding #46: a subscription that lapses (past_due, unpaid) or is
+        // canceled fires subscription.updated, NOT subscription.deleted, so
+        // without this case a non-paying subscriber stayed on Brevo list 5.
+        // Mirror the add/remove-by-email pattern on the subscription's status:
+        // back in good standing -> ensure they're on the list; not paying ->
+        // remove them. brevoAddToList uses updateEnabled, and remove is a no-op
+        // for someone already off the list, so this is safe to run on every
+        // update event (status changes and otherwise) and idempotent under
+        // Stripe retries.
+        const sub = event.data.object as Stripe.Subscription;
+        const customerId = typeof sub.customer === "string" ? sub.customer : sub.customer.id;
+        const email = await lookupEmail(supabaseAdmin, customerId);
+        if (!email) {
+          // Same reasoning as the deleted case: no stored mapping means
+          // redelivery won't help. Logged (not 500'd) so Stripe doesn't retry.
+          console.error(`stripe-webhook: can't resolve email for customer ${customerId} on subscription.updated (status=${sub.status}) - may need manual Brevo cleanup`);
+          break;
+        }
+        // Stripe subscription statuses: active | trialing | past_due | unpaid |
+        // canceled | incomplete | incomplete_expired | paused.
+        const PAYING = new Set(["active", "trialing"]);
+        if (PAYING.has(sub.status)) {
+          await brevoAddToList(email);
+          console.log(`stripe-webhook: ensured ${email} on Brevo list ${BREVO_LIST_ID} (subscription.updated, status=${sub.status})`);
+        } else {
+          await brevoRemoveFromList(email);
+          console.log(`stripe-webhook: removed ${email} from Brevo list ${BREVO_LIST_ID} (subscription.updated, status=${sub.status})`);
+        }
+        break;
+      }
+
       case "customer.subscription.deleted": {
         const sub = event.data.object as Stripe.Subscription;
         const customerId = typeof sub.customer === "string" ? sub.customer : sub.customer.id;

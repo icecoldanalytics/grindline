@@ -1,0 +1,53 @@
+name: Fetch Data
+on:
+  # Triggered by a cron-job.org job (workflow_dispatch) at 05:55 MT, before
+  # Capture signals (06:00) and Update Ticker Data (06:05), which read the
+  # files this saves in data/raw/ instead of calling the APIs themselves.
+  workflow_dispatch:
+jobs:
+  fetch-data:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install requests
+      - name: Fetch shared sources
+        id: fetch
+        # A failed source keeps its previous file and the others still save.
+        # continue-on-error lets the commit step save what did succeed; the
+        # last step then turns the run red so the failure isn't missed.
+        continue-on-error: true
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python .github/scripts/prod/fetch_data.py
+      - name: Commit raw data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -- data/raw/
+          git diff --staged --quiet || git commit -m "Fetch raw data $(date -u '+%Y-%m-%d %H:%M')"
+
+          # Same pull/push handling as update-ticker.yml (see the comments
+          # there for why -X theirs and the stash check).
+          set +e
+          git pull --rebase --autostash -X theirs
+          PULL_STATUS=$?
+          git push
+          PUSH_STATUS=$?
+          set -e
+          if [ "$PULL_STATUS" -ne 0 ] || [ "$PUSH_STATUS" -ne 0 ] || git stash list | grep -q .; then
+            echo "::error::fetch-data commit step did not finish cleanly (pull exit $PULL_STATUS, push exit $PUSH_STATUS) and/or left entries in 'git stash list'."
+            exit 1
+          fi
+      - name: Fail the run if any source failed
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "::error::One or more sources failed in fetch_data.py - see data/raw/manifest.json"
+          exit 1
