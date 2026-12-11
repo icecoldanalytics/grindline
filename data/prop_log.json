@@ -6393,9 +6393,9 @@
       "side": "Over",
       "price": "-210",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-10",
@@ -6406,9 +6406,9 @@
       "side": "Over",
       "price": "+115",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-10",
@@ -6419,9 +6419,9 @@
       "side": "Over",
       "price": "-179",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-10",
@@ -6432,9 +6432,9 @@
       "side": "Over",
       "price": "-138",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-10",
@@ -6445,9 +6445,9 @@
       "side": "Over",
       "price": "-185",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-10",
@@ -6458,9 +6458,9 @@
       "side": "Over",
       "price": "-150",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 5,
+      "hit": true
     },
     {
       "date": "2026-12-10",
@@ -6471,9 +6471,9 @@
       "side": "Over",
       "price": "-160",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 3,
+      "hit": true
     },
     {
       "date": "2026-12-10",
@@ -6484,6 +6484,110 @@
       "side": "Over",
       "price": "-175",
       "book": "betmgm",
+      "graded": true,
+      "actual_stat": 2,
+      "hit": true
+    },
+    {
+      "date": "2026-12-11",
+      "game": "Los Angeles Kings @ San Jose Sharks",
+      "player": "Adrian Kempe",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "-114",
+      "book": "fanduel",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-11",
+      "game": "New York Rangers @ Detroit Red Wings",
+      "player": "Alex DeBrincat",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-170",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-11",
+      "game": "New York Islanders @ Carolina Hurricanes",
+      "player": "Andrei Svechnikov",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "-105",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-11",
+      "game": "New York Rangers @ Detroit Red Wings",
+      "player": "Adam Fox",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-140",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-11",
+      "game": "New York Islanders @ Carolina Hurricanes",
+      "player": "Bo Horvat",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+120",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-11",
+      "game": "Calgary Flames @ Philadelphia Flyers",
+      "player": "Christian Dvorak",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-118",
+      "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-11",
+      "game": "Los Angeles Kings @ San Jose Sharks",
+      "player": "Alex Laferriere",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+130",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-11",
+      "game": "Los Angeles Kings @ San Jose Sharks",
+      "player": "Adrian Kempe",
+      "market": "player_goal_scorer_anytime",
+      "line": "Anytime",
+      "side": "Yes",
+      "price": "+160",
+      "book": "draftkings",
       "graded": false,
       "actual_stat": null,
       "hit": null
