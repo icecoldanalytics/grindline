@@ -3316,6 +3316,30 @@
       "away_score": 2,
       "home_score": 5,
       "fade_won": true
+    },
+    {
+      "date": "2026-12-13",
+      "away": "BOS",
+      "home": "CAR",
+      "away_rest": 1,
+      "home_rest": 2,
+      "signal": "rest_edge",
+      "home_ml_avg": -398.0,
+      "home_ml_best": -375,
+      "price_source": "live_06:00_MT",
+      "graded": false
+    },
+    {
+      "date": "2026-12-13",
+      "away": "CBJ",
+      "home": "NYR",
+      "away_rest": 1,
+      "home_rest": 2,
+      "signal": "rest_edge",
+      "home_ml_avg": -140.5,
+      "home_ml_best": -137,
+      "price_source": "live_06:00_MT",
+      "graded": false
     }
   ]
 }
