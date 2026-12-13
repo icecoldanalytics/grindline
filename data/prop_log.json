@@ -6601,9 +6601,9 @@
       "side": "Over",
       "price": "-180",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-12",
@@ -6614,9 +6614,9 @@
       "side": "Yes",
       "price": "+138",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-12",
@@ -6627,9 +6627,9 @@
       "side": "Over",
       "price": "-110",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-12",
@@ -6640,9 +6640,9 @@
       "side": "Over",
       "price": "-167",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-12",
@@ -6653,9 +6653,9 @@
       "side": "Over",
       "price": "-105",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-12",
@@ -6666,9 +6666,9 @@
       "side": "Over",
       "price": "-145",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 2,
+      "hit": true
     },
     {
       "date": "2026-12-12",
@@ -6679,9 +6679,9 @@
       "side": "Over",
       "price": "-110",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-12",
@@ -6692,6 +6692,110 @@
       "side": "Over",
       "price": "-145",
       "book": "draftkings",
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
+    },
+    {
+      "date": "2026-12-13",
+      "game": "Anaheim Ducks @ Toronto Maple Leafs",
+      "player": "Auston Matthews",
+      "market": "player_goal_scorer_anytime",
+      "line": "Anytime",
+      "side": "Yes",
+      "price": "+110",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-13",
+      "game": "Tampa Bay Lightning @ St Louis Blues",
+      "player": "Brayden Point",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+120",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-13",
+      "game": "Columbus Blue Jackets @ New York Rangers",
+      "player": "Adam Fox",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-141",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-13",
+      "game": "Anaheim Ducks @ Toronto Maple Leafs",
+      "player": "Auston Matthews",
+      "market": "player_shots_on_goal",
+      "line": "3.5",
+      "side": "Over",
+      "price": "+122",
+      "book": "fanduel",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-13",
+      "game": "Boston Bruins @ Carolina Hurricanes",
+      "player": "Andrei Svechnikov",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-175",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-13",
+      "game": "Anaheim Ducks @ Toronto Maple Leafs",
+      "player": "Alex Killorn",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+100",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-13",
+      "game": "Columbus Blue Jackets @ New York Rangers",
+      "player": "Adam Fantilli",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-115",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-13",
+      "game": "Boston Bruins @ Carolina Hurricanes",
+      "player": "Casey Mittelstadt",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+125",
+      "book": "betmgm",
       "graded": false,
       "actual_stat": null,
       "hit": null
