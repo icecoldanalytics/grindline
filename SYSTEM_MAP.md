@@ -93,8 +93,10 @@ Report is one transactional send per subscriber.
 
 `monitor.py` sends Brevo ops alerts to `hello@grindline.ca` (override with the
 `GRINDLINE_ALERT_TO` secret) for: any Daily Build
-step failure, low Odds-API credits, and heartbeat NO-DATA / STALE. Subject
-prefix `Grindline:`.
+step failure, a failed or timed-out Live Scores or email run (the emailer
+workflows call the same script), low Odds-API credits, and heartbeat NO-DATA /
+STALE (judged by the `fetched_at` inside each raw file). Subject prefix
+`Grindline:`.
 
 ---
 

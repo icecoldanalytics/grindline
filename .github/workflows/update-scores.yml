@@ -77,11 +77,13 @@ jobs:
         # constant so a mail client threads them rather than scattering. A
         # single failed run is often just one transient NHL call; treat a
         # repeat as the real signal. (monitor.py alert no-ops without the
-        # secrets, so a missing key never hides the failure.)
-        if: failure()
+        # secrets, so a missing key never hides the failure.) cancelled()
+        # too: a run that hits timeout-minutes is CANCELLED, not failed, and
+        # failure() alone would skip this step.
+        if: failure() || cancelled()
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           GRINDLINE_ALERT_TO: ${{ secrets.GRINDLINE_ALERT_TO }}
         run: |
-          msg="Live Scores run failed. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          msg="Live Scores run failed or was cancelled (e.g. timed out). Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           python .github/scripts/prod/monitor.py alert "Grindline: Live Scores failed" "$msg" || true

@@ -19,7 +19,8 @@ Failure surfacing for the data pipeline. One script, three sub-commands:
 
   python monitor.py heartbeat
       Dead-man switch, run from a SEPARATE schedule (not the pipeline it
-      watches). Fails + alerts if the newest data/raw file is older than
+      watches). Fails + alerts if the newest fetch recorded in data/raw (the
+      fetched_at inside each file, NOT the file's own time) is older than
       settings.HEARTBEAT_MAX_AGE_HOURS - i.e. the daily build did not run,
       or ran but wrote nothing. Catches total silence, which a red-run
       check never can (a run that never starts is never red).
@@ -108,8 +109,25 @@ def check_freshness():
     return 0
 
 
+def _fetched_at(path):
+    """The fetch time stored INSIDE a data/raw envelope (UTC), or None for a
+    file without one (manifest.json, error_log.json) or that can't be read.
+    File mtimes can't be used: a fresh CI checkout stamps every file with the
+    checkout time, so the newest mtime is always ~now and stale data would
+    always look fresh."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            stamp = json.load(f).get("fetched_at")
+        dt = datetime.fromisoformat(stamp) if stamp else None
+    except (OSError, ValueError, AttributeError, TypeError):
+        return None
+    if dt is not None and dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt
+
+
 def heartbeat():
-    """Alert + exit 1 if data/raw has no file newer than the max age."""
+    """Alert + exit 1 if no dataset in data/raw was fetched within the max age."""
     now = datetime.now(timezone.utc)
     newest, newest_name = None, None
     if os.path.isdir(raw_store.RAW_DIR):
@@ -117,26 +135,28 @@ def heartbeat():
             p = os.path.join(raw_store.RAW_DIR, fn)
             if not fn.endswith(".json") or not os.path.isfile(p):
                 continue
-            mtime = datetime.fromtimestamp(os.path.getmtime(p), timezone.utc)
-            if newest is None or mtime > newest:
-                newest, newest_name = mtime, fn
+            stamp = _fetched_at(p)
+            if stamp is not None and (newest is None or stamp > newest):
+                newest, newest_name = stamp, fn
 
     if newest is None:
-        body = f"Heartbeat: {raw_store.RAW_DIR} has no data files at all (checked {now:%Y-%m-%d %H:%M UTC})."
+        body = (f"Heartbeat: no dataset in {raw_store.RAW_DIR} has a fetch time - the folder is "
+                f"missing, empty or unreadable (checked {now:%Y-%m-%d %H:%M UTC}).")
         print(f"::error::{body}")
         send_alert("Grindline: data pipeline — NO DATA", body)
         return 1
 
     age_h = (now - newest).total_seconds() / 3600
     if age_h > settings.HEARTBEAT_MAX_AGE_HOURS:
-        body = (f"Heartbeat: newest data/raw file ({newest_name}) is {age_h:.1f}h old "
+        body = (f"Heartbeat: the newest fetch in data/raw ({newest_name}, fetched "
+                f"{newest:%Y-%m-%d %H:%M UTC}) is {age_h:.1f}h old "
                 f"(limit {settings.HEARTBEAT_MAX_AGE_HOURS}h) as of {now:%Y-%m-%d %H:%M UTC}. "
                 f"The daily build likely did not run, or ran without writing data. "
                 f"Check cron-job.org and the latest Daily Build run.")
         print(f"::error::{body}")
         send_alert("Grindline: data pipeline — STALE / did not run", body)
         return 1
-    print(f"heartbeat: ok - newest data/raw file {newest_name} is {age_h:.1f}h old "
+    print(f"heartbeat: ok - newest fetch ({newest_name}) is {age_h:.1f}h old "
           f"(limit {settings.HEARTBEAT_MAX_AGE_HOURS}h)")
     return 0
 
