@@ -126,8 +126,10 @@ MAX_AGE_MINUTES_LIVE = 20     # live-score runs are 15 minutes apart
 # Where a failed build or a stale-data heartbeat sends its Brevo email.
 # ALERT_TO is a comma-separated env var so the recipient isn't committed to a
 # public repo; the Brevo key is read from BREVO_API_KEY like everywhere else.
+# `or`, not a .get() default: a workflow that passes an unset GitHub secret sets
+# the variable to "" (present but empty), which a .get() default would keep.
 ALERT_TO = [e.strip() for e in
-            os.environ.get("GRINDLINE_ALERT_TO", "hello@grindline.ca").split(",") if e.strip()]
+            (os.environ.get("GRINDLINE_ALERT_TO") or "hello@grindline.ca").split(",") if e.strip()]
 ALERT_SENDER_NAME = "Grindline Monitor"
 ALERT_SENDER_EMAIL = os.environ.get("GRINDLINE_ALERT_FROM", "hello@grindline.ca")
 # The heartbeat flags the daily data as missing/stale if the newest data/raw

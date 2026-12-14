@@ -61,9 +61,9 @@ already-published data. **Currently all crons are disabled** (manual
 
 | Email | Workflow | Intended schedule (MT) | Entry | Audience | Content |
 |---|---|---|---|---|---|
-| **Rest Edge / NHL Edge Report** | `daily_email.yml` | **07:00 daily** | `daily_email.py` (`EMAIL_MODE=rest_edge`) | Brevo broadcast list | Tonight's slate, Rest Edge signal if it fired, props, last night's graded results, Emerging Edge backtest |
-| **Fantasy Picks** | `fantasy_email.yml` | **10:30 daily** | `daily_email.py` (`EMAIL_MODE=fantasy`) | Brevo paid list | Goalie starts + Season Board link (runs after grindline writes `fantasy.json`) |
-| **GM Report** | `gm_report.yml` | **07:00 Sundays** | `gm_report.py` | Per-subscriber (transactional) | Personalized weekly fantasy-roster report: each user's roster joined against `player_hub.json`, weekly summary, streaming candidates, injuries |
+| **Rest Edge / NHL Edge Report** | `daily_email.yml` | **08:00 daily** | `daily_email.py` (`EMAIL_MODE=rest_edge`) | Brevo broadcast list | Tonight's slate, Rest Edge signal if it fired, props, last night's graded results, Emerging Edge backtest |
+| **Fantasy Picks** | `fantasy_email.yml` | **11:30 daily** | `daily_email.py` (`EMAIL_MODE=fantasy`) | Brevo paid list | Goalie starts + Season Board link (runs after grindline writes `fantasy.json`) |
+| **GM Report** | `gm_report.yml` | **08:00 Sundays** | `gm_report.py` | Per-subscriber (transactional) | Personalized weekly fantasy-roster report: each user's roster joined against `player_hub.json`, weekly summary, streaming candidates, injuries |
 
 *(The workflow files write these crons in UTC — 14:00 / 17:30 / Sun 14:00 —
 because GitHub cron is UTC-only; shown here in MT.)* Sends go through **Brevo**
@@ -75,7 +75,7 @@ Report is one transactional send per subscriber.
 | Service | Used by | For |
 |---|---|---|
 | **NHL API** | `fetch_data` | schedules, scores, boxscores, rosters, player/team stats |
-| **The Odds API** | `fetch_data` | moneylines + player props (free tier; ~2 credits/day) |
+| **The Odds API** | `fetch_data` | moneylines + player props (props cost ~3–4 credits per game, per run) |
 | **ESPN** | `fetch_data` | injuries feed |
 | **Anthropic (Claude)** | `update_fantasy` | goalie-start + prop generation |
 | **Brevo** | emailer + `monitor` alerts | subscriber email + ops alerts |
@@ -91,12 +91,13 @@ Report is one transactional send per subscriber.
 
 ## 8. Monitoring & alerts
 
-`monitor.py` sends Brevo ops alerts to `GRINDLINE_ALERT_TO` for: any Daily Build
+`monitor.py` sends Brevo ops alerts to `hello@grindline.ca` (override with the
+`GRINDLINE_ALERT_TO` secret) for: any Daily Build
 step failure, low Odds-API credits, and heartbeat NO-DATA / STALE. Subject
 prefix `Grindline:`.
 
 ---
 
-*Maintenance note: the email send times (07:00 / 10:30 MT, Sun 07:00) are the MT
+*Maintenance note: the email send times (08:00 / 11:30 MT, Sun 08:00) are the MT
 conversions of the commented-out UTC crons in the currently-disabled emailer
 workflows. Confirm they are the intended times before re-enabling the crons.*
