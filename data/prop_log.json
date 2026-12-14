@@ -6705,9 +6705,9 @@
       "side": "Yes",
       "price": "+110",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-13",
@@ -6731,9 +6731,9 @@
       "side": "Over",
       "price": "-141",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-13",
@@ -6744,9 +6744,9 @@
       "side": "Over",
       "price": "+122",
       "book": "fanduel",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 5,
+      "hit": true
     },
     {
       "date": "2026-12-13",
@@ -6757,9 +6757,9 @@
       "side": "Over",
       "price": "-175",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-13",
@@ -6770,9 +6770,9 @@
       "side": "Over",
       "price": "+100",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
     },
     {
       "date": "2026-12-13",
@@ -6783,9 +6783,9 @@
       "side": "Over",
       "price": "-115",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-13",
@@ -6796,6 +6796,110 @@
       "side": "Over",
       "price": "+125",
       "book": "betmgm",
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
+    },
+    {
+      "date": "2026-12-14",
+      "game": "Edmonton Oilers @ Montr\u00e9al Canadiens",
+      "player": "Connor McDavid",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-175",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-14",
+      "game": "Vancouver Canucks @ San Jose Sharks",
+      "player": "Brock Boeser",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-190",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-14",
+      "game": "Florida Panthers @ Philadelphia Flyers",
+      "player": "Aleksander Barkov",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-137",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-14",
+      "game": "Utah Mammoth @ Colorado Avalanche",
+      "player": "Artturi Lehkonen",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-190",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-14",
+      "game": "Florida Panthers @ Philadelphia Flyers",
+      "player": "Anton Lundell",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+100",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-14",
+      "game": "Vancouver Canucks @ San Jose Sharks",
+      "player": "Alexander Wennberg",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-120",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-14",
+      "game": "Buffalo Sabres @ Ottawa Senators",
+      "player": "Claude Giroux",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+112",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-14",
+      "game": "Edmonton Oilers @ Montr\u00e9al Canadiens",
+      "player": "Cole Caufield",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-165",
+      "book": "draftkings",
       "graded": false,
       "actual_stat": null,
       "hit": null
