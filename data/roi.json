@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-13 06:05 AM MT",
+  "generated": "2026-12-14 06:05 AM MT",
   "season": "2025-26",
-  "through_date": "2026-12-08",
+  "through_date": "2026-12-13",
   "pricing": {
     "method": "Real home moneyline, average across every US bookmaker the Odds API returns for that game (typically 9-11 books, not a fixed list \u2014 see rest_edge.home_ml_average), captured by the morning capture job. Never a fixed assumed time like 7 AM \u2014 each game's exact capture time is logged and shown per game in the results below.",
     "assumed_odds_used": false
   },
   "rest_edge": {
-    "games": 165,
-    "wins": 108,
+    "games": 167,
+    "wins": 110,
     "losses": 57,
-    "win_rate": 65.5,
-    "roi": 11.6,
-    "avg_odds": -124.8,
-    "breakeven_rate": 55.5,
+    "win_rate": 65.9,
+    "roi": 12.0,
+    "avg_odds": -126.5,
+    "breakeven_rate": 55.9,
     "sd_above_breakeven": 2.6,
     "sample_ok": true,
     "label": "Away B2B + Home Rested 2 Days",
-    "streak": "5W",
+    "streak": "7W",
     "best_month": "Feb 2026",
     "monthly": [
       {
@@ -76,9 +76,9 @@
       },
       {
         "month": "2026-12",
-        "wins": 5,
+        "wins": 7,
         "losses": 0,
-        "roi": 82.3
+        "roi": 72.6
       }
     ],
     "cumulative": [
@@ -741,6 +741,14 @@
       {
         "date": "2026-12-08",
         "units": 19.14
+      },
+      {
+        "date": "2026-12-13",
+        "units": 19.39
+      },
+      {
+        "date": "2026-12-13",
+        "units": 20.1
       }
     ],
     "status": "Active"
@@ -833,27 +841,9 @@
     ]
   },
   "summary": {
-    "total_rest_edge_games": 165,
+    "total_rest_edge_games": 167,
     "cancelled_both_b2b": 0,
     "last5_rest_edge": [
-      {
-        "date": "2026-12-03",
-        "away": "UTA",
-        "home": "VGK",
-        "score": "1-6",
-        "odds": -186.2,
-        "fade_won": true,
-        "price_time": "6:00 AM MT"
-      },
-      {
-        "date": "2026-12-04",
-        "away": "CHI",
-        "home": "STL",
-        "score": "0-3",
-        "odds": -279.2,
-        "fade_won": true,
-        "price_time": "6:00 AM MT"
-      },
       {
         "date": "2026-12-06",
         "away": "NSH",
@@ -878,6 +868,24 @@
         "home": "STL",
         "score": "2-5",
         "odds": -54.0,
+        "fade_won": true,
+        "price_time": "6:00 AM MT"
+      },
+      {
+        "date": "2026-12-13",
+        "away": "BOS",
+        "home": "CAR",
+        "score": "1-4",
+        "odds": -398.0,
+        "fade_won": true,
+        "price_time": "6:00 AM MT"
+      },
+      {
+        "date": "2026-12-13",
+        "away": "CBJ",
+        "home": "NYR",
+        "score": "1-2",
+        "odds": -140.5,
         "fade_won": true,
         "price_time": "6:00 AM MT"
       }
