@@ -922,18 +922,32 @@ function runAnalysis() {
 
 <script>
 // ── SHARED: sportsbook abbreviation for best-odds attribution (Finding #34/#35)
-// The ticker and the dashboard both show the best moneyline per side plus the
-// book that offered it; abbreviate the common books so the display stays tight.
-const BOOK_ABBREV = {
-  'DraftKings': 'DK', 'FanDuel': 'FD', 'BetMGM': 'MGM', 'Caesars': 'CZR',
-  'BetRivers': 'BR', 'PointsBet': 'PB', 'Bovada': 'BV', 'BetOnline.ag': 'BOL',
-  'WynnBET': 'WYN', 'Unibet': 'UNI', 'SuperBook': 'SB', 'Fanatics': 'FAN',
-  'ESPN BET': 'ESPN', 'Hard Rock Bet': 'HR', 'Fliff': 'FLF'
+// The ticker and the dashboard show the best moneyline per side plus the book
+// that offered it. The data stores the Odds API's lowercase bookmaker KEY
+// (e.g. "fanduel", "draftkings"), so the lookup is keyed on that. Each entry
+// is [short tag for the chip, full name for the hover title]. An unknown key
+// falls back to a title-cased version of the key, never the raw lowercase.
+const BOOK_INFO = {
+  draftkings: ['DK', 'DraftKings'], fanduel: ['FD', 'FanDuel'],
+  betmgm: ['MGM', 'BetMGM'], caesars: ['CZR', 'Caesars'],
+  betrivers: ['BR', 'BetRivers'], pointsbet: ['PB', 'PointsBet'],
+  bovada: ['BV', 'Bovada'], betonlineag: ['BOL', 'BetOnline.ag'],
+  betus: ['BUS', 'BetUS'], lowvig: ['LV', 'LowVig.ag'],
+  mybookieag: ['MB', 'MyBookie.ag'], wynnbet: ['WYN', 'WynnBET'],
+  unibet: ['UNI', 'Unibet'], superbook: ['SB', 'SuperBook'],
+  fanatics: ['FAN', 'Fanatics'], espnbet: ['ESPN', 'ESPN BET'],
+  hardrockbet: ['HR', 'Hard Rock Bet'], fliff: ['FLF', 'Fliff']
 };
+function titleCaseKey(k) {
+  return String(k).replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+}
 function bookTag(book) {
   if (!book) return '';
-  const label = BOOK_ABBREV[book] || book;
-  return ` <span style="color:var(--muted);font-size:0.82em;font-weight:400;" title="${String(book).replace(/"/g, '&quot;')}">(${label})</span>`;
+  const key = String(book).toLowerCase().trim();
+  const info = BOOK_INFO[key];
+  const tag = info ? info[0] : titleCaseKey(book);
+  const full = info ? info[1] : titleCaseKey(book);
+  return ` <span style="color:var(--muted);font-size:0.82em;font-weight:400;" title="${full.replace(/"/g, '&quot;')}">(${tag})</span>`;
 }
 </script>
 

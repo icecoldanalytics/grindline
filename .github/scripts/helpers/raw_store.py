@@ -215,8 +215,17 @@ def load_or_abort(name: str, for_date: Optional[str] = None, *,
 def site_now() -> datetime:
     """The current moment in site time (MT) - for scripts that need the full
     datetime (a timestamp label, .date(), a yesterday offset), not just the
-    "%Y-%m-%d" string site_today() returns."""
-    return datetime.now(settings.SITE_TZ)
+    "%Y-%m-%d" string site_today() returns.
+
+    GRINDLINE_TODAY ("YYYY-MM-DD") overrides the DATE for local testing (e.g.
+    to capture a slate that hasn't started yet), keeping the real MT time of
+    day so timestamps still look normal. Never set it in CI."""
+    now = datetime.now(settings.SITE_TZ)
+    override = os.environ.get("GRINDLINE_TODAY", "").strip()
+    if override:
+        d = datetime.strptime(override, "%Y-%m-%d").date()
+        now = now.replace(year=d.year, month=d.month, day=d.day)
+    return now
 
 
 def site_today() -> str:
