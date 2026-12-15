@@ -6822,9 +6822,9 @@
       "side": "Over",
       "price": "-190",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-14",
@@ -6835,9 +6835,9 @@
       "side": "Over",
       "price": "-137",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-14",
@@ -6848,9 +6848,9 @@
       "side": "Over",
       "price": "-190",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
     },
     {
       "date": "2026-12-14",
@@ -6861,9 +6861,9 @@
       "side": "Over",
       "price": "+100",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 5,
+      "hit": true
     },
     {
       "date": "2026-12-14",
@@ -6874,9 +6874,9 @@
       "side": "Over",
       "price": "-120",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
     },
     {
       "date": "2026-12-14",
@@ -6887,9 +6887,9 @@
       "side": "Over",
       "price": "+112",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-14",
@@ -6900,6 +6900,110 @@
       "side": "Over",
       "price": "-165",
       "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-15",
+      "game": "Toronto Maple Leafs @ Minnesota Wild",
+      "player": "Auston Matthews",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+120",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-15",
+      "game": "Washington Capitals @ Dallas Stars",
+      "player": "Alex Ovechkin",
+      "market": "player_goal_scorer_anytime",
+      "line": "Anytime",
+      "side": "Yes",
+      "price": "+470",
+      "book": "fanduel",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-15",
+      "game": "Toronto Maple Leafs @ Minnesota Wild",
+      "player": "Auston Matthews",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "-155",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-15",
+      "game": "Calgary Flames @ Buffalo Sabres",
+      "player": "Jack Quinn",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "-160",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-15",
+      "game": "Carolina Hurricanes @ Columbus Blue Jackets",
+      "player": "Adam Fantilli",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+110",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-15",
+      "game": "Los Angeles Kings @ Detroit Red Wings",
+      "player": "Adrian Kempe",
+      "market": "player_goal_scorer_anytime",
+      "line": "Anytime",
+      "side": "Yes",
+      "price": "+200",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-15",
+      "game": "Tampa Bay Lightning @ Pittsburgh Penguins",
+      "player": "Ben Kindel",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-170",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-15",
+      "game": "Winnipeg Jets @ St Louis Blues",
+      "player": "Cole Perfetti",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+148",
+      "book": "fanduel",
       "graded": false,
       "actual_stat": null,
       "hit": null
