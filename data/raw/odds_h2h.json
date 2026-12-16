@@ -6,17 +6,17 @@
   "regions": "us",
   "markets": "h2h"
  },
- "for_date": "2026-12-15",
- "fetched_at": "2026-12-16T03:36:55+00:00",
+ "for_date": "2026-12-16",
+ "fetched_at": "2026-12-16T14:40:03+00:00",
  "meta": {
   "usage": {
    "service": "odds_api",
-   "recorded_at": "2026-12-16T03:36:55+00:00",
-   "requests_used": 505,
-   "requests_remaining": 99495,
+   "recorded_at": "2026-12-16T14:40:03+00:00",
+   "requests_used": 510,
+   "requests_remaining": 99490,
    "last_cost": 1
   },
-  "events": 9,
+  "events": 4,
   "books": [
    "betmgm",
    "betonlineag",
@@ -34,696 +34,6 @@
  },
  "data": [
   {
-   "id": "1d03c5fc611756bac357ee659a2bf1ed",
-   "sport_key": "icehockey_nhl",
-   "sport_title": "NHL",
-   "commence_time": "2026-12-16T01:08:15Z",
-   "home_team": "St Louis Blues",
-   "away_team": "Winnipeg Jets",
-   "bookmakers": [
-    {
-     "key": "draftkings",
-     "title": "DraftKings",
-     "last_update": "2026-12-16T03:36:37Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:37Z",
-       "outcomes": [
-        {
-         "name": "St Louis Blues",
-         "price": -175
-        },
-        {
-         "name": "Winnipeg Jets",
-         "price": 135
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "fanatics",
-     "title": "Fanatics",
-     "last_update": "2026-12-16T03:36:28Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:28Z",
-       "outcomes": [
-        {
-         "name": "St Louis Blues",
-         "price": -180
-        },
-        {
-         "name": "Winnipeg Jets",
-         "price": 135
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "williamhill_us",
-     "title": "Caesars",
-     "last_update": "2026-12-16T03:35:53Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:35:53Z",
-       "outcomes": [
-        {
-         "name": "St Louis Blues",
-         "price": -117
-        },
-        {
-         "name": "Winnipeg Jets",
-         "price": -108
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "mybookieag",
-     "title": "MyBookie.ag",
-     "last_update": "2026-12-16T03:35:17Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:35:17Z",
-       "outcomes": [
-        {
-         "name": "St Louis Blues",
-         "price": -118
-        },
-        {
-         "name": "Winnipeg Jets",
-         "price": -118
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "bovada",
-     "title": "Bovada",
-     "last_update": "2026-12-16T03:35:44Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:35:44Z",
-       "outcomes": [
-        {
-         "name": "St Louis Blues",
-         "price": -115
-        },
-        {
-         "name": "Winnipeg Jets",
-         "price": -115
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "fanduel",
-     "title": "FanDuel",
-     "last_update": "2026-12-16T03:36:38Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:38Z",
-       "outcomes": [
-        {
-         "name": "St Louis Blues",
-         "price": -111
-        },
-        {
-         "name": "Winnipeg Jets",
-         "price": -115
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "betmgm",
-     "title": "BetMGM",
-     "last_update": "2026-12-16T03:33:06Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:33:05Z",
-       "outcomes": [
-        {
-         "name": "St Louis Blues",
-         "price": -110
-        },
-        {
-         "name": "Winnipeg Jets",
-         "price": -110
-        }
-       ]
-      }
-     ]
-    }
-   ],
-   "away_abbrev": "WPG",
-   "home_abbrev": "STL"
-  },
-  {
-   "id": "7420ee046067516712007d7236f11e93",
-   "sport_key": "icehockey_nhl",
-   "sport_title": "NHL",
-   "commence_time": "2026-12-16T01:09:06Z",
-   "home_team": "Nashville Predators",
-   "away_team": "Seattle Kraken",
-   "bookmakers": [
-    {
-     "key": "williamhill_us",
-     "title": "Caesars",
-     "last_update": "2026-12-16T03:35:53Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:35:53Z",
-       "outcomes": [
-        {
-         "name": "Nashville Predators",
-         "price": 1300
-        },
-        {
-         "name": "Seattle Kraken",
-         "price": -10000
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "betmgm",
-     "title": "BetMGM",
-     "last_update": "2026-12-16T03:35:17Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:35:16Z",
-       "outcomes": [
-        {
-         "name": "Nashville Predators",
-         "price": 3300
-        },
-        {
-         "name": "Seattle Kraken",
-         "price": -10000
-        }
-       ]
-      }
-     ]
-    }
-   ],
-   "away_abbrev": "SEA",
-   "home_abbrev": "NSH"
-  },
-  {
-   "id": "130069486e99bdf2dc3c88b92df01ba3",
-   "sport_key": "icehockey_nhl",
-   "sport_title": "NHL",
-   "commence_time": "2026-12-16T01:09:47Z",
-   "home_team": "Minnesota Wild",
-   "away_team": "Toronto Maple Leafs",
-   "bookmakers": [
-    {
-     "key": "draftkings",
-     "title": "DraftKings",
-     "last_update": "2026-12-16T03:36:37Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:37Z",
-       "outcomes": [
-        {
-         "name": "Minnesota Wild",
-         "price": -130
-        },
-        {
-         "name": "Toronto Maple Leafs",
-         "price": 100
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "fanatics",
-     "title": "Fanatics",
-     "last_update": "2026-12-16T03:36:28Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:28Z",
-       "outcomes": [
-        {
-         "name": "Minnesota Wild",
-         "price": -130
-        },
-        {
-         "name": "Toronto Maple Leafs",
-         "price": 100
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "williamhill_us",
-     "title": "Caesars",
-     "last_update": "2026-12-16T03:35:53Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:35:53Z",
-       "outcomes": [
-        {
-         "name": "Minnesota Wild",
-         "price": -130
-        },
-        {
-         "name": "Toronto Maple Leafs",
-         "price": 100
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "mybookieag",
-     "title": "MyBookie.ag",
-     "last_update": "2026-12-16T03:28:52Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:28:52Z",
-       "outcomes": [
-        {
-         "name": "Minnesota Wild",
-         "price": 500
-        },
-        {
-         "name": "Toronto Maple Leafs",
-         "price": -833
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "fanduel",
-     "title": "FanDuel",
-     "last_update": "2026-12-16T03:36:38Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:38Z",
-       "outcomes": [
-        {
-         "name": "Minnesota Wild",
-         "price": -146
-        },
-        {
-         "name": "Toronto Maple Leafs",
-         "price": 114
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "bovada",
-     "title": "Bovada",
-     "last_update": "2026-12-16T03:36:52Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:52Z",
-       "outcomes": [
-        {
-         "name": "Minnesota Wild",
-         "price": -135
-        },
-        {
-         "name": "Toronto Maple Leafs",
-         "price": 105
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "betmgm",
-     "title": "BetMGM",
-     "last_update": "2026-12-16T03:35:17Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:35:16Z",
-       "outcomes": [
-        {
-         "name": "Minnesota Wild",
-         "price": -125
-        },
-        {
-         "name": "Toronto Maple Leafs",
-         "price": 100
-        }
-       ]
-      }
-     ]
-    }
-   ],
-   "away_abbrev": "TOR",
-   "home_abbrev": "MIN"
-  },
-  {
-   "id": "e3dbd05d08eea9108e6d86a0fc7a3846",
-   "sport_key": "icehockey_nhl",
-   "sport_title": "NHL",
-   "commence_time": "2026-12-16T02:08:27Z",
-   "home_team": "Utah Mammoth",
-   "away_team": "New York Islanders",
-   "bookmakers": [
-    {
-     "key": "draftkings",
-     "title": "DraftKings",
-     "last_update": "2026-12-16T03:36:37Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:37Z",
-       "outcomes": [
-        {
-         "name": "New York Islanders",
-         "price": 220
-        },
-        {
-         "name": "Utah Mammoth",
-         "price": -298
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "fanatics",
-     "title": "Fanatics",
-     "last_update": "2026-12-16T03:36:28Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:28Z",
-       "outcomes": [
-        {
-         "name": "New York Islanders",
-         "price": 235
-        },
-        {
-         "name": "Utah Mammoth",
-         "price": -330
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "williamhill_us",
-     "title": "Caesars",
-     "last_update": "2026-12-16T03:35:53Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:35:53Z",
-       "outcomes": [
-        {
-         "name": "New York Islanders",
-         "price": -118
-        },
-        {
-         "name": "Utah Mammoth",
-         "price": -108
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "mybookieag",
-     "title": "MyBookie.ag",
-     "last_update": "2026-12-16T03:35:17Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:35:17Z",
-       "outcomes": [
-        {
-         "name": "New York Islanders",
-         "price": -111
-        },
-        {
-         "name": "Utah Mammoth",
-         "price": -118
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "fanduel",
-     "title": "FanDuel",
-     "last_update": "2026-12-16T03:36:38Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:38Z",
-       "outcomes": [
-        {
-         "name": "New York Islanders",
-         "price": 250
-        },
-        {
-         "name": "Utah Mammoth",
-         "price": -340
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "betmgm",
-     "title": "BetMGM",
-     "last_update": "2026-12-16T03:35:17Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:35:16Z",
-       "outcomes": [
-        {
-         "name": "New York Islanders",
-         "price": -110
-        },
-        {
-         "name": "Utah Mammoth",
-         "price": -110
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "bovada",
-     "title": "Bovada",
-     "last_update": "2026-12-16T03:36:52Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:52Z",
-       "outcomes": [
-        {
-         "name": "New York Islanders",
-         "price": 240
-        },
-        {
-         "name": "Utah Mammoth",
-         "price": -335
-        }
-       ]
-      }
-     ]
-    }
-   ],
-   "away_abbrev": "NYI",
-   "home_abbrev": "UTA"
-  },
-  {
-   "id": "87892bead4d633eba4f3d36524f1e420",
-   "sport_key": "icehockey_nhl",
-   "sport_title": "NHL",
-   "commence_time": "2026-12-16T02:48:38Z",
-   "home_team": "Dallas Stars",
-   "away_team": "Washington Capitals",
-   "bookmakers": [
-    {
-     "key": "draftkings",
-     "title": "DraftKings",
-     "last_update": "2026-12-16T03:36:37Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:37Z",
-       "outcomes": [
-        {
-         "name": "Dallas Stars",
-         "price": -245
-        },
-        {
-         "name": "Washington Capitals",
-         "price": 185
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "fanatics",
-     "title": "Fanatics",
-     "last_update": "2026-12-16T03:36:28Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:28Z",
-       "outcomes": [
-        {
-         "name": "Dallas Stars",
-         "price": -245
-        },
-        {
-         "name": "Washington Capitals",
-         "price": 180
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "williamhill_us",
-     "title": "Caesars",
-     "last_update": "2026-12-16T03:35:53Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:35:53Z",
-       "outcomes": [
-        {
-         "name": "Dallas Stars",
-         "price": -235
-        },
-        {
-         "name": "Washington Capitals",
-         "price": 182
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "mybookieag",
-     "title": "MyBookie.ag",
-     "last_update": "2026-12-16T03:35:17Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:35:17Z",
-       "outcomes": [
-        {
-         "name": "Dallas Stars",
-         "price": -250
-        },
-        {
-         "name": "Washington Capitals",
-         "price": 185
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "bovada",
-     "title": "Bovada",
-     "last_update": "2026-12-16T03:36:52Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:52Z",
-       "outcomes": [
-        {
-         "name": "Dallas Stars",
-         "price": -250
-        },
-        {
-         "name": "Washington Capitals",
-         "price": 185
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "fanduel",
-     "title": "FanDuel",
-     "last_update": "2026-12-16T03:36:38Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:38Z",
-       "outcomes": [
-        {
-         "name": "Dallas Stars",
-         "price": -235
-        },
-        {
-         "name": "Washington Capitals",
-         "price": 180
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "betmgm",
-     "title": "BetMGM",
-     "last_update": "2026-12-16T03:35:17Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:35:16Z",
-       "outcomes": [
-        {
-         "name": "Dallas Stars",
-         "price": -220
-        },
-        {
-         "name": "Washington Capitals",
-         "price": 175
-        }
-       ]
-      }
-     ]
-    }
-   ],
-   "away_abbrev": "WSH",
-   "home_abbrev": "DAL"
-  },
-  {
    "id": "eca1b2343384636713f0f0e21860024e",
    "sport_key": "icehockey_nhl",
    "sport_title": "NHL",
@@ -734,11 +44,11 @@
     {
      "key": "draftkings",
      "title": "DraftKings",
-     "last_update": "2026-12-16T03:36:37Z",
+     "last_update": "2026-12-16T14:39:31Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:37Z",
+       "last_update": "2026-12-16T14:39:31Z",
        "outcomes": [
         {
          "name": "New York Rangers",
@@ -755,11 +65,11 @@
     {
      "key": "fanatics",
      "title": "Fanatics",
-     "last_update": "2026-12-16T03:36:28Z",
+     "last_update": "2026-12-16T14:39:25Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:28Z",
+       "last_update": "2026-12-16T14:39:25Z",
        "outcomes": [
         {
          "name": "New York Rangers",
@@ -776,11 +86,11 @@
     {
      "key": "betmgm",
      "title": "BetMGM",
-     "last_update": "2026-12-16T03:35:17Z",
+     "last_update": "2026-12-16T14:37:57Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:35:16Z",
+       "last_update": "2026-12-16T14:37:57Z",
        "outcomes": [
         {
          "name": "New York Rangers",
@@ -788,7 +98,7 @@
         },
         {
          "name": "Philadelphia Flyers",
-         "price": -150
+         "price": -155
         }
        ]
       }
@@ -797,11 +107,11 @@
     {
      "key": "williamhill_us",
      "title": "Caesars",
-     "last_update": "2026-12-16T03:35:53Z",
+     "last_update": "2026-12-16T14:39:16Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:35:53Z",
+       "last_update": "2026-12-16T14:39:16Z",
        "outcomes": [
         {
          "name": "New York Rangers",
@@ -818,19 +128,19 @@
     {
      "key": "fanduel",
      "title": "FanDuel",
-     "last_update": "2026-12-16T03:36:38Z",
+     "last_update": "2026-12-16T14:39:57Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:38Z",
+       "last_update": "2026-12-16T14:39:57Z",
        "outcomes": [
         {
          "name": "New York Rangers",
-         "price": 126
+         "price": 128
         },
         {
          "name": "Philadelphia Flyers",
-         "price": -152
+         "price": -154
         }
        ]
       }
@@ -839,19 +149,19 @@
     {
      "key": "betrivers",
      "title": "BetRivers",
-     "last_update": "2026-12-16T03:36:38Z",
+     "last_update": "2026-12-16T14:39:33Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:38Z",
+       "last_update": "2026-12-16T14:39:33Z",
        "outcomes": [
         {
          "name": "New York Rangers",
-         "price": 128
+         "price": 130
         },
         {
          "name": "Philadelphia Flyers",
-         "price": -152
+         "price": -155
         }
        ]
       }
@@ -860,19 +170,19 @@
     {
      "key": "bovada",
      "title": "Bovada",
-     "last_update": "2026-12-16T03:36:52Z",
+     "last_update": "2026-12-16T14:38:17Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:52Z",
+       "last_update": "2026-12-16T14:38:17Z",
        "outcomes": [
         {
          "name": "New York Rangers",
-         "price": 125
+         "price": 130
         },
         {
          "name": "Philadelphia Flyers",
-         "price": -145
+         "price": -150
         }
        ]
       }
@@ -881,19 +191,19 @@
     {
      "key": "mybookieag",
      "title": "MyBookie.ag",
-     "last_update": "2026-12-16T03:35:17Z",
+     "last_update": "2026-12-16T14:38:36Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:35:17Z",
+       "last_update": "2026-12-16T14:38:36Z",
        "outcomes": [
         {
          "name": "New York Rangers",
-         "price": 119
+         "price": 124
         },
         {
          "name": "Philadelphia Flyers",
-         "price": -146
+         "price": -153
         }
        ]
       }
@@ -902,11 +212,11 @@
     {
      "key": "lowvig",
      "title": "LowVig.ag",
-     "last_update": "2026-12-16T03:36:09Z",
+     "last_update": "2026-12-16T14:39:07Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:09Z",
+       "last_update": "2026-12-16T14:39:07Z",
        "outcomes": [
         {
          "name": "New York Rangers",
@@ -923,11 +233,11 @@
     {
      "key": "betonlineag",
      "title": "BetOnline.ag",
-     "last_update": "2026-12-16T03:36:27Z",
+     "last_update": "2026-12-16T14:39:07Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:27Z",
+       "last_update": "2026-12-16T14:39:07Z",
        "outcomes": [
         {
          "name": "New York Rangers",
@@ -944,15 +254,36 @@
     {
      "key": "betus",
      "title": "BetUS",
-     "last_update": "2026-12-16T03:36:26Z",
+     "last_update": "2026-12-16T14:39:17Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:26Z",
+       "last_update": "2026-12-16T14:39:17Z",
        "outcomes": [
         {
          "name": "New York Rangers",
          "price": 129
+        },
+        {
+         "name": "Philadelphia Flyers",
+         "price": -150
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "circasports",
+     "title": "Circa Sports",
+     "last_update": "2026-12-16T14:39:00Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-16T14:39:00Z",
+       "outcomes": [
+        {
+         "name": "New York Rangers",
+         "price": 131
         },
         {
          "name": "Philadelphia Flyers",
@@ -977,11 +308,11 @@
     {
      "key": "draftkings",
      "title": "DraftKings",
-     "last_update": "2026-12-16T03:36:37Z",
+     "last_update": "2026-12-16T14:39:31Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:37Z",
+       "last_update": "2026-12-16T14:39:31Z",
        "outcomes": [
         {
          "name": "Anaheim Ducks",
@@ -998,11 +329,11 @@
     {
      "key": "betus",
      "title": "BetUS",
-     "last_update": "2026-12-16T03:36:26Z",
+     "last_update": "2026-12-16T14:39:17Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:26Z",
+       "last_update": "2026-12-16T14:39:17Z",
        "outcomes": [
         {
          "name": "Anaheim Ducks",
@@ -1019,11 +350,11 @@
     {
      "key": "betonlineag",
      "title": "BetOnline.ag",
-     "last_update": "2026-12-16T03:36:27Z",
+     "last_update": "2026-12-16T14:39:07Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:27Z",
+       "last_update": "2026-12-16T14:39:07Z",
        "outcomes": [
         {
          "name": "Anaheim Ducks",
@@ -1040,11 +371,11 @@
     {
      "key": "lowvig",
      "title": "LowVig.ag",
-     "last_update": "2026-12-16T03:36:09Z",
+     "last_update": "2026-12-16T14:39:07Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:09Z",
+       "last_update": "2026-12-16T14:39:07Z",
        "outcomes": [
         {
          "name": "Anaheim Ducks",
@@ -1061,11 +392,11 @@
     {
      "key": "fanatics",
      "title": "Fanatics",
-     "last_update": "2026-12-16T03:36:28Z",
+     "last_update": "2026-12-16T14:39:25Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:28Z",
+       "last_update": "2026-12-16T14:39:25Z",
        "outcomes": [
         {
          "name": "Anaheim Ducks",
@@ -1082,11 +413,11 @@
     {
      "key": "williamhill_us",
      "title": "Caesars",
-     "last_update": "2026-12-16T03:35:53Z",
+     "last_update": "2026-12-16T14:39:16Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:35:53Z",
+       "last_update": "2026-12-16T14:39:16Z",
        "outcomes": [
         {
          "name": "Anaheim Ducks",
@@ -1103,11 +434,11 @@
     {
      "key": "betmgm",
      "title": "BetMGM",
-     "last_update": "2026-12-16T03:35:17Z",
+     "last_update": "2026-12-16T14:37:57Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:35:17Z",
+       "last_update": "2026-12-16T14:37:57Z",
        "outcomes": [
         {
          "name": "Anaheim Ducks",
@@ -1124,11 +455,11 @@
     {
      "key": "fanduel",
      "title": "FanDuel",
-     "last_update": "2026-12-16T03:36:38Z",
+     "last_update": "2026-12-16T14:39:57Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:38Z",
+       "last_update": "2026-12-16T14:39:57Z",
        "outcomes": [
         {
          "name": "Anaheim Ducks",
@@ -1145,11 +476,11 @@
     {
      "key": "betrivers",
      "title": "BetRivers",
-     "last_update": "2026-12-16T03:36:38Z",
+     "last_update": "2026-12-16T14:39:33Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:38Z",
+       "last_update": "2026-12-16T14:39:33Z",
        "outcomes": [
         {
          "name": "Anaheim Ducks",
@@ -1157,7 +488,7 @@
         },
         {
          "name": "Vancouver Canucks",
-         "price": 230
+         "price": 225
         }
        ]
       }
@@ -1166,11 +497,11 @@
     {
      "key": "bovada",
      "title": "Bovada",
-     "last_update": "2026-12-16T03:36:52Z",
+     "last_update": "2026-12-16T14:38:17Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:52Z",
+       "last_update": "2026-12-16T14:38:17Z",
        "outcomes": [
         {
          "name": "Anaheim Ducks",
@@ -1187,19 +518,19 @@
     {
      "key": "mybookieag",
      "title": "MyBookie.ag",
-     "last_update": "2026-12-16T03:35:17Z",
+     "last_update": "2026-12-16T14:38:36Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:35:17Z",
+       "last_update": "2026-12-16T14:38:36Z",
        "outcomes": [
         {
          "name": "Anaheim Ducks",
-         "price": -285
+         "price": -265
         },
         {
          "name": "Vancouver Canucks",
-         "price": 222
+         "price": 210
         }
        ]
       }
@@ -1208,11 +539,11 @@
     {
      "key": "circasports",
      "title": "Circa Sports",
-     "last_update": "2026-12-16T03:36:48Z",
+     "last_update": "2026-12-16T14:39:00Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:48Z",
+       "last_update": "2026-12-16T14:39:00Z",
        "outcomes": [
         {
          "name": "Anaheim Ducks",
@@ -1241,19 +572,19 @@
     {
      "key": "draftkings",
      "title": "DraftKings",
-     "last_update": "2026-12-16T03:36:37Z",
+     "last_update": "2026-12-16T14:39:31Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:37Z",
+       "last_update": "2026-12-16T14:39:31Z",
        "outcomes": [
         {
          "name": "Colorado Avalanche",
-         "price": -258
+         "price": -265
         },
         {
          "name": "New York Islanders",
-         "price": 210
+         "price": 215
         }
        ]
       }
@@ -1262,11 +593,11 @@
     {
      "key": "fanatics",
      "title": "Fanatics",
-     "last_update": "2026-12-16T03:36:28Z",
+     "last_update": "2026-12-16T14:39:25Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:28Z",
+       "last_update": "2026-12-16T14:39:25Z",
        "outcomes": [
         {
          "name": "Colorado Avalanche",
@@ -1283,19 +614,19 @@
     {
      "key": "betmgm",
      "title": "BetMGM",
-     "last_update": "2026-12-16T03:35:17Z",
+     "last_update": "2026-12-16T14:37:57Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:35:16Z",
+       "last_update": "2026-12-16T14:37:57Z",
        "outcomes": [
         {
          "name": "Colorado Avalanche",
-         "price": -250
+         "price": -275
         },
         {
          "name": "New York Islanders",
-         "price": 200
+         "price": 220
         }
        ]
       }
@@ -1304,19 +635,19 @@
     {
      "key": "williamhill_us",
      "title": "Caesars",
-     "last_update": "2026-12-16T03:35:53Z",
+     "last_update": "2026-12-16T14:39:16Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:35:53Z",
+       "last_update": "2026-12-16T14:39:16Z",
        "outcomes": [
         {
          "name": "Colorado Avalanche",
-         "price": -260
+         "price": -275
         },
         {
          "name": "New York Islanders",
-         "price": 210
+         "price": 220
         }
        ]
       }
@@ -1325,11 +656,11 @@
     {
      "key": "fanduel",
      "title": "FanDuel",
-     "last_update": "2026-12-16T03:36:38Z",
+     "last_update": "2026-12-16T14:39:57Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:38Z",
+       "last_update": "2026-12-16T14:39:57Z",
        "outcomes": [
         {
          "name": "Colorado Avalanche",
@@ -1346,19 +677,19 @@
     {
      "key": "betrivers",
      "title": "BetRivers",
-     "last_update": "2026-12-16T03:36:38Z",
+     "last_update": "2026-12-16T14:39:33Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:38Z",
+       "last_update": "2026-12-16T14:39:33Z",
        "outcomes": [
         {
          "name": "Colorado Avalanche",
-         "price": -250
+         "price": -265
         },
         {
          "name": "New York Islanders",
-         "price": 205
+         "price": 215
         }
        ]
       }
@@ -1367,19 +698,19 @@
     {
      "key": "lowvig",
      "title": "LowVig.ag",
-     "last_update": "2026-12-16T03:36:09Z",
+     "last_update": "2026-12-16T14:39:07Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:09Z",
+       "last_update": "2026-12-16T14:39:07Z",
        "outcomes": [
         {
          "name": "Colorado Avalanche",
-         "price": -250
+         "price": -255
         },
         {
          "name": "New York Islanders",
-         "price": 216
+         "price": 220
         }
        ]
       }
@@ -1388,19 +719,19 @@
     {
      "key": "betonlineag",
      "title": "BetOnline.ag",
-     "last_update": "2026-12-16T03:36:27Z",
+     "last_update": "2026-12-16T14:39:07Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:27Z",
+       "last_update": "2026-12-16T14:39:07Z",
        "outcomes": [
         {
          "name": "Colorado Avalanche",
-         "price": -250
+         "price": -255
         },
         {
          "name": "New York Islanders",
-         "price": 216
+         "price": 220
         }
        ]
       }
@@ -1409,19 +740,19 @@
     {
      "key": "bovada",
      "title": "Bovada",
-     "last_update": "2026-12-16T03:36:52Z",
+     "last_update": "2026-12-16T14:38:17Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:52Z",
+       "last_update": "2026-12-16T14:38:17Z",
        "outcomes": [
         {
          "name": "Colorado Avalanche",
-         "price": -250
+         "price": -260
         },
         {
          "name": "New York Islanders",
-         "price": 210
+         "price": 215
         }
        ]
       }
@@ -1430,19 +761,19 @@
     {
      "key": "betus",
      "title": "BetUS",
-     "last_update": "2026-12-16T03:36:26Z",
+     "last_update": "2026-12-16T14:39:17Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:26Z",
+       "last_update": "2026-12-16T14:39:17Z",
        "outcomes": [
         {
          "name": "Colorado Avalanche",
-         "price": -250
+         "price": -255
         },
         {
          "name": "New York Islanders",
-         "price": 210
+         "price": 215
         }
        ]
       }
@@ -1451,19 +782,40 @@
     {
      "key": "mybookieag",
      "title": "MyBookie.ag",
-     "last_update": "2026-12-16T03:35:17Z",
+     "last_update": "2026-12-16T14:38:36Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:35:17Z",
+       "last_update": "2026-12-16T14:38:36Z",
        "outcomes": [
         {
          "name": "Colorado Avalanche",
-         "price": -255
+         "price": -260
         },
         {
          "name": "New York Islanders",
-         "price": 200
+         "price": 206
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "circasports",
+     "title": "Circa Sports",
+     "last_update": "2026-12-16T14:39:00Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-16T14:39:00Z",
+       "outcomes": [
+        {
+         "name": "Colorado Avalanche",
+         "price": -260
+        },
+        {
+         "name": "New York Islanders",
+         "price": 224
         }
        ]
       }
@@ -1484,19 +836,19 @@
     {
      "key": "draftkings",
      "title": "DraftKings",
-     "last_update": "2026-12-16T03:36:37Z",
+     "last_update": "2026-12-16T14:39:31Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:37Z",
+       "last_update": "2026-12-16T14:39:31Z",
        "outcomes": [
         {
          "name": "San Jose Sharks",
-         "price": 190
+         "price": 195
         },
         {
          "name": "Vegas Golden Knights",
-         "price": -230
+         "price": -238
         }
        ]
       }
@@ -1505,78 +857,15 @@
     {
      "key": "betus",
      "title": "BetUS",
-     "last_update": "2026-12-16T03:36:26Z",
+     "last_update": "2026-12-16T14:39:17Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:26Z",
+       "last_update": "2026-12-16T14:39:17Z",
        "outcomes": [
         {
          "name": "San Jose Sharks",
-         "price": 185
-        },
-        {
-         "name": "Vegas Golden Knights",
-         "price": -220
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "betonlineag",
-     "title": "BetOnline.ag",
-     "last_update": "2026-12-16T03:36:27Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:27Z",
-       "outcomes": [
-        {
-         "name": "San Jose Sharks",
-         "price": 191
-        },
-        {
-         "name": "Vegas Golden Knights",
-         "price": -220
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "lowvig",
-     "title": "LowVig.ag",
-     "last_update": "2026-12-16T03:36:09Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:09Z",
-       "outcomes": [
-        {
-         "name": "San Jose Sharks",
-         "price": 191
-        },
-        {
-         "name": "Vegas Golden Knights",
-         "price": -220
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "fanatics",
-     "title": "Fanatics",
-     "last_update": "2026-12-16T03:36:28Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:28Z",
-       "outcomes": [
-        {
-         "name": "San Jose Sharks",
-         "price": 190
+         "price": 200
         },
         {
          "name": "Vegas Golden Knights",
@@ -1587,13 +876,76 @@
      ]
     },
     {
-     "key": "williamhill_us",
-     "title": "Caesars",
-     "last_update": "2026-12-16T03:35:53Z",
+     "key": "betonlineag",
+     "title": "BetOnline.ag",
+     "last_update": "2026-12-16T14:39:07Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:35:53Z",
+       "last_update": "2026-12-16T14:39:07Z",
+       "outcomes": [
+        {
+         "name": "San Jose Sharks",
+         "price": 205
+        },
+        {
+         "name": "Vegas Golden Knights",
+         "price": -236
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "lowvig",
+     "title": "LowVig.ag",
+     "last_update": "2026-12-16T14:39:07Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-16T14:39:07Z",
+       "outcomes": [
+        {
+         "name": "San Jose Sharks",
+         "price": 205
+        },
+        {
+         "name": "Vegas Golden Knights",
+         "price": -236
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "fanatics",
+     "title": "Fanatics",
+     "last_update": "2026-12-16T14:39:25Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-16T14:39:25Z",
+       "outcomes": [
+        {
+         "name": "San Jose Sharks",
+         "price": 200
+        },
+        {
+         "name": "Vegas Golden Knights",
+         "price": -245
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "williamhill_us",
+     "title": "Caesars",
+     "last_update": "2026-12-16T14:39:16Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-16T14:39:16Z",
        "outcomes": [
         {
          "name": "San Jose Sharks",
@@ -1610,19 +962,19 @@
     {
      "key": "fanduel",
      "title": "FanDuel",
-     "last_update": "2026-12-16T03:36:38Z",
+     "last_update": "2026-12-16T14:39:57Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:36:38Z",
+       "last_update": "2026-12-16T14:39:57Z",
        "outcomes": [
         {
          "name": "San Jose Sharks",
-         "price": 190
+         "price": 198
         },
         {
          "name": "Vegas Golden Knights",
-         "price": -235
+         "price": -245
         }
        ]
       }
@@ -1631,15 +983,78 @@
     {
      "key": "betmgm",
      "title": "BetMGM",
-     "last_update": "2026-12-16T03:35:17Z",
+     "last_update": "2026-12-16T14:37:57Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:35:17Z",
+       "last_update": "2026-12-16T14:37:57Z",
        "outcomes": [
         {
          "name": "San Jose Sharks",
-         "price": 195
+         "price": 200
+        },
+        {
+         "name": "Vegas Golden Knights",
+         "price": -250
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "betrivers",
+     "title": "BetRivers",
+     "last_update": "2026-12-16T14:39:33Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-16T14:39:33Z",
+       "outcomes": [
+        {
+         "name": "San Jose Sharks",
+         "price": 200
+        },
+        {
+         "name": "Vegas Golden Knights",
+         "price": -245
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "bovada",
+     "title": "Bovada",
+     "last_update": "2026-12-16T14:38:17Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-16T14:38:17Z",
+       "outcomes": [
+        {
+         "name": "San Jose Sharks",
+         "price": 200
+        },
+        {
+         "name": "Vegas Golden Knights",
+         "price": -240
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "circasports",
+     "title": "Circa Sports",
+     "last_update": "2026-12-16T14:39:00Z",
+     "markets": [
+      {
+       "key": "h2h",
+       "last_update": "2026-12-16T14:39:00Z",
+       "outcomes": [
+        {
+         "name": "San Jose Sharks",
+         "price": 205
         },
         {
          "name": "Vegas Golden Knights",
@@ -1650,84 +1065,21 @@
      ]
     },
     {
-     "key": "betrivers",
-     "title": "BetRivers",
-     "last_update": "2026-12-16T03:36:38Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:38Z",
-       "outcomes": [
-        {
-         "name": "San Jose Sharks",
-         "price": 188
-        },
-        {
-         "name": "Vegas Golden Knights",
-         "price": -230
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "bovada",
-     "title": "Bovada",
-     "last_update": "2026-12-16T03:36:52Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:52Z",
-       "outcomes": [
-        {
-         "name": "San Jose Sharks",
-         "price": 190
-        },
-        {
-         "name": "Vegas Golden Knights",
-         "price": -230
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "circasports",
-     "title": "Circa Sports",
-     "last_update": "2026-12-16T03:36:48Z",
-     "markets": [
-      {
-       "key": "h2h",
-       "last_update": "2026-12-16T03:36:48Z",
-       "outcomes": [
-        {
-         "name": "San Jose Sharks",
-         "price": 197
-        },
-        {
-         "name": "Vegas Golden Knights",
-         "price": -225
-        }
-       ]
-      }
-     ]
-    },
-    {
      "key": "mybookieag",
      "title": "MyBookie.ag",
-     "last_update": "2026-12-16T03:35:17Z",
+     "last_update": "2026-12-16T14:38:36Z",
      "markets": [
       {
        "key": "h2h",
-       "last_update": "2026-12-16T03:35:17Z",
+       "last_update": "2026-12-16T14:38:36Z",
        "outcomes": [
         {
          "name": "San Jose Sharks",
-         "price": 181
+         "price": 184
         },
         {
          "name": "Vegas Golden Knights",
-         "price": -226
+         "price": -232
         }
        ]
       }

@@ -6919,9 +6919,9 @@
       "side": "Over",
       "price": "+120",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-15",
@@ -6932,9 +6932,9 @@
       "side": "Yes",
       "price": "+470",
       "book": "fanduel",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-15",
@@ -6945,9 +6945,9 @@
       "side": "Over",
       "price": "-155",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 2,
+      "hit": false
     },
     {
       "date": "2026-12-15",
@@ -7010,6 +7010,97 @@
       "side": "Over",
       "price": "+148",
       "book": "fanduel",
+      "graded": true,
+      "actual_stat": 4,
+      "hit": true
+    },
+    {
+      "date": "2026-12-16",
+      "game": "San Jose Sharks @ Vegas Golden Knights",
+      "player": "Macklin Celebrini",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+105",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-16",
+      "game": "New York Rangers @ Philadelphia Flyers",
+      "player": "Adam Fox",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-110",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-16",
+      "game": "San Jose Sharks @ Vegas Golden Knights",
+      "player": "Shea Theodore",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-105",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-16",
+      "game": "New York Rangers @ Philadelphia Flyers",
+      "player": "Mika Zibanejad",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+145",
+      "book": "bovada",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-16",
+      "game": "San Jose Sharks @ Vegas Golden Knights",
+      "player": "Macklin Celebrini",
+      "market": "player_points",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+175",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-16",
+      "game": "New York Islanders @ Colorado Avalanche",
+      "player": "Matthew Schaefer",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "-140",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-16",
+      "game": "Vancouver Canucks @ Anaheim Ducks",
+      "player": "Jackson LaCombe",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+110",
+      "book": "betmgm",
       "graded": false,
       "actual_stat": null,
       "hit": null

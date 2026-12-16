@@ -3,10 +3,10 @@
  "service": "espn_injuries",
  "endpoint": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/injuries",
  "params": {},
- "for_date": "2026-12-15",
- "fetched_at": "2026-12-16T03:36:55+00:00",
+ "for_date": "2026-12-16",
+ "fetched_at": "2026-12-16T14:40:03+00:00",
  "meta": {
-  "espn_timestamp": "2026-12-16T03:36:54Z",
+  "espn_timestamp": "2026-12-16T14:39:58Z",
   "season": "2026-27",
   "teams_listed": [
    "ANA",
@@ -287,22 +287,22 @@
    "team": "DET",
    "player": "John Gibson",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Undisclosed",
    "return_date": "2026-12-17",
-   "updated": "2026-12-15T17:04Z",
-   "comment": "Gibson (undisclosed) is day-to-day and won't be in the lineup for Tuesday's home matchup against the Kings, Ansar Khan of MLive.com reports.",
+   "updated": "2026-12-16T14:26Z",
+   "comment": "day-to-day",
    "espn_player_id": "2590824"
   },
   {
    "team": "DET",
    "player": "Michael Rasmussen",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Lower Body",
    "return_date": "2026-12-17",
-   "updated": "2026-12-07T17:30Z",
-   "comment": "Rasmussen (lower body) will miss at least one week, per Ansar Khan of MLive.com on Monday.",
+   "updated": "2026-12-16T14:26Z",
+   "comment": "day-to-day",
    "espn_player_id": "4233576"
   },
   {
@@ -386,11 +386,11 @@
    "team": "FLA",
    "player": "Matthew Tkachuk",
    "position": "LW",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Upper Body",
    "return_date": "2026-12-19",
-   "updated": "2026-12-14T17:34Z",
-   "comment": "Tkachuk (upper body) won't play Monday against Philadelphia or Tuesday against Boston, Rob Darragh of the Panthers' official site reports.",
+   "updated": "2026-12-16T14:26Z",
+   "comment": "day-to-day",
    "espn_player_id": "4024854"
   },
   {
@@ -793,11 +793,11 @@
    "team": "STL",
    "player": "Robert Thomas",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Lower Body",
    "return_date": "2026-12-17",
-   "updated": "2026-12-15T17:28Z",
-   "comment": "out",
+   "updated": "2026-12-16T14:26Z",
+   "comment": "day-to-day",
    "espn_player_id": "4233637"
   },
   {
@@ -835,25 +835,25 @@
   },
   {
    "team": "TBL",
+   "player": "Nikita Kucherov",
+   "position": "RW",
+   "status": "Day-To-Day",
+   "injury": "Upper Body",
+   "return_date": "2026-12-17",
+   "updated": "2026-12-16T14:26Z",
+   "comment": "day-to-day",
+   "espn_player_id": "2563060"
+  },
+  {
+   "team": "TBL",
    "player": "Andrei Vasilevskiy",
    "position": "G",
    "status": "Day-To-Day",
    "injury": "Undisclosed",
    "return_date": "2026-12-17",
-   "updated": "2026-12-16T02:04Z",
-   "comment": "day-to-day",
+   "updated": "2026-12-16T03:29Z",
+   "comment": "Vasilevskiy was dealing with an undisclosed issue prior to Tuesday's game versus the Penguins before it was determined he couldn't play after one period, Gabby Shirley of the Lightning's official site reports.",
    "espn_player_id": "2976847"
-  },
-  {
-   "team": "TBL",
-   "player": "Nikita Kucherov",
-   "position": "RW",
-   "status": "Out",
-   "injury": "Upper Body",
-   "return_date": "2026-12-17",
-   "updated": "2026-12-15T15:58Z",
-   "comment": "out",
-   "espn_player_id": "2563060"
   },
   {
    "team": "TBL",
