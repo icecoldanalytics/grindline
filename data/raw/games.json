@@ -6,12 +6,12 @@
   "season": "20262027"
  },
  "for_date": "2026-12-15",
- "fetched_at": "2026-12-16T03:14:05+00:00",
+ "fetched_at": "2026-12-16T03:36:29+00:00",
  "meta": {
   "season": "20262027",
   "games": 1409,
-  "finished": 605,
-  "boxscores_added": 605
+  "finished": 606,
+  "boxscores_added": 1
  },
  "data": {
   "2026010009": {
@@ -32725,7 +32725,7 @@
    "start_time_utc": "2026-12-16T00:00:00Z",
    "away": "FLA",
    "home": "BOS",
-   "state": "FINAL",
+   "state": "OFF",
    "schedule_state": "OK",
    "away_score": 3,
    "home_score": 4,
@@ -64837,7 +64837,7 @@
    "start_time_utc": "2026-12-16T00:00:00Z",
    "away": "CAR",
    "home": "CBJ",
-   "state": "FINAL",
+   "state": "OFF",
    "schedule_state": "OK",
    "away_score": 8,
    "home_score": 2,
@@ -133744,7 +133744,7 @@
    "state": "LIVE",
    "schedule_state": "OK",
    "away_score": 0,
-   "home_score": 0,
+   "home_score": 1,
    "outcome": null,
    "box": null
   },
@@ -145126,12 +145126,429 @@
    "start_time_utc": "2026-12-16T00:30:00Z",
    "away": "LAK",
    "home": "DET",
-   "state": "LIVE",
+   "state": "FINAL",
    "schedule_state": "OK",
    "away_score": 0,
    "home_score": 3,
-   "outcome": null,
-   "box": null
+   "outcome": "REG",
+   "box": {
+    "goalies": {
+     "away": {
+      "starter_id": 8475311,
+      "starter_name": "D. Kuemper",
+      "all": [
+       {
+        "player_id": 8476341,
+        "name": "A. Forsberg",
+        "starter": null,
+        "toi": "00:00",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       },
+       {
+        "player_id": 8475311,
+        "name": "D. Kuemper",
+        "starter": null,
+        "toi": "56:21",
+        "shots_against": 29,
+        "saves": 26,
+        "goals_against": 3,
+        "decision": "L"
+       }
+      ]
+     },
+     "home": {
+      "starter_id": 8485545,
+      "starter_name": "M. Postava",
+      "all": [
+       {
+        "player_id": 8485545,
+        "name": "M. Postava",
+        "starter": null,
+        "toi": "60:00",
+        "shots_against": 30,
+        "saves": 30,
+        "goals_against": 0,
+        "decision": "W"
+       },
+       {
+        "player_id": 8480193,
+        "name": "D. Tarasov",
+        "starter": null,
+        "toi": "00:00",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       }
+      ]
+     }
+    },
+    "skaters": {
+     "8477960": {
+      "name": "A. Kempe",
+      "team": "LAK",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 4,
+      "toi": "20:03"
+     },
+     "8478550": {
+      "name": "A. Panarin",
+      "team": "LAK",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "22:05"
+     },
+     "8479675": {
+      "name": "T. Moore",
+      "team": "LAK",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "14:20"
+     },
+     "8482155": {
+      "name": "A. Laferriere",
+      "team": "LAK",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "19:46"
+     },
+     "8476872": {
+      "name": "S. Laughton",
+      "team": "LAK",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "08:15"
+     },
+     "8477942": {
+      "name": "K. Fiala",
+      "team": "LAK",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "19:03"
+     },
+     "8475692": {
+      "name": "M. Zuccarello",
+      "team": "LAK",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "18:49"
+     },
+     "8476469": {
+      "name": "J. Armia",
+      "team": "LAK",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 4,
+      "toi": "13:37"
+     },
+     "8481732": {
+      "name": "A. Lee",
+      "team": "LAK",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "08:20"
+     },
+     "8482124": {
+      "name": "Q. Byfield",
+      "team": "LAK",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "23:05"
+     },
+     "8475287": {
+      "name": "E. Haula",
+      "team": "LAK",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "14:59"
+     },
+     "8470621": {
+      "name": "C. Perry",
+      "team": "LAK",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "09:43"
+     },
+     "8475208": {
+      "name": "B. Dumoulin",
+      "team": "LAK",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "14:50"
+     },
+     "8476441": {
+      "name": "J. Edmundson",
+      "team": "LAK",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "14:15"
+     },
+     "8474563": {
+      "name": "D. Doughty",
+      "team": "LAK",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "19:15"
+     },
+     "8479998": {
+      "name": "M. Anderson",
+      "team": "LAK",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "17:24"
+     },
+     "8476979": {
+      "name": "E. Gustafsson",
+      "team": "LAK",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "19:15"
+     },
+     "8482730": {
+      "name": "B. Clarke",
+      "team": "LAK",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "23:43"
+     },
+     "8481523": {
+      "name": "K. Dach",
+      "team": "DET",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "12:44"
+     },
+     "8477429": {
+      "name": "A. Copp",
+      "team": "DET",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "17:14"
+     },
+     "8482078": {
+      "name": "L. Raymond",
+      "team": "DET",
+      "position": "L",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "shots": 0,
+      "toi": "17:54"
+     },
+     "8484794": {
+      "name": "M. Brandsegg-Nygård",
+      "team": "DET",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 4,
+      "toi": "12:19"
+     },
+     "8484160": {
+      "name": "N. Danielson",
+      "team": "DET",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "12:30"
+     },
+     "8478042": {
+      "name": "V. Arvidsson",
+      "team": "DET",
+      "position": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "shots": 2,
+      "toi": "14:37"
+     },
+     "8482802": {
+      "name": "C. Mazur",
+      "team": "DET",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "09:45"
+     },
+     "8477456": {
+      "name": "J. Compher",
+      "team": "DET",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "16:21"
+     },
+     "8478434": {
+      "name": "K. Kolesar",
+      "team": "DET",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "13:31"
+     },
+     "8484471": {
+      "name": "E. Finnie",
+      "team": "DET",
+      "position": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 1,
+      "toi": "18:55"
+     },
+     "8483464": {
+      "name": "M. Kasper",
+      "team": "DET",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "14:34"
+     },
+     "8479337": {
+      "name": "A. DeBrincat",
+      "team": "DET",
+      "position": "R",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "shots": 3,
+      "toi": "16:17"
+     },
+     "8475279": {
+      "name": "B. Chiarot",
+      "team": "DET",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "17:09"
+     },
+     "8481607": {
+      "name": "A. Johansson",
+      "team": "DET",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "18:42"
+     },
+     "8481542": {
+      "name": "M. Seider",
+      "team": "DET",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "24:22"
+     },
+     "8482171": {
+      "name": "W. Wallinder",
+      "team": "DET",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "13:13"
+     },
+     "8475753": {
+      "name": "J. Faulk",
+      "team": "DET",
+      "position": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 4,
+      "toi": "22:33"
+     },
+     "8482762": {
+      "name": "S. Edvinsson",
+      "team": "DET",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "21:20"
+     }
+    }
+   }
   },
   "2026020555": {
    "game_id": 2026020555,
@@ -187714,10 +188131,10 @@
    "start_time_utc": "2026-12-16T01:00:00Z",
    "away": "TOR",
    "home": "MIN",
-   "state": "LIVE",
+   "state": "CRIT",
    "schedule_state": "OK",
    "away_score": 2,
-   "home_score": 1,
+   "home_score": 2,
    "outcome": null,
    "box": null
   },
@@ -218692,9 +219109,9 @@
    "start_time_utc": "2026-12-16T01:00:00Z",
    "away": "SEA",
    "home": "NSH",
-   "state": "LIVE",
+   "state": "CRIT",
    "schedule_state": "OK",
-   "away_score": 4,
+   "away_score": 8,
    "home_score": 2,
    "outcome": null,
    "box": null
@@ -225937,7 +226354,7 @@
    "state": "LIVE",
    "schedule_state": "OK",
    "away_score": 1,
-   "home_score": 0,
+   "home_score": 2,
    "outcome": null,
    "box": null
   },
@@ -261982,7 +262399,7 @@
    "start_time_utc": "2026-12-16T01:00:00Z",
    "away": "WPG",
    "home": "STL",
-   "state": "LIVE",
+   "state": "CRIT",
    "schedule_state": "OK",
    "away_score": 1,
    "home_score": 1,
