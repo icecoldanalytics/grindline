@@ -55,8 +55,11 @@ jobs:
           # Only the page's file and the error log - not data/raw/live_scores.json
           # or manifest.json, which change every run (a raw-data commit every 15
           # minutes) and are only needed inside this job. error_log.json changes
-          # only when something failed, so a failure is kept on record.
-          git add data/scores.json data/raw/error_log.json
+          # only when something failed, so a failure is kept on record. It
+          # exists only after a failure, so it is added only when present -
+          # a missing pathspec makes `git add` fail the step on a clean run.
+          git add data/scores.json
+          if [ -f data/raw/error_log.json ]; then git add data/raw/error_log.json; fi
           git diff --staged --quiet || git commit -m "Update scores $(date -u '+%H:%M')"
           git checkout -- data/     # drop the uncommitted raw files before pulling
 
