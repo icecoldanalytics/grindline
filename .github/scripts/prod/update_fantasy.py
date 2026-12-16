@@ -579,22 +579,24 @@ def generate_player_props(prop_context, date_label):
 
 def _canon_line(v):
     """Canonicalize a prop line so the model's string ("2.5") matches the
-    feed's float (2.5) and every form of "no line" (None / "" / "Anytime")
-    match. Returns a float, or None for goal-scorer-style markets with no line.
-    The model writes the anytime-goal line as "Anytime" (the prompt shows it
-    that way) while the feed has None - without this, every anytime pick was
-    dropped from prop_log as "no matching feed line"."""
+    feed's float (2.5), and every form of "no line" matches the feed's None.
+    Returns a float, or None for goal-scorer-style markets with no line.
+
+    Any non-numeric line counts as "no line": the model writes the
+    anytime-goal line in varying words ("Anytime", "N/A", ...) while the
+    feed has None, and an exact-word list kept dropping real picks from
+    prop_log as "no matching feed line". This can't create a false match -
+    in the feed every over/under market has a numeric line and only the
+    anytime-goal market has None, so a non-numeric line can only match an
+    anytime-goal outcome for the same player, market and side."""
     if v is None:
         return None
     if isinstance(v, (int, float)):
         return float(v)
-    s = str(v).strip()
-    if s == "" or s.lower() == "anytime":
-        return None
     try:
-        return float(s)
+        return float(str(v).strip())
     except ValueError:
-        return s  # leave an unparseable value as-is so it simply won't match
+        return None
 
 
 def _fmt_american(price):
