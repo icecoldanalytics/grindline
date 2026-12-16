@@ -1,0 +1,5705 @@
+{
+ "name": "rosters",
+ "service": "nhl",
+ "endpoint": "roster/{team}/current",
+ "params": {},
+ "for_date": "2026-12-15",
+ "fetched_at": "2026-12-16T03:14:30+00:00",
+ "meta": {
+  "players": 804
+ },
+ "data": {
+  "ANA": {
+   "8484153": {
+    "first_name": "Leo",
+    "last_name": "Carlsson",
+    "position": "C",
+    "group": "forwards",
+    "name": "Leo Carlsson"
+   },
+   "8481538": {
+    "first_name": "Judd",
+    "last_name": "Caulfield",
+    "position": "R",
+    "group": "forwards",
+    "name": "Judd Caulfield"
+   },
+   "8482118": {
+    "first_name": "Sam",
+    "last_name": "Colangelo",
+    "position": "R",
+    "group": "forwards",
+    "name": "Sam Colangelo"
+   },
+   "8483445": {
+    "first_name": "Cutter",
+    "last_name": "Gauthier",
+    "position": "L",
+    "group": "forwards",
+    "name": "Cutter Gauthier"
+   },
+   "8475798": {
+    "first_name": "Mikael",
+    "last_name": "Granlund",
+    "position": "C",
+    "group": "forwards",
+    "name": "Mikael Granlund"
+   },
+   "8478421": {
+    "first_name": "A.J.",
+    "last_name": "Greer",
+    "position": "L",
+    "group": "forwards",
+    "name": "A.J. Greer"
+   },
+   "8473986": {
+    "first_name": "Alex",
+    "last_name": "Killorn",
+    "position": "L",
+    "group": "forwards",
+    "name": "Alex Killorn"
+   },
+   "8482408": {
+    "first_name": "Jeff",
+    "last_name": "Malott",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jeff Malott"
+   },
+   "8481754": {
+    "first_name": "Nikita",
+    "last_name": "Nesterenko",
+    "position": "C",
+    "group": "forwards",
+    "name": "Nikita Nesterenko"
+   },
+   "8480068": {
+    "first_name": "Ryan",
+    "last_name": "Poehling",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ryan Poehling"
+   },
+   "8484762": {
+    "first_name": "Beckett",
+    "last_name": "Sennecke",
+    "position": "R",
+    "group": "forwards",
+    "name": "Beckett Sennecke"
+   },
+   "8478873": {
+    "first_name": "Troy",
+    "last_name": "Terry",
+    "position": "R",
+    "group": "forwards",
+    "name": "Troy Terry"
+   },
+   "8478366": {
+    "first_name": "Frank",
+    "last_name": "Vatrano",
+    "position": "R",
+    "group": "forwards",
+    "name": "Frank Vatrano"
+   },
+   "8484238": {
+    "first_name": "Anton",
+    "last_name": "Wahlberg",
+    "position": "C",
+    "group": "forwards",
+    "name": "Anton Wahlberg"
+   },
+   "8485512": {
+    "first_name": "Tim",
+    "last_name": "Washe",
+    "position": "C",
+    "group": "forwards",
+    "name": "Tim Washe"
+   },
+   "8481563": {
+    "first_name": "Drew",
+    "last_name": "Helleson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Drew Helleson"
+   },
+   "8482731": {
+    "first_name": "Tyson",
+    "last_name": "Hinds",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Tyson Hinds"
+   },
+   "8481605": {
+    "first_name": "Jackson",
+    "last_name": "LaCombe",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jackson LaCombe"
+   },
+   "8483482": {
+    "first_name": "Tristan",
+    "last_name": "Luneau",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Tristan Luneau"
+   },
+   "8483490": {
+    "first_name": "Pavel",
+    "last_name": "Mintyukov",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Pavel Mintyukov"
+   },
+   "8482178": {
+    "first_name": "Ian",
+    "last_name": "Moore",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ian Moore"
+   },
+   "8484859": {
+    "first_name": "Stian",
+    "last_name": "Solberg",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Stian Solberg"
+   },
+   "8480843": {
+    "first_name": "Lukas",
+    "last_name": "Dostal",
+    "position": "G",
+    "group": "goalies",
+    "name": "Lukas Dostal"
+   },
+   "8478024": {
+    "first_name": "Ville",
+    "last_name": "Husso",
+    "position": "G",
+    "group": "goalies",
+    "name": "Ville Husso"
+   }
+  },
+  "BOS": {
+   "8479987": {
+    "first_name": "Morgan",
+    "last_name": "Geekie",
+    "position": "C",
+    "group": "forwards",
+    "name": "Morgan Geekie"
+   },
+   "8485395": {
+    "first_name": "James",
+    "last_name": "Hagens",
+    "position": "C",
+    "group": "forwards",
+    "name": "James Hagens"
+   },
+   "8483930": {
+    "first_name": "Ivan",
+    "last_name": "Ivan",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ivan Ivan"
+   },
+   "8479661": {
+    "first_name": "Tanner",
+    "last_name": "Jeannot",
+    "position": "L",
+    "group": "forwards",
+    "name": "Tanner Jeannot"
+   },
+   "8480355": {
+    "first_name": "Mark",
+    "last_name": "Kastelic",
+    "position": "C",
+    "group": "forwards",
+    "name": "Mark Kastelic"
+   },
+   "8482177": {
+    "first_name": "Marat",
+    "last_name": "Khusnutdinov",
+    "position": "C",
+    "group": "forwards",
+    "name": "Marat Khusnutdinov"
+   },
+   "8476374": {
+    "first_name": "Sean",
+    "last_name": "Kuraly",
+    "position": "C",
+    "group": "forwards",
+    "name": "Sean Kuraly"
+   },
+   "8477496": {
+    "first_name": "Elias",
+    "last_name": "Lindholm",
+    "position": "C",
+    "group": "forwards",
+    "name": "Elias Lindholm"
+   },
+   "8483489": {
+    "first_name": "Fraser",
+    "last_name": "Minten",
+    "position": "C",
+    "group": "forwards",
+    "name": "Fraser Minten"
+   },
+   "8479999": {
+    "first_name": "Casey",
+    "last_name": "Mittelstadt",
+    "position": "C",
+    "group": "forwards",
+    "name": "Casey Mittelstadt"
+   },
+   "8477956": {
+    "first_name": "David",
+    "last_name": "Pastrnak",
+    "position": "R",
+    "group": "forwards",
+    "name": "David Pastrnak"
+   },
+   "8482175": {
+    "first_name": "JJ",
+    "last_name": "Peterka",
+    "position": "R",
+    "group": "forwards",
+    "name": "JJ Peterka"
+   },
+   "8483505": {
+    "first_name": "Matthew",
+    "last_name": "Poitras",
+    "position": "C",
+    "group": "forwards",
+    "name": "Matthew Poitras"
+   },
+   "8482634": {
+    "first_name": "Alex",
+    "last_name": "Steeves",
+    "position": "C",
+    "group": "forwards",
+    "name": "Alex Steeves"
+   },
+   "8478401": {
+    "first_name": "Pavel",
+    "last_name": "Zacha",
+    "position": "C",
+    "group": "forwards",
+    "name": "Pavel Zacha"
+   },
+   "8481219": {
+    "first_name": "Jonathan",
+    "last_name": "Aspirot",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jonathan Aspirot"
+   },
+   "8478840": {
+    "first_name": "Will",
+    "last_name": "Borgen",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Will Borgen"
+   },
+   "8483017": {
+    "first_name": "Frederic",
+    "last_name": "Brunet",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Frederic Brunet"
+   },
+   "8477365": {
+    "first_name": "Connor",
+    "last_name": "Clifton",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Connor Clifton"
+   },
+   "8480887": {
+    "first_name": "Jordan",
+    "last_name": "Harris",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jordan Harris"
+   },
+   "8476854": {
+    "first_name": "Hampus",
+    "last_name": "Lindholm",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Hampus Lindholm"
+   },
+   "8482511": {
+    "first_name": "Mason",
+    "last_name": "Lohrei",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Mason Lohrei"
+   },
+   "8479325": {
+    "first_name": "Charlie",
+    "last_name": "McAvoy",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Charlie McAvoy"
+   },
+   "8477507": {
+    "first_name": "Nikita",
+    "last_name": "Zadorov",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Nikita Zadorov"
+   },
+   "8480022": {
+    "first_name": "Michael",
+    "last_name": "DiPietro",
+    "position": "G",
+    "group": "goalies",
+    "name": "Michael DiPietro"
+   },
+   "8480280": {
+    "first_name": "Jeremy",
+    "last_name": "Swayman",
+    "position": "G",
+    "group": "goalies",
+    "name": "Jeremy Swayman"
+   }
+  },
+  "BUF": {
+   "8484145": {
+    "first_name": "Zach",
+    "last_name": "Benson",
+    "position": "L",
+    "group": "forwards",
+    "name": "Zach Benson"
+   },
+   "8475842": {
+    "first_name": "Sam",
+    "last_name": "Carrick",
+    "position": "C",
+    "group": "forwards",
+    "name": "Sam Carrick"
+   },
+   "8479941": {
+    "first_name": "Justin",
+    "last_name": "Danforth",
+    "position": "R",
+    "group": "forwards",
+    "name": "Justin Danforth"
+   },
+   "8482659": {
+    "first_name": "Josh",
+    "last_name": "Doan",
+    "position": "R",
+    "group": "forwards",
+    "name": "Josh Doan"
+   },
+   "8484797": {
+    "first_name": "Konsta",
+    "last_name": "Helenius",
+    "position": "C",
+    "group": "forwards",
+    "name": "Konsta Helenius"
+   },
+   "8482896": {
+    "first_name": "Tyson",
+    "last_name": "Kozak",
+    "position": "C",
+    "group": "forwards",
+    "name": "Tyson Kozak"
+   },
+   "8481522": {
+    "first_name": "Peyton",
+    "last_name": "Krebs",
+    "position": "C",
+    "group": "forwards",
+    "name": "Peyton Krebs"
+   },
+   "8483468": {
+    "first_name": "Jiri",
+    "last_name": "Kulich",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jiri Kulich"
+   },
+   "8479359": {
+    "first_name": "Beck",
+    "last_name": "Malenstyn",
+    "position": "L",
+    "group": "forwards",
+    "name": "Beck Malenstyn"
+   },
+   "8480064": {
+    "first_name": "Josh",
+    "last_name": "Norris",
+    "position": "C",
+    "group": "forwards",
+    "name": "Josh Norris"
+   },
+   "8483500": {
+    "first_name": "Noah",
+    "last_name": "Ostlund",
+    "position": "C",
+    "group": "forwards",
+    "name": "Noah Ostlund"
+   },
+   "8482097": {
+    "first_name": "Jack",
+    "last_name": "Quinn",
+    "position": "R",
+    "group": "forwards",
+    "name": "Jack Quinn"
+   },
+   "8479420": {
+    "first_name": "Tage",
+    "last_name": "Thompson",
+    "position": "C",
+    "group": "forwards",
+    "name": "Tage Thompson"
+   },
+   "8475722": {
+    "first_name": "Jason",
+    "last_name": "Zucker",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jason Zucker"
+   },
+   "8481806": {
+    "first_name": "Louis",
+    "last_name": "Crevier",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Louis Crevier"
+   },
+   "8480839": {
+    "first_name": "Rasmus",
+    "last_name": "Dahlin",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Rasmus Dahlin"
+   },
+   "8476891": {
+    "first_name": "Matt",
+    "last_name": "Grzelcyk",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Matt Grzelcyk"
+   },
+   "8484305": {
+    "first_name": "Zach",
+    "last_name": "Metsa",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Zach Metsa"
+   },
+   "8482671": {
+    "first_name": "Owen",
+    "last_name": "Power",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Owen Power"
+   },
+   "8480807": {
+    "first_name": "Mattias",
+    "last_name": "Samuelsson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Mattias Samuelsson"
+   },
+   "8482073": {
+    "first_name": "Braden",
+    "last_name": "Schneider",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Braden Schneider"
+   },
+   "8479982": {
+    "first_name": "Conor",
+    "last_name": "Timmins",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Conor Timmins"
+   },
+   "8482803": {
+    "first_name": "Olen",
+    "last_name": "Zellweger",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Olen Zellweger"
+   },
+   "8481551": {
+    "first_name": "Colten",
+    "last_name": "Ellis",
+    "position": "G",
+    "group": "goalies",
+    "name": "Colten Ellis"
+   },
+   "8480045": {
+    "first_name": "Ukko-Pekka",
+    "last_name": "Luukkonen",
+    "position": "G",
+    "group": "goalies",
+    "name": "Ukko-Pekka Luukkonen"
+   },
+   "8479312": {
+    "first_name": "Alex",
+    "last_name": "Lyon",
+    "position": "G",
+    "group": "goalies",
+    "name": "Alex Lyon"
+   }
+  },
+  "CAR": {
+   "8478427": {
+    "first_name": "Sebastian",
+    "last_name": "Aho",
+    "position": "C",
+    "group": "forwards",
+    "name": "Sebastian Aho"
+   },
+   "8482809": {
+    "first_name": "Jackson",
+    "last_name": "Blake",
+    "position": "R",
+    "group": "forwards",
+    "name": "Jackson Blake"
+   },
+   "8477478": {
+    "first_name": "William",
+    "last_name": "Carrier",
+    "position": "L",
+    "group": "forwards",
+    "name": "William Carrier"
+   },
+   "8475235": {
+    "first_name": "Nicolas",
+    "last_name": "Deslauriers",
+    "position": "L",
+    "group": "forwards",
+    "name": "Nicolas Deslauriers"
+   },
+   "8477940": {
+    "first_name": "Nikolaj",
+    "last_name": "Ehlers",
+    "position": "L",
+    "group": "forwards",
+    "name": "Nikolaj Ehlers"
+   },
+   "8475791": {
+    "first_name": "Taylor",
+    "last_name": "Hall",
+    "position": "L",
+    "group": "forwards",
+    "name": "Taylor Hall"
+   },
+   "8476873": {
+    "first_name": "Mark",
+    "last_name": "Jankowski",
+    "position": "L",
+    "group": "forwards",
+    "name": "Mark Jankowski"
+   },
+   "8482093": {
+    "first_name": "Seth",
+    "last_name": "Jarvis",
+    "position": "R",
+    "group": "forwards",
+    "name": "Seth Jarvis"
+   },
+   "8480829": {
+    "first_name": "Jesperi",
+    "last_name": "Kotkaniemi",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jesperi Kotkaniemi"
+   },
+   "8476921": {
+    "first_name": "Jordan",
+    "last_name": "Martinook",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jordan Martinook"
+   },
+   "8480762": {
+    "first_name": "Eric",
+    "last_name": "Robinson",
+    "position": "L",
+    "group": "forwards",
+    "name": "Eric Robinson"
+   },
+   "8473533": {
+    "first_name": "Jordan",
+    "last_name": "Staal",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jordan Staal"
+   },
+   "8482702": {
+    "first_name": "Logan",
+    "last_name": "Stankoven",
+    "position": "C",
+    "group": "forwards",
+    "name": "Logan Stankoven"
+   },
+   "8480830": {
+    "first_name": "Andrei",
+    "last_name": "Svechnikov",
+    "position": "R",
+    "group": "forwards",
+    "name": "Andrei Svechnikov"
+   },
+   "8478970": {
+    "first_name": "Jalen",
+    "last_name": "Chatfield",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jalen Chatfield"
+   },
+   "8476906": {
+    "first_name": "Shayne",
+    "last_name": "Gostisbehere",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Shayne Gostisbehere"
+   },
+   "8480817": {
+    "first_name": "K'Andre",
+    "last_name": "Miller",
+    "position": "D",
+    "group": "defensemen",
+    "name": "K'Andre Miller"
+   },
+   "8482100": {
+    "first_name": "Alexander",
+    "last_name": "Nikishin",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Alexander Nikishin"
+   },
+   "8476958": {
+    "first_name": "Jaccob",
+    "last_name": "Slavin",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jaccob Slavin"
+   },
+   "8479976": {
+    "first_name": "Juuso",
+    "last_name": "Välimäki",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Juuso Välimäki"
+   },
+   "8480336": {
+    "first_name": "Sean",
+    "last_name": "Walker",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Sean Walker"
+   },
+   "8483548": {
+    "first_name": "Brandon",
+    "last_name": "Bussi",
+    "position": "G",
+    "group": "goalies",
+    "name": "Brandon Bussi"
+   },
+   "8481611": {
+    "first_name": "Pyotr",
+    "last_name": "Kochetkov",
+    "position": "G",
+    "group": "goalies",
+    "name": "Pyotr Kochetkov"
+   }
+  },
+  "CBJ": {
+   "8475745": {
+    "first_name": "Charlie",
+    "last_name": "Coyle",
+    "position": "C",
+    "group": "forwards",
+    "name": "Charlie Coyle"
+   },
+   "8483432": {
+    "first_name": "Luca",
+    "last_name": "Del Bel Belluz",
+    "position": "C",
+    "group": "forwards",
+    "name": "Luca Del Bel Belluz"
+   },
+   "8484166": {
+    "first_name": "Adam",
+    "last_name": "Fantilli",
+    "position": "C",
+    "group": "forwards",
+    "name": "Adam Fantilli"
+   },
+   "8478856": {
+    "first_name": "Conor",
+    "last_name": "Garland",
+    "position": "R",
+    "group": "forwards",
+    "name": "Conor Garland"
+   },
+   "8482660": {
+    "first_name": "Kent",
+    "last_name": "Johnson",
+    "position": "C",
+    "group": "forwards",
+    "name": "Kent Johnson"
+   },
+   "8482720": {
+    "first_name": "Matthew",
+    "last_name": "Knies",
+    "position": "L",
+    "group": "forwards",
+    "name": "Matthew Knies"
+   },
+   "8479066": {
+    "first_name": "Ryan",
+    "last_name": "Lomberg",
+    "position": "L",
+    "group": "forwards",
+    "name": "Ryan Lomberg"
+   },
+   "8480806": {
+    "first_name": "Isac",
+    "last_name": "Lundeström",
+    "position": "C",
+    "group": "forwards",
+    "name": "Isac Lundeström"
+   },
+   "8477497": {
+    "first_name": "Sean",
+    "last_name": "Monahan",
+    "position": "C",
+    "group": "forwards",
+    "name": "Sean Monahan"
+   },
+   "8477501": {
+    "first_name": "Valeri",
+    "last_name": "Nichushkin",
+    "position": "R",
+    "group": "forwards",
+    "name": "Valeri Nichushkin"
+   },
+   "8479671": {
+    "first_name": "Mathieu",
+    "last_name": "Olivier",
+    "position": "R",
+    "group": "forwards",
+    "name": "Mathieu Olivier"
+   },
+   "8482451": {
+    "first_name": "Mikael",
+    "last_name": "Pyyhtia",
+    "position": "L",
+    "group": "forwards",
+    "name": "Mikael Pyyhtia"
+   },
+   "8482705": {
+    "first_name": "Cole",
+    "last_name": "Sillinger",
+    "position": "C",
+    "group": "forwards",
+    "name": "Cole Sillinger"
+   },
+   "8481716": {
+    "first_name": "Dmitri",
+    "last_name": "Voronkov",
+    "position": "L",
+    "group": "forwards",
+    "name": "Dmitri Voronkov"
+   },
+   "8485469": {
+    "first_name": "Jack",
+    "last_name": "Williams",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jack Williams"
+   },
+   "8481161": {
+    "first_name": "Jake",
+    "last_name": "Christiansen",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jake Christiansen"
+   },
+   "8479371": {
+    "first_name": "Dante",
+    "last_name": "Fabbro",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Dante Fabbro"
+   },
+   "8475790": {
+    "first_name": "Erik",
+    "last_name": "Gudbranson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Erik Gudbranson"
+   },
+   "8483485": {
+    "first_name": "Denton",
+    "last_name": "Mateychuk",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Denton Mateychuk"
+   },
+   "8478500": {
+    "first_name": "Ivan",
+    "last_name": "Provorov",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ivan Provorov"
+   },
+   "8476923": {
+    "first_name": "Damon",
+    "last_name": "Severson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Damon Severson"
+   },
+   "8478460": {
+    "first_name": "Zach",
+    "last_name": "Werenski",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Zach Werenski"
+   },
+   "8482982": {
+    "first_name": "Jet",
+    "last_name": "Greaves",
+    "position": "G",
+    "group": "goalies",
+    "name": "Jet Greaves"
+   },
+   "8475660": {
+    "first_name": "Cam",
+    "last_name": "Talbot",
+    "position": "G",
+    "group": "goalies",
+    "name": "Cam Talbot"
+   }
+  },
+  "CGY": {
+   "8474150": {
+    "first_name": "Mikael",
+    "last_name": "Backlund",
+    "position": "C",
+    "group": "forwards",
+    "name": "Mikael Backlund"
+   },
+   "8484154": {
+    "first_name": "Jonathan",
+    "last_name": "Castagna",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jonathan Castagna"
+   },
+   "8482679": {
+    "first_name": "Matt",
+    "last_name": "Coronato",
+    "position": "R",
+    "group": "forwards",
+    "name": "Matt Coronato"
+   },
+   "8480797": {
+    "first_name": "Joel",
+    "last_name": "Farabee",
+    "position": "L",
+    "group": "forwards",
+    "name": "Joel Farabee"
+   },
+   "8480028": {
+    "first_name": "Morgan",
+    "last_name": "Frost",
+    "position": "C",
+    "group": "forwards",
+    "name": "Morgan Frost"
+   },
+   "8484860": {
+    "first_name": "Matvei",
+    "last_name": "Gridin",
+    "position": "R",
+    "group": "forwards",
+    "name": "Matvei Gridin"
+   },
+   "8476456": {
+    "first_name": "Jonathan",
+    "last_name": "Huberdeau",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jonathan Huberdeau"
+   },
+   "8483609": {
+    "first_name": "Adam",
+    "last_name": "Klapka",
+    "position": "R",
+    "group": "forwards",
+    "name": "Adam Klapka"
+   },
+   "8482747": {
+    "first_name": "Brennan",
+    "last_name": "Othmann",
+    "position": "L",
+    "group": "forwards",
+    "name": "Brennan Othmann"
+   },
+   "8481028": {
+    "first_name": "Martin",
+    "last_name": "Pospisil",
+    "position": "C",
+    "group": "forwards",
+    "name": "Martin Pospisil"
+   },
+   "8481068": {
+    "first_name": "Yegor",
+    "last_name": "Sharangovich",
+    "position": "C",
+    "group": "forwards",
+    "name": "Yegor Sharangovich"
+   },
+   "8476458": {
+    "first_name": "Ryan",
+    "last_name": "Strome",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ryan Strome"
+   },
+   "8484234": {
+    "first_name": "Aydar",
+    "last_name": "Suniev",
+    "position": "L",
+    "group": "forwards",
+    "name": "Aydar Suniev"
+   },
+   "8484958": {
+    "first_name": "Maxim",
+    "last_name": "Tsyplakov",
+    "position": "R",
+    "group": "forwards",
+    "name": "Maxim Tsyplakov"
+   },
+   "8480860": {
+    "first_name": "Kevin",
+    "last_name": "Bahl",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Kevin Bahl"
+   },
+   "8477971": {
+    "first_name": "Andreas",
+    "last_name": "Englund",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Andreas Englund"
+   },
+   "8477810": {
+    "first_name": "Joel",
+    "last_name": "Hanley",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Joel Hanley"
+   },
+   "8482165": {
+    "first_name": "Yan",
+    "last_name": "Kuznetsov",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Yan Kuznetsov"
+   },
+   "8478136": {
+    "first_name": "Jake",
+    "last_name": "Middleton",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jake Middleton"
+   },
+   "8483495": {
+    "first_name": "Simon",
+    "last_name": "Nemec",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Simon Nemec"
+   },
+   "8481167": {
+    "first_name": "Brayden",
+    "last_name": "Pachal",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Brayden Pachal"
+   },
+   "8484768": {
+    "first_name": "Zayne",
+    "last_name": "Parekh",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Zayne Parekh"
+   },
+   "8480727": {
+    "first_name": "Zach",
+    "last_name": "Whitecloud",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Zach Whitecloud"
+   },
+   "8482445": {
+    "first_name": "Devin",
+    "last_name": "Cooley",
+    "position": "G",
+    "group": "goalies",
+    "name": "Devin Cooley"
+   },
+   "8481692": {
+    "first_name": "Dustin",
+    "last_name": "Wolf",
+    "position": "G",
+    "group": "goalies",
+    "name": "Dustin Wolf"
+   }
+  },
+  "CHI": {
+   "8484144": {
+    "first_name": "Connor",
+    "last_name": "Bedard",
+    "position": "C",
+    "group": "forwards",
+    "name": "Connor Bedard"
+   },
+   "8477479": {
+    "first_name": "Tyler",
+    "last_name": "Bertuzzi",
+    "position": "L",
+    "group": "forwards",
+    "name": "Tyler Bertuzzi"
+   },
+   "8485554": {
+    "first_name": "Dillon",
+    "last_name": "Boucher",
+    "position": "L",
+    "group": "forwards",
+    "name": "Dillon Boucher"
+   },
+   "8477987": {
+    "first_name": "Ryan",
+    "last_name": "Donato",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ryan Donato"
+   },
+   "8485391": {
+    "first_name": "Anton",
+    "last_name": "Frondell",
+    "position": "C",
+    "group": "forwards",
+    "name": "Anton Frondell"
+   },
+   "8476822": {
+    "first_name": "Luke",
+    "last_name": "Glendening",
+    "position": "C",
+    "group": "forwards",
+    "name": "Luke Glendening"
+   },
+   "8483450": {
+    "first_name": "Ryan",
+    "last_name": "Greene",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ryan Greene"
+   },
+   "8478413": {
+    "first_name": "Jordan",
+    "last_name": "Greenway",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jordan Greenway"
+   },
+   "8474141": {
+    "first_name": "Patrick",
+    "last_name": "Kane",
+    "position": "R",
+    "group": "forwards",
+    "name": "Patrick Kane"
+   },
+   "8484390": {
+    "first_name": "Roman",
+    "last_name": "Kantserov",
+    "position": "R",
+    "group": "forwards",
+    "name": "Roman Kantserov"
+   },
+   "8478233": {
+    "first_name": "Andrew",
+    "last_name": "Mangiapane",
+    "position": "L",
+    "group": "forwards",
+    "name": "Andrew Mangiapane"
+   },
+   "8484197": {
+    "first_name": "Oliver",
+    "last_name": "Moore",
+    "position": "C",
+    "group": "forwards",
+    "name": "Oliver Moore"
+   },
+   "8483493": {
+    "first_name": "Frank",
+    "last_name": "Nazar",
+    "position": "C",
+    "group": "forwards",
+    "name": "Frank Nazar"
+   },
+   "8482172": {
+    "first_name": "Landon",
+    "last_name": "Slaggert",
+    "position": "L",
+    "group": "forwards",
+    "name": "Landon Slaggert"
+   },
+   "8482062": {
+    "first_name": "Cole",
+    "last_name": "Smith",
+    "position": "R",
+    "group": "forwards",
+    "name": "Cole Smith"
+   },
+   "8476882": {
+    "first_name": "Teuvo",
+    "last_name": "Teravainen",
+    "position": "C",
+    "group": "forwards",
+    "name": "Teuvo Teravainen"
+   },
+   "8481524": {
+    "first_name": "Bowen",
+    "last_name": "Byram",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Bowen Byram"
+   },
+   "8474013": {
+    "first_name": "Ian",
+    "last_name": "Cole",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ian Cole"
+   },
+   "8482807": {
+    "first_name": "Ethan",
+    "last_name": "Del Mastro",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ethan Del Mastro"
+   },
+   "8482176": {
+    "first_name": "Wyatt",
+    "last_name": "Kaiser",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Wyatt Kaiser"
+   },
+   "8483466": {
+    "first_name": "Kevin",
+    "last_name": "Korchinski",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Kevin Korchinski"
+   },
+   "8484783": {
+    "first_name": "Artyom",
+    "last_name": "Levshunov",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Artyom Levshunov"
+   },
+   "8483506": {
+    "first_name": "Sam",
+    "last_name": "Rinzel",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Sam Rinzel"
+   },
+   "8481568": {
+    "first_name": "Alex",
+    "last_name": "Vlasic",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Alex Vlasic"
+   },
+   "8482123": {
+    "first_name": "Drew",
+    "last_name": "Commesso",
+    "position": "G",
+    "group": "goalies",
+    "name": "Drew Commesso"
+   },
+   "8481519": {
+    "first_name": "Spencer",
+    "last_name": "Knight",
+    "position": "G",
+    "group": "goalies",
+    "name": "Spencer Knight"
+   }
+  },
+  "COL": {
+   "8486171": {
+    "first_name": "T.J.",
+    "last_name": "Hughes",
+    "position": "R",
+    "group": "forwards",
+    "name": "T.J. Hughes"
+   },
+   "8475172": {
+    "first_name": "Nazem",
+    "last_name": "Kadri",
+    "position": "C",
+    "group": "forwards",
+    "name": "Nazem Kadri"
+   },
+   "8480448": {
+    "first_name": "Parker",
+    "last_name": "Kelly",
+    "position": "C",
+    "group": "forwards",
+    "name": "Parker Kelly"
+   },
+   "8482742": {
+    "first_name": "Zachary",
+    "last_name": "L'Heureux",
+    "position": "L",
+    "group": "forwards",
+    "name": "Zachary L'Heureux"
+   },
+   "8476455": {
+    "first_name": "Gabriel",
+    "last_name": "Landeskog",
+    "position": "L",
+    "group": "forwards",
+    "name": "Gabriel Landeskog"
+   },
+   "8477476": {
+    "first_name": "Artturi",
+    "last_name": "Lehkonen",
+    "position": "L",
+    "group": "forwards",
+    "name": "Artturi Lehkonen"
+   },
+   "8477492": {
+    "first_name": "Nathan",
+    "last_name": "MacKinnon",
+    "position": "C",
+    "group": "forwards",
+    "name": "Nathan MacKinnon"
+   },
+   "8480039": {
+    "first_name": "Martin",
+    "last_name": "Necas",
+    "position": "C",
+    "group": "forwards",
+    "name": "Martin Necas"
+   },
+   "8475754": {
+    "first_name": "Brock",
+    "last_name": "Nelson",
+    "position": "C",
+    "group": "forwards",
+    "name": "Brock Nelson"
+   },
+   "8481186": {
+    "first_name": "Logan",
+    "last_name": "O'Connor",
+    "position": "R",
+    "group": "forwards",
+    "name": "Logan O'Connor"
+   },
+   "8478462": {
+    "first_name": "Nicolas",
+    "last_name": "Roy",
+    "position": "C",
+    "group": "forwards",
+    "name": "Nicolas Roy"
+   },
+   "8475768": {
+    "first_name": "Jaden",
+    "last_name": "Schwartz",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jaden Schwartz"
+   },
+   "8482768": {
+    "first_name": "Fedor",
+    "last_name": "Svechkov",
+    "position": "C",
+    "group": "forwards",
+    "name": "Fedor Svechkov"
+   },
+   "8470613": {
+    "first_name": "Brent",
+    "last_name": "Burns",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Brent Burns"
+   },
+   "8478454": {
+    "first_name": "Noah",
+    "last_name": "Juulsen",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Noah Juulsen"
+   },
+   "8476967": {
+    "first_name": "Brett",
+    "last_name": "Kulak",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Brett Kulak"
+   },
+   "8480069": {
+    "first_name": "Cale",
+    "last_name": "Makar",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Cale Makar"
+   },
+   "8484258": {
+    "first_name": "Sam",
+    "last_name": "Malinski",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Sam Malinski"
+   },
+   "8476312": {
+    "first_name": "Josh",
+    "last_name": "Manson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Josh Manson"
+   },
+   "8476422": {
+    "first_name": "Mike",
+    "last_name": "Reilly",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Mike Reilly"
+   },
+   "8478038": {
+    "first_name": "Devon",
+    "last_name": "Toews",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Devon Toews"
+   },
+   "8478406": {
+    "first_name": "Mackenzie",
+    "last_name": "Blackwood",
+    "position": "G",
+    "group": "goalies",
+    "name": "Mackenzie Blackwood"
+   },
+   "8484996": {
+    "first_name": "Ilya",
+    "last_name": "Nabokov",
+    "position": "G",
+    "group": "goalies",
+    "name": "Ilya Nabokov"
+   },
+   "8475809": {
+    "first_name": "Scott",
+    "last_name": "Wedgewood",
+    "position": "G",
+    "group": "goalies",
+    "name": "Scott Wedgewood"
+   }
+  },
+  "DAL": {
+   "8473994": {
+    "first_name": "Jamie",
+    "last_name": "Benn",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jamie Benn"
+   },
+   "8476278": {
+    "first_name": "Colin",
+    "last_name": "Blackwell",
+    "position": "C",
+    "group": "forwards",
+    "name": "Colin Blackwell"
+   },
+   "8480840": {
+    "first_name": "Oskar",
+    "last_name": "Bäck",
+    "position": "C",
+    "group": "forwards",
+    "name": "Oskar Bäck"
+   },
+   "8475168": {
+    "first_name": "Matt",
+    "last_name": "Duchene",
+    "position": "C",
+    "group": "forwards",
+    "name": "Matt Duchene"
+   },
+   "8476889": {
+    "first_name": "Radek",
+    "last_name": "Faksa",
+    "position": "C",
+    "group": "forwards",
+    "name": "Radek Faksa"
+   },
+   "8478449": {
+    "first_name": "Roope",
+    "last_name": "Hintz",
+    "position": "C",
+    "group": "forwards",
+    "name": "Roope Hintz"
+   },
+   "8484829": {
+    "first_name": "Justin",
+    "last_name": "Hryckowian",
+    "position": "C",
+    "group": "forwards",
+    "name": "Justin Hryckowian"
+   },
+   "8484938": {
+    "first_name": "Arttu",
+    "last_name": "Hyry",
+    "position": "R",
+    "group": "forwards",
+    "name": "Arttu Hyry"
+   },
+   "8482740": {
+    "first_name": "Wyatt",
+    "last_name": "Johnston",
+    "position": "C",
+    "group": "forwards",
+    "name": "Wyatt Johnston"
+   },
+   "8481641": {
+    "first_name": "Joel",
+    "last_name": "Kiviranta",
+    "position": "L",
+    "group": "forwards",
+    "name": "Joel Kiviranta"
+   },
+   "8474102": {
+    "first_name": "David",
+    "last_name": "Perron",
+    "position": "L",
+    "group": "forwards",
+    "name": "David Perron"
+   },
+   "8478420": {
+    "first_name": "Mikko",
+    "last_name": "Rantanen",
+    "position": "R",
+    "group": "forwards",
+    "name": "Mikko Rantanen"
+   },
+   "8480027": {
+    "first_name": "Jason",
+    "last_name": "Robertson",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jason Robertson"
+   },
+   "8475794": {
+    "first_name": "Tyler",
+    "last_name": "Seguin",
+    "position": "C",
+    "group": "forwards",
+    "name": "Tyler Seguin"
+   },
+   "8479351": {
+    "first_name": "Sam",
+    "last_name": "Steel",
+    "position": "C",
+    "group": "forwards",
+    "name": "Sam Steel"
+   },
+   "8483425": {
+    "first_name": "Lian",
+    "last_name": "Bichsel",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Lian Bichsel"
+   },
+   "8477335": {
+    "first_name": "Kyle",
+    "last_name": "Burroughs",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Kyle Burroughs"
+   },
+   "8478476": {
+    "first_name": "Kyle",
+    "last_name": "Capobianco",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Kyle Capobianco"
+   },
+   "8481581": {
+    "first_name": "Thomas",
+    "last_name": "Harley",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Thomas Harley"
+   },
+   "8480036": {
+    "first_name": "Miro",
+    "last_name": "Heiskanen",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Miro Heiskanen"
+   },
+   "8476902": {
+    "first_name": "Esa",
+    "last_name": "Lindell",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Esa Lindell"
+   },
+   "8480878": {
+    "first_name": "Nils",
+    "last_name": "Lundkvist",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Nils Lundkvist"
+   },
+   "8474574": {
+    "first_name": "Tyler",
+    "last_name": "Myers",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Tyler Myers"
+   },
+   "8479193": {
+    "first_name": "Casey",
+    "last_name": "DeSmith",
+    "position": "G",
+    "group": "goalies",
+    "name": "Casey DeSmith"
+   },
+   "8479979": {
+    "first_name": "Jake",
+    "last_name": "Oettinger",
+    "position": "G",
+    "group": "goalies",
+    "name": "Jake Oettinger"
+   }
+  },
+  "DET": {
+   "8478891": {
+    "first_name": "Mason",
+    "last_name": "Appleton",
+    "position": "C",
+    "group": "forwards",
+    "name": "Mason Appleton"
+   },
+   "8478042": {
+    "first_name": "Viktor",
+    "last_name": "Arvidsson",
+    "position": "L",
+    "group": "forwards",
+    "name": "Viktor Arvidsson"
+   },
+   "8484794": {
+    "first_name": "Michael",
+    "last_name": "Brandsegg-Nygård",
+    "position": "R",
+    "group": "forwards",
+    "name": "Michael Brandsegg-Nygård"
+   },
+   "8477456": {
+    "first_name": "J.T.",
+    "last_name": "Compher",
+    "position": "L",
+    "group": "forwards",
+    "name": "J.T. Compher"
+   },
+   "8477429": {
+    "first_name": "Andrew",
+    "last_name": "Copp",
+    "position": "C",
+    "group": "forwards",
+    "name": "Andrew Copp"
+   },
+   "8481523": {
+    "first_name": "Kirby",
+    "last_name": "Dach",
+    "position": "C",
+    "group": "forwards",
+    "name": "Kirby Dach"
+   },
+   "8484160": {
+    "first_name": "Nate",
+    "last_name": "Danielson",
+    "position": "C",
+    "group": "forwards",
+    "name": "Nate Danielson"
+   },
+   "8479337": {
+    "first_name": "Alex",
+    "last_name": "DeBrincat",
+    "position": "R",
+    "group": "forwards",
+    "name": "Alex DeBrincat"
+   },
+   "8484471": {
+    "first_name": "Emmitt",
+    "last_name": "Finnie",
+    "position": "C",
+    "group": "forwards",
+    "name": "Emmitt Finnie"
+   },
+   "8483464": {
+    "first_name": "Marco",
+    "last_name": "Kasper",
+    "position": "C",
+    "group": "forwards",
+    "name": "Marco Kasper"
+   },
+   "8478434": {
+    "first_name": "Keegan",
+    "last_name": "Kolesar",
+    "position": "R",
+    "group": "forwards",
+    "name": "Keegan Kolesar"
+   },
+   "8482802": {
+    "first_name": "Carter",
+    "last_name": "Mazur",
+    "position": "L",
+    "group": "forwards",
+    "name": "Carter Mazur"
+   },
+   "8479992": {
+    "first_name": "Michael",
+    "last_name": "Rasmussen",
+    "position": "C",
+    "group": "forwards",
+    "name": "Michael Rasmussen"
+   },
+   "8482078": {
+    "first_name": "Lucas",
+    "last_name": "Raymond",
+    "position": "L",
+    "group": "forwards",
+    "name": "Lucas Raymond"
+   },
+   "8475279": {
+    "first_name": "Ben",
+    "last_name": "Chiarot",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ben Chiarot"
+   },
+   "8482762": {
+    "first_name": "Simon",
+    "last_name": "Edvinsson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Simon Edvinsson"
+   },
+   "8475753": {
+    "first_name": "Justin",
+    "last_name": "Faulk",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Justin Faulk"
+   },
+   "8481607": {
+    "first_name": "Albert",
+    "last_name": "Johansson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Albert Johansson"
+   },
+   "8483679": {
+    "first_name": "Anton",
+    "last_name": "Johansson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Anton Johansson"
+   },
+   "8481542": {
+    "first_name": "Moritz",
+    "last_name": "Seider",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Moritz Seider"
+   },
+   "8482171": {
+    "first_name": "William",
+    "last_name": "Wallinder",
+    "position": "D",
+    "group": "defensemen",
+    "name": "William Wallinder"
+   },
+   "8476434": {
+    "first_name": "John",
+    "last_name": "Gibson",
+    "position": "G",
+    "group": "goalies",
+    "name": "John Gibson"
+   },
+   "8478470": {
+    "first_name": "Samuel",
+    "last_name": "Montembeault",
+    "position": "G",
+    "group": "goalies",
+    "name": "Samuel Montembeault"
+   },
+   "8485545": {
+    "first_name": "Michal",
+    "last_name": "Postava",
+    "position": "G",
+    "group": "goalies",
+    "name": "Michal Postava"
+   },
+   "8480193": {
+    "first_name": "Daniil",
+    "last_name": "Tarasov",
+    "position": "G",
+    "group": "goalies",
+    "name": "Daniil Tarasov"
+   }
+  },
+  "EDM": {
+   "8482703": {
+    "first_name": "Colton",
+    "last_name": "Dach",
+    "position": "C",
+    "group": "forwards",
+    "name": "Colton Dach"
+   },
+   "8477450": {
+    "first_name": "Jason",
+    "last_name": "Dickinson",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jason Dickinson"
+   },
+   "8477934": {
+    "first_name": "Leon",
+    "last_name": "Draisaitl",
+    "position": "C",
+    "group": "forwards",
+    "name": "Leon Draisaitl"
+   },
+   "8480029": {
+    "first_name": "Alex",
+    "last_name": "Formenton",
+    "position": "L",
+    "group": "forwards",
+    "name": "Alex Formenton"
+   },
+   "8479365": {
+    "first_name": "Trent",
+    "last_name": "Frederic",
+    "position": "C",
+    "group": "forwards",
+    "name": "Trent Frederic"
+   },
+   "8480842": {
+    "first_name": "Filip",
+    "last_name": "Hallander",
+    "position": "C",
+    "group": "forwards",
+    "name": "Filip Hallander"
+   },
+   "8475786": {
+    "first_name": "Zach",
+    "last_name": "Hyman",
+    "position": "L",
+    "group": "forwards",
+    "name": "Zach Hyman"
+   },
+   "8477406": {
+    "first_name": "Mattias",
+    "last_name": "Janmark",
+    "position": "C",
+    "group": "forwards",
+    "name": "Mattias Janmark"
+   },
+   "8479368": {
+    "first_name": "Max",
+    "last_name": "Jones",
+    "position": "L",
+    "group": "forwards",
+    "name": "Max Jones"
+   },
+   "8478472": {
+    "first_name": "Mathieu",
+    "last_name": "Joseph",
+    "position": "R",
+    "group": "forwards",
+    "name": "Mathieu Joseph"
+   },
+   "8477953": {
+    "first_name": "Kasperi",
+    "last_name": "Kapanen",
+    "position": "R",
+    "group": "forwards",
+    "name": "Kasperi Kapanen"
+   },
+   "8478402": {
+    "first_name": "Connor",
+    "last_name": "McDavid",
+    "position": "C",
+    "group": "forwards",
+    "name": "Connor McDavid"
+   },
+   "8486161": {
+    "first_name": "Owen",
+    "last_name": "Michaels",
+    "position": "R",
+    "group": "forwards",
+    "name": "Owen Michaels"
+   },
+   "8476454": {
+    "first_name": "Ryan",
+    "last_name": "Nugent-Hopkins",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ryan Nugent-Hopkins"
+   },
+   "8481617": {
+    "first_name": "Vasily",
+    "last_name": "Podkolzin",
+    "position": "R",
+    "group": "forwards",
+    "name": "Vasily Podkolzin"
+   },
+   "8480803": {
+    "first_name": "Evan",
+    "last_name": "Bouchard",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Evan Bouchard"
+   },
+   "8475218": {
+    "first_name": "Mattias",
+    "last_name": "Ekholm",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Mattias Ekholm"
+   },
+   "8480834": {
+    "first_name": "Ty",
+    "last_name": "Emberson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ty Emberson"
+   },
+   "8482166": {
+    "first_name": "Shakir",
+    "last_name": "Mukhamadullin",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Shakir Mukhamadullin"
+   },
+   "8476473": {
+    "first_name": "Connor",
+    "last_name": "Murphy",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Connor Murphy"
+   },
+   "8480831": {
+    "first_name": "Alec",
+    "last_name": "Regula",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Alec Regula"
+   },
+   "8478854": {
+    "first_name": "Ryan",
+    "last_name": "Shea",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ryan Shea"
+   },
+   "8478013": {
+    "first_name": "Jake",
+    "last_name": "Walman",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jake Walman"
+   },
+   "8475883": {
+    "first_name": "Frederik",
+    "last_name": "Andersen",
+    "position": "G",
+    "group": "goalies",
+    "name": "Frederik Andersen"
+   },
+   "8477465": {
+    "first_name": "Tristan",
+    "last_name": "Jarry",
+    "position": "G",
+    "group": "goalies",
+    "name": "Tristan Jarry"
+   },
+   "8482221": {
+    "first_name": "Devon",
+    "last_name": "Levi",
+    "position": "G",
+    "group": "goalies",
+    "name": "Devon Levi"
+   }
+  },
+  "FLA": {
+   "8477493": {
+    "first_name": "Aleksander",
+    "last_name": "Barkov",
+    "position": "C",
+    "group": "forwards",
+    "name": "Aleksander Barkov"
+   },
+   "8477935": {
+    "first_name": "Sam",
+    "last_name": "Bennett",
+    "position": "C",
+    "group": "forwards",
+    "name": "Sam Bennett"
+   },
+   "8474189": {
+    "first_name": "Lars",
+    "last_name": "Eller",
+    "position": "C",
+    "group": "forwards",
+    "name": "Lars Eller"
+   },
+   "8479981": {
+    "first_name": "Jonah",
+    "last_name": "Gadjovich",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jonah Gadjovich"
+   },
+   "8477903": {
+    "first_name": "Garnet",
+    "last_name": "Hathaway",
+    "position": "R",
+    "group": "forwards",
+    "name": "Garnet Hathaway"
+   },
+   "8478147": {
+    "first_name": "Bokondji",
+    "last_name": "Imama",
+    "position": "L",
+    "group": "forwards",
+    "name": "Bokondji Imama"
+   },
+   "8482113": {
+    "first_name": "Anton",
+    "last_name": "Lundell",
+    "position": "C",
+    "group": "forwards",
+    "name": "Anton Lundell"
+   },
+   "8480185": {
+    "first_name": "Eetu",
+    "last_name": "Luostarinen",
+    "position": "C",
+    "group": "forwards",
+    "name": "Eetu Luostarinen"
+   },
+   "8473419": {
+    "first_name": "Brad",
+    "last_name": "Marchand",
+    "position": "L",
+    "group": "forwards",
+    "name": "Brad Marchand"
+   },
+   "8477933": {
+    "first_name": "Sam",
+    "last_name": "Reinhart",
+    "position": "C",
+    "group": "forwards",
+    "name": "Sam Reinhart"
+   },
+   "8480801": {
+    "first_name": "Brady",
+    "last_name": "Tkachuk",
+    "position": "L",
+    "group": "forwards",
+    "name": "Brady Tkachuk"
+   },
+   "8479314": {
+    "first_name": "Matthew",
+    "last_name": "Tkachuk",
+    "position": "L",
+    "group": "forwards",
+    "name": "Matthew Tkachuk"
+   },
+   "8477409": {
+    "first_name": "Carter",
+    "last_name": "Verhaeghe",
+    "position": "C",
+    "group": "forwards",
+    "name": "Carter Verhaeghe"
+   },
+   "8483771": {
+    "first_name": "Sandis",
+    "last_name": "Vilmanis",
+    "position": "L",
+    "group": "forwards",
+    "name": "Sandis Vilmanis"
+   },
+   "8484304": {
+    "first_name": "Uvis",
+    "last_name": "Balinskis",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Uvis Balinskis"
+   },
+   "8477932": {
+    "first_name": "Aaron",
+    "last_name": "Ekblad",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Aaron Ekblad"
+   },
+   "8478055": {
+    "first_name": "Gustav",
+    "last_name": "Forsling",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Gustav Forsling"
+   },
+   "8475462": {
+    "first_name": "Radko",
+    "last_name": "Gudas",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Radko Gudas"
+   },
+   "8477495": {
+    "first_name": "Seth",
+    "last_name": "Jones",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Seth Jones"
+   },
+   "8475179": {
+    "first_name": "Dmitry",
+    "last_name": "Kulikov",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Dmitry Kulikov"
+   },
+   "8478859": {
+    "first_name": "Niko",
+    "last_name": "Mikkola",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Niko Mikkola"
+   },
+   "8474593": {
+    "first_name": "Jacob",
+    "last_name": "Markstrom",
+    "position": "G",
+    "group": "goalies",
+    "name": "Jacob Markstrom"
+   },
+   "8481033": {
+    "first_name": "Akira",
+    "last_name": "Schmid",
+    "position": "G",
+    "group": "goalies",
+    "name": "Akira Schmid"
+   }
+  },
+  "LAK": {
+   "8476469": {
+    "first_name": "Joel",
+    "last_name": "Armia",
+    "position": "R",
+    "group": "forwards",
+    "name": "Joel Armia"
+   },
+   "8482124": {
+    "first_name": "Quinton",
+    "last_name": "Byfield",
+    "position": "R",
+    "group": "forwards",
+    "name": "Quinton Byfield"
+   },
+   "8477942": {
+    "first_name": "Kevin",
+    "last_name": "Fiala",
+    "position": "L",
+    "group": "forwards",
+    "name": "Kevin Fiala"
+   },
+   "8475287": {
+    "first_name": "Erik",
+    "last_name": "Haula",
+    "position": "L",
+    "group": "forwards",
+    "name": "Erik Haula"
+   },
+   "8482726": {
+    "first_name": "Samuel",
+    "last_name": "Helenius",
+    "position": "C",
+    "group": "forwards",
+    "name": "Samuel Helenius"
+   },
+   "8477960": {
+    "first_name": "Adrian",
+    "last_name": "Kempe",
+    "position": "R",
+    "group": "forwards",
+    "name": "Adrian Kempe"
+   },
+   "8482155": {
+    "first_name": "Alex",
+    "last_name": "Laferriere",
+    "position": "R",
+    "group": "forwards",
+    "name": "Alex Laferriere"
+   },
+   "8476872": {
+    "first_name": "Scott",
+    "last_name": "Laughton",
+    "position": "C",
+    "group": "forwards",
+    "name": "Scott Laughton"
+   },
+   "8481732": {
+    "first_name": "Andre",
+    "last_name": "Lee",
+    "position": "L",
+    "group": "forwards",
+    "name": "Andre Lee"
+   },
+   "8479675": {
+    "first_name": "Trevor",
+    "last_name": "Moore",
+    "position": "L",
+    "group": "forwards",
+    "name": "Trevor Moore"
+   },
+   "8478550": {
+    "first_name": "Artemi",
+    "last_name": "Panarin",
+    "position": "L",
+    "group": "forwards",
+    "name": "Artemi Panarin"
+   },
+   "8470621": {
+    "first_name": "Corey",
+    "last_name": "Perry",
+    "position": "R",
+    "group": "forwards",
+    "name": "Corey Perry"
+   },
+   "8481532": {
+    "first_name": "Alex",
+    "last_name": "Turcotte",
+    "position": "C",
+    "group": "forwards",
+    "name": "Alex Turcotte"
+   },
+   "8475692": {
+    "first_name": "Mats",
+    "last_name": "Zuccarello",
+    "position": "R",
+    "group": "forwards",
+    "name": "Mats Zuccarello"
+   },
+   "8479998": {
+    "first_name": "Mikey",
+    "last_name": "Anderson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Mikey Anderson"
+   },
+   "8476879": {
+    "first_name": "Cody",
+    "last_name": "Ceci",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Cody Ceci"
+   },
+   "8482730": {
+    "first_name": "Brandt",
+    "last_name": "Clarke",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Brandt Clarke"
+   },
+   "8474563": {
+    "first_name": "Drew",
+    "last_name": "Doughty",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Drew Doughty"
+   },
+   "8475208": {
+    "first_name": "Brian",
+    "last_name": "Dumoulin",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Brian Dumoulin"
+   },
+   "8476441": {
+    "first_name": "Joel",
+    "last_name": "Edmundson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Joel Edmundson"
+   },
+   "8476979": {
+    "first_name": "Erik",
+    "last_name": "Gustafsson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Erik Gustafsson"
+   },
+   "8476341": {
+    "first_name": "Anton",
+    "last_name": "Forsberg",
+    "position": "G",
+    "group": "goalies",
+    "name": "Anton Forsberg"
+   },
+   "8475311": {
+    "first_name": "Darcy",
+    "last_name": "Kuemper",
+    "position": "G",
+    "group": "goalies",
+    "name": "Darcy Kuemper"
+   }
+  },
+  "MIN": {
+   "8481557": {
+    "first_name": "Matt",
+    "last_name": "Boldy",
+    "position": "L",
+    "group": "forwards",
+    "name": "Matt Boldy"
+   },
+   "8481553": {
+    "first_name": "Bobby",
+    "last_name": "Brink",
+    "position": "R",
+    "group": "forwards",
+    "name": "Bobby Brink"
+   },
+   "8476399": {
+    "first_name": "Blake",
+    "last_name": "Coleman",
+    "position": "L",
+    "group": "forwards",
+    "name": "Blake Coleman"
+   },
+   "8478493": {
+    "first_name": "Joel",
+    "last_name": "Eriksson Ek",
+    "position": "C",
+    "group": "forwards",
+    "name": "Joel Eriksson Ek"
+   },
+   "8475220": {
+    "first_name": "Marcus",
+    "last_name": "Foligno",
+    "position": "L",
+    "group": "forwards",
+    "name": "Marcus Foligno"
+   },
+   "8473422": {
+    "first_name": "Nick",
+    "last_name": "Foligno",
+    "position": "L",
+    "group": "forwards",
+    "name": "Nick Foligno"
+   },
+   "8479580": {
+    "first_name": "Dylan",
+    "last_name": "Gambrell",
+    "position": "C",
+    "group": "forwards",
+    "name": "Dylan Gambrell"
+   },
+   "8477451": {
+    "first_name": "Ryan",
+    "last_name": "Hartman",
+    "position": "R",
+    "group": "forwards",
+    "name": "Ryan Hartman"
+   },
+   "8481560": {
+    "first_name": "Arthur",
+    "last_name": "Kaliyev",
+    "position": "R",
+    "group": "forwards",
+    "name": "Arthur Kaliyev"
+   },
+   "8478864": {
+    "first_name": "Kirill",
+    "last_name": "Kaprizov",
+    "position": "L",
+    "group": "forwards",
+    "name": "Kirill Kaprizov"
+   },
+   "8477446": {
+    "first_name": "Michael",
+    "last_name": "McCarron",
+    "position": "C",
+    "group": "forwards",
+    "name": "Michael McCarron"
+   },
+   "8485702": {
+    "first_name": "Maxim",
+    "last_name": "Shabanov",
+    "position": "R",
+    "group": "forwards",
+    "name": "Maxim Shabanov"
+   },
+   "8481477": {
+    "first_name": "Nico",
+    "last_name": "Sturm",
+    "position": "C",
+    "group": "forwards",
+    "name": "Nico Sturm"
+   },
+   "8478508": {
+    "first_name": "Yakov",
+    "last_name": "Trenin",
+    "position": "C",
+    "group": "forwards",
+    "name": "Yakov Trenin"
+   },
+   "8483525": {
+    "first_name": "Danila",
+    "last_name": "Yurov",
+    "position": "R",
+    "group": "forwards",
+    "name": "Danila Yurov"
+   },
+   "8474567": {
+    "first_name": "Zach",
+    "last_name": "Bogosian",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Zach Bogosian"
+   },
+   "8476463": {
+    "first_name": "Jonas",
+    "last_name": "Brodin",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jonas Brodin"
+   },
+   "8482122": {
+    "first_name": "Brock",
+    "last_name": "Faber",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Brock Faber"
+   },
+   "8480800": {
+    "first_name": "Quinn",
+    "last_name": "Hughes",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Quinn Hughes"
+   },
+   "8482641": {
+    "first_name": "Matt",
+    "last_name": "Kiersted",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Matt Kiersted"
+   },
+   "8476874": {
+    "first_name": "Olli",
+    "last_name": "Maatta",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Olli Maatta"
+   },
+   "8483766": {
+    "first_name": "David",
+    "last_name": "Spacek",
+    "position": "D",
+    "group": "defensemen",
+    "name": "David Spacek"
+   },
+   "8474716": {
+    "first_name": "Jared",
+    "last_name": "Spurgeon",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jared Spurgeon"
+   },
+   "8479406": {
+    "first_name": "Filip",
+    "last_name": "Gustavsson",
+    "position": "G",
+    "group": "goalies",
+    "name": "Filip Gustavsson"
+   },
+   "8482661": {
+    "first_name": "Jesper",
+    "last_name": "Wallstedt",
+    "position": "G",
+    "group": "goalies",
+    "name": "Jesper Wallstedt"
+   }
+  },
+  "MTL": {
+   "8476981": {
+    "first_name": "Josh",
+    "last_name": "Anderson",
+    "position": "R",
+    "group": "forwards",
+    "name": "Josh Anderson"
+   },
+   "8483424": {
+    "first_name": "Owen",
+    "last_name": "Beck",
+    "position": "C",
+    "group": "forwards",
+    "name": "Owen Beck"
+   },
+   "8482737": {
+    "first_name": "Zachary",
+    "last_name": "Bolduc",
+    "position": "R",
+    "group": "forwards",
+    "name": "Zachary Bolduc"
+   },
+   "8481540": {
+    "first_name": "Cole",
+    "last_name": "Caufield",
+    "position": "R",
+    "group": "forwards",
+    "name": "Cole Caufield"
+   },
+   "8476479": {
+    "first_name": "Phillip",
+    "last_name": "Danault",
+    "position": "C",
+    "group": "forwards",
+    "name": "Phillip Danault"
+   },
+   "8484984": {
+    "first_name": "Ivan",
+    "last_name": "Demidov",
+    "position": "R",
+    "group": "forwards",
+    "name": "Ivan Demidov"
+   },
+   "8478133": {
+    "first_name": "Jake",
+    "last_name": "Evans",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jake Evans"
+   },
+   "8482775": {
+    "first_name": "Oliver",
+    "last_name": "Kapanen",
+    "position": "C",
+    "group": "forwards",
+    "name": "Oliver Kapanen"
+   },
+   "8475184": {
+    "first_name": "Chris",
+    "last_name": "Kreider",
+    "position": "L",
+    "group": "forwards",
+    "name": "Chris Kreider"
+   },
+   "8477946": {
+    "first_name": "Dylan",
+    "last_name": "Larkin",
+    "position": "C",
+    "group": "forwards",
+    "name": "Dylan Larkin"
+   },
+   "8481618": {
+    "first_name": "Alex",
+    "last_name": "Newhook",
+    "position": "C",
+    "group": "forwards",
+    "name": "Alex Newhook"
+   },
+   "8483515": {
+    "first_name": "Juraj",
+    "last_name": "Slafkovský",
+    "position": "L",
+    "group": "forwards",
+    "name": "Juraj Slafkovský"
+   },
+   "8480018": {
+    "first_name": "Nick",
+    "last_name": "Suzuki",
+    "position": "C",
+    "group": "forwards",
+    "name": "Nick Suzuki"
+   },
+   "8480074": {
+    "first_name": "Alexandre",
+    "last_name": "Texier",
+    "position": "L",
+    "group": "forwards",
+    "name": "Alexandre Texier"
+   },
+   "8484403": {
+    "first_name": "Florian",
+    "last_name": "Xhekaj",
+    "position": "L",
+    "group": "forwards",
+    "name": "Florian Xhekaj"
+   },
+   "8478851": {
+    "first_name": "Alexandre",
+    "last_name": "Carrier",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Alexandre Carrier"
+   },
+   "8480865": {
+    "first_name": "Noah",
+    "last_name": "Dobson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Noah Dobson"
+   },
+   "8483686": {
+    "first_name": "Adam",
+    "last_name": "Engstrom",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Adam Engstrom"
+   },
+   "8482087": {
+    "first_name": "Kaiden",
+    "last_name": "Guhle",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Kaiden Guhle"
+   },
+   "8483457": {
+    "first_name": "Lane",
+    "last_name": "Hutson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Lane Hutson"
+   },
+   "8476875": {
+    "first_name": "Mike",
+    "last_name": "Matheson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Mike Matheson"
+   },
+   "8484220": {
+    "first_name": "David",
+    "last_name": "Reinbacher",
+    "position": "D",
+    "group": "defensemen",
+    "name": "David Reinbacher"
+   },
+   "8482964": {
+    "first_name": "Arber",
+    "last_name": "Xhekaj",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Arber Xhekaj"
+   },
+   "8482487": {
+    "first_name": "Jakub",
+    "last_name": "Dobes",
+    "position": "G",
+    "group": "goalies",
+    "name": "Jakub Dobes"
+   },
+   "8484170": {
+    "first_name": "Jacob",
+    "last_name": "Fowler",
+    "position": "G",
+    "group": "goalies",
+    "name": "Jacob Fowler"
+   }
+  },
+  "NJD": {
+   "8480003": {
+    "first_name": "Jesper",
+    "last_name": "Boqvist",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jesper Boqvist"
+   },
+   "8479407": {
+    "first_name": "Jesper",
+    "last_name": "Bratt",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jesper Bratt"
+   },
+   "8477015": {
+    "first_name": "Connor",
+    "last_name": "Brown",
+    "position": "R",
+    "group": "forwards",
+    "name": "Connor Brown"
+   },
+   "8482146": {
+    "first_name": "Luke",
+    "last_name": "Evangelista",
+    "position": "R",
+    "group": "forwards",
+    "name": "Luke Evangelista"
+   },
+   "8479996": {
+    "first_name": "Cody",
+    "last_name": "Glass",
+    "position": "C",
+    "group": "forwards",
+    "name": "Cody Glass"
+   },
+   "8481721": {
+    "first_name": "Arseny",
+    "last_name": "Gritsyuk",
+    "position": "R",
+    "group": "forwards",
+    "name": "Arseny Gritsyuk"
+   },
+   "8484177": {
+    "first_name": "Lenni",
+    "last_name": "Hameenaho",
+    "position": "R",
+    "group": "forwards",
+    "name": "Lenni Hameenaho"
+   },
+   "8480002": {
+    "first_name": "Nico",
+    "last_name": "Hischier",
+    "position": "C",
+    "group": "forwards",
+    "name": "Nico Hischier"
+   },
+   "8481559": {
+    "first_name": "Jack",
+    "last_name": "Hughes",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jack Hughes"
+   },
+   "8483695": {
+    "first_name": "Amadeus",
+    "last_name": "Lombardi",
+    "position": "C",
+    "group": "forwards",
+    "name": "Amadeus Lombardi"
+   },
+   "8477511": {
+    "first_name": "Anthony",
+    "last_name": "Mantha",
+    "position": "R",
+    "group": "forwards",
+    "name": "Anthony Mantha"
+   },
+   "8478414": {
+    "first_name": "Timo",
+    "last_name": "Meier",
+    "position": "R",
+    "group": "forwards",
+    "name": "Timo Meier"
+   },
+   "8476474": {
+    "first_name": "Stefan",
+    "last_name": "Noesen",
+    "position": "R",
+    "group": "forwards",
+    "name": "Stefan Noesen"
+   },
+   "8478542": {
+    "first_name": "Evan",
+    "last_name": "Rodrigues",
+    "position": "C",
+    "group": "forwards",
+    "name": "Evan Rodrigues"
+   },
+   "8484834": {
+    "first_name": "Ben",
+    "last_name": "Steeves",
+    "position": "L",
+    "group": "forwards",
+    "name": "Ben Steeves"
+   },
+   "8480990": {
+    "first_name": "Declan",
+    "last_name": "Chisholm",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Declan Chisholm"
+   },
+   "8475455": {
+    "first_name": "Brenden",
+    "last_name": "Dillon",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Brenden Dillon"
+   },
+   "8482194": {
+    "first_name": "Ethan",
+    "last_name": "Edwards",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ethan Edwards"
+   },
+   "8476462": {
+    "first_name": "Dougie",
+    "last_name": "Hamilton",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Dougie Hamilton"
+   },
+   "8482684": {
+    "first_name": "Luke",
+    "last_name": "Hughes",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Luke Hughes"
+   },
+   "8480192": {
+    "first_name": "Johnathan",
+    "last_name": "Kovacevic",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Johnathan Kovacevic"
+   },
+   "8477488": {
+    "first_name": "Brett",
+    "last_name": "Pesce",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Brett Pesce"
+   },
+   "8478399": {
+    "first_name": "Jonas",
+    "last_name": "Siegenthaler",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jonas Siegenthaler"
+   },
+   "8484987": {
+    "first_name": "Anton",
+    "last_name": "Silaev",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Anton Silaev"
+   },
+   "8474596": {
+    "first_name": "Jake",
+    "last_name": "Allen",
+    "position": "G",
+    "group": "goalies",
+    "name": "Jake Allen"
+   },
+   "8476945": {
+    "first_name": "Connor",
+    "last_name": "Hellebuyck",
+    "position": "G",
+    "group": "goalies",
+    "name": "Connor Hellebuyck"
+   }
+  },
+  "NSH": {
+   "8482145": {
+    "first_name": "Mavrik",
+    "last_name": "Bourque",
+    "position": "C",
+    "group": "forwards",
+    "name": "Mavrik Bourque"
+   },
+   "8479525": {
+    "first_name": "Ross",
+    "last_name": "Colton",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ross Colton"
+   },
+   "8480835": {
+    "first_name": "Jack",
+    "last_name": "Drury",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jack Drury"
+   },
+   "8481726": {
+    "first_name": "Adam",
+    "last_name": "Edstrom",
+    "position": "C",
+    "group": "forwards",
+    "name": "Adam Edstrom"
+   },
+   "8476887": {
+    "first_name": "Filip",
+    "last_name": "Forsberg",
+    "position": "L",
+    "group": "forwards",
+    "name": "Filip Forsberg"
+   },
+   "8481535": {
+    "first_name": "Nils",
+    "last_name": "Hoglander",
+    "position": "L",
+    "group": "forwards",
+    "name": "Nils Hoglander"
+   },
+   "8477021": {
+    "first_name": "Alexander",
+    "last_name": "Kerfoot",
+    "position": "C",
+    "group": "forwards",
+    "name": "Alexander Kerfoot"
+   },
+   "8476539": {
+    "first_name": "Jonathan",
+    "last_name": "Marchessault",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jonathan Marchessault"
+   },
+   "8475799": {
+    "first_name": "Nino",
+    "last_name": "Niederreiter",
+    "position": "R",
+    "group": "forwards",
+    "name": "Nino Niederreiter"
+   },
+   "8475158": {
+    "first_name": "Ryan",
+    "last_name": "O'Reilly",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ryan O'Reilly"
+   },
+   "8486189": {
+    "first_name": "Vitali",
+    "last_name": "Pinchuk",
+    "position": "C",
+    "group": "forwards",
+    "name": "Vitali Pinchuk"
+   },
+   "8483513": {
+    "first_name": "Reid",
+    "last_name": "Schaefer",
+    "position": "L",
+    "group": "forwards",
+    "name": "Reid Schaefer"
+   },
+   "8474564": {
+    "first_name": "Steven",
+    "last_name": "Stamkos",
+    "position": "C",
+    "group": "forwards",
+    "name": "Steven Stamkos"
+   },
+   "8483524": {
+    "first_name": "Shane",
+    "last_name": "Wright",
+    "position": "C",
+    "group": "forwards",
+    "name": "Shane Wright"
+   },
+   "8479980": {
+    "first_name": "Nicolas",
+    "last_name": "Hague",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Nicolas Hague"
+   },
+   "8482094": {
+    "first_name": "Daemon",
+    "last_name": "Hunt",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Daemon Hunt"
+   },
+   "8474600": {
+    "first_name": "Roman",
+    "last_name": "Josi",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Roman Josi"
+   },
+   "8480246": {
+    "first_name": "Nick",
+    "last_name": "Perbix",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Nick Perbix"
+   },
+   "8476869": {
+    "first_name": "Brady",
+    "last_name": "Skjei",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Brady Skjei"
+   },
+   "8481593": {
+    "first_name": "Jayden",
+    "last_name": "Struble",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jayden Struble"
+   },
+   "8482482": {
+    "first_name": "Adam",
+    "last_name": "Wilsby",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Adam Wilsby"
+   },
+   "8481020": {
+    "first_name": "Justus",
+    "last_name": "Annunen",
+    "position": "G",
+    "group": "goalies",
+    "name": "Justus Annunen"
+   },
+   "8477424": {
+    "first_name": "Juuse",
+    "last_name": "Saros",
+    "position": "G",
+    "group": "goalies",
+    "name": "Juuse Saros"
+   }
+  },
+  "NYI": {
+   "8478445": {
+    "first_name": "Mathew",
+    "last_name": "Barzal",
+    "position": "C",
+    "group": "forwards",
+    "name": "Mathew Barzal"
+   },
+   "8482070": {
+    "first_name": "Mitchell",
+    "last_name": "Chaffee",
+    "position": "R",
+    "group": "forwards",
+    "name": "Mitchell Chaffee"
+   },
+   "8475231": {
+    "first_name": "Casey",
+    "last_name": "Cizikas",
+    "position": "C",
+    "group": "forwards",
+    "name": "Casey Cizikas"
+   },
+   "8477407": {
+    "first_name": "Anthony",
+    "last_name": "Duclair",
+    "position": "L",
+    "group": "forwards",
+    "name": "Anthony Duclair"
+   },
+   "8485388": {
+    "first_name": "Victor",
+    "last_name": "Eklund",
+    "position": "R",
+    "group": "forwards",
+    "name": "Victor Eklund"
+   },
+   "8478115": {
+    "first_name": "Pierre",
+    "last_name": "Engvall",
+    "position": "L",
+    "group": "forwards",
+    "name": "Pierre Engvall"
+   },
+   "8483441": {
+    "first_name": "Quinn",
+    "last_name": "Finley",
+    "position": "L",
+    "group": "forwards",
+    "name": "Quinn Finley"
+   },
+   "8482476": {
+    "first_name": "Emil",
+    "last_name": "Heineman",
+    "position": "L",
+    "group": "forwards",
+    "name": "Emil Heineman"
+   },
+   "8481601": {
+    "first_name": "Simon",
+    "last_name": "Holmstrom",
+    "position": "R",
+    "group": "forwards",
+    "name": "Simon Holmstrom"
+   },
+   "8477500": {
+    "first_name": "Bo",
+    "last_name": "Horvat",
+    "position": "C",
+    "group": "forwards",
+    "name": "Bo Horvat"
+   },
+   "8481711": {
+    "first_name": "Matias",
+    "last_name": "Maccelli",
+    "position": "L",
+    "group": "forwards",
+    "name": "Matias Maccelli"
+   },
+   "8476419": {
+    "first_name": "Jean-Gabriel",
+    "last_name": "Pageau",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jean-Gabriel Pageau"
+   },
+   "8476292": {
+    "first_name": "Ondrej",
+    "last_name": "Palat",
+    "position": "L",
+    "group": "forwards",
+    "name": "Ondrej Palat"
+   },
+   "8475151": {
+    "first_name": "Kyle",
+    "last_name": "Palmieri",
+    "position": "C",
+    "group": "forwards",
+    "name": "Kyle Palmieri"
+   },
+   "8475170": {
+    "first_name": "Brayden",
+    "last_name": "Schenn",
+    "position": "C",
+    "group": "forwards",
+    "name": "Brayden Schenn"
+   },
+   "8477950": {
+    "first_name": "Tony",
+    "last_name": "DeAngelo",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Tony DeAngelo"
+   },
+   "8477018": {
+    "first_name": "Ben",
+    "last_name": "Hutton",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ben Hutton"
+   },
+   "8482516": {
+    "first_name": "Matthew",
+    "last_name": "Kessel",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Matthew Kessel"
+   },
+   "8476429": {
+    "first_name": "Scott",
+    "last_name": "Mayfield",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Scott Mayfield"
+   },
+   "8476917": {
+    "first_name": "Adam",
+    "last_name": "Pelech",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Adam Pelech"
+   },
+   "8477506": {
+    "first_name": "Ryan",
+    "last_name": "Pulock",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ryan Pulock"
+   },
+   "8481014": {
+    "first_name": "Alexander",
+    "last_name": "Romanov",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Alexander Romanov"
+   },
+   "8485366": {
+    "first_name": "Matthew",
+    "last_name": "Schaefer",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Matthew Schaefer"
+   },
+   "8479378": {
+    "first_name": "Logan",
+    "last_name": "Stanley",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Logan Stanley"
+   },
+   "8478009": {
+    "first_name": "Ilya",
+    "last_name": "Sorokin",
+    "position": "G",
+    "group": "goalies",
+    "name": "Ilya Sorokin"
+   },
+   "8473575": {
+    "first_name": "Semyon",
+    "last_name": "Varlamov",
+    "position": "G",
+    "group": "goalies",
+    "name": "Semyon Varlamov"
+   }
+  },
+  "NYR": {
+   "8477416": {
+    "first_name": "Oliver",
+    "last_name": "Bjorkstrand",
+    "position": "R",
+    "group": "forwards",
+    "name": "Oliver Bjorkstrand"
+   },
+   "8477320": {
+    "first_name": "Anton",
+    "last_name": "Blidh",
+    "position": "L",
+    "group": "forwards",
+    "name": "Anton Blidh"
+   },
+   "8482877": {
+    "first_name": "Jaroslav",
+    "last_name": "Chmelar",
+    "position": "R",
+    "group": "forwards",
+    "name": "Jaroslav Chmelar"
+   },
+   "8482157": {
+    "first_name": "Will",
+    "last_name": "Cuylle",
+    "position": "L",
+    "group": "forwards",
+    "name": "Will Cuylle"
+   },
+   "8481604": {
+    "first_name": "Pavel",
+    "last_name": "Dorofeyev",
+    "position": "R",
+    "group": "forwards",
+    "name": "Pavel Dorofeyev"
+   },
+   "8478446": {
+    "first_name": "Glenn",
+    "last_name": "Gawdin",
+    "position": "C",
+    "group": "forwards",
+    "name": "Glenn Gawdin"
+   },
+   "8481789": {
+    "first_name": "Tye",
+    "last_name": "Kartye",
+    "position": "L",
+    "group": "forwards",
+    "name": "Tye Kartye"
+   },
+   "8483690": {
+    "first_name": "Noah",
+    "last_name": "Laba",
+    "position": "C",
+    "group": "forwards",
+    "name": "Noah Laba"
+   },
+   "8482109": {
+    "first_name": "Alexis",
+    "last_name": "Lafrenière",
+    "position": "L",
+    "group": "forwards",
+    "name": "Alexis Lafrenière"
+   },
+   "8480802": {
+    "first_name": "Ryan",
+    "last_name": "McLeod",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ryan McLeod"
+   },
+   "8476468": {
+    "first_name": "J.T.",
+    "last_name": "Miller",
+    "position": "C",
+    "group": "forwards",
+    "name": "J.T. Miller"
+   },
+   "8484210": {
+    "first_name": "Gabe",
+    "last_name": "Perreault",
+    "position": "R",
+    "group": "forwards",
+    "name": "Gabe Perreault"
+   },
+   "8479390": {
+    "first_name": "Taylor",
+    "last_name": "Raddysh",
+    "position": "R",
+    "group": "forwards",
+    "name": "Taylor Raddysh"
+   },
+   "8482460": {
+    "first_name": "Matt",
+    "last_name": "Rempe",
+    "position": "C",
+    "group": "forwards",
+    "name": "Matt Rempe"
+   },
+   "8484136": {
+    "first_name": "Max",
+    "last_name": "Sasson",
+    "position": "C",
+    "group": "forwards",
+    "name": "Max Sasson"
+   },
+   "8483669": {
+    "first_name": "Adam",
+    "last_name": "Sykora",
+    "position": "L",
+    "group": "forwards",
+    "name": "Adam Sykora"
+   },
+   "8475765": {
+    "first_name": "Vladimir",
+    "last_name": "Tarasenko",
+    "position": "R",
+    "group": "forwards",
+    "name": "Vladimir Tarasenko"
+   },
+   "8480009": {
+    "first_name": "Eeli",
+    "last_name": "Tolvanen",
+    "position": "R",
+    "group": "forwards",
+    "name": "Eeli Tolvanen"
+   },
+   "8480813": {
+    "first_name": "Joseph",
+    "last_name": "Veleno",
+    "position": "C",
+    "group": "forwards",
+    "name": "Joseph Veleno"
+   },
+   "8476459": {
+    "first_name": "Mika",
+    "last_name": "Zibanejad",
+    "position": "C",
+    "group": "forwards",
+    "name": "Mika Zibanejad"
+   },
+   "8481743": {
+    "first_name": "Marc",
+    "last_name": "Del Gaizo",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Marc Del Gaizo"
+   },
+   "8480434": {
+    "first_name": "Sean",
+    "last_name": "Durzi",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Sean Durzi"
+   },
+   "8479323": {
+    "first_name": "Adam",
+    "last_name": "Fox",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Adam Fox"
+   },
+   "8478882": {
+    "first_name": "Vladislav",
+    "last_name": "Gavrikov",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Vladislav Gavrikov"
+   },
+   "8482666": {
+    "first_name": "Scott",
+    "last_name": "Morrow",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Scott Morrow"
+   },
+   "8477969": {
+    "first_name": "Marcus",
+    "last_name": "Pettersson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Marcus Pettersson"
+   },
+   "8481525": {
+    "first_name": "Matthew",
+    "last_name": "Robertson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Matthew Robertson"
+   },
+   "8485957": {
+    "first_name": "Alberts",
+    "last_name": "Smits",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Alberts Smits"
+   },
+   "8482193": {
+    "first_name": "Dylan",
+    "last_name": "Garand",
+    "position": "G",
+    "group": "goalies",
+    "name": "Dylan Garand"
+   },
+   "8476914": {
+    "first_name": "Joonas",
+    "last_name": "Korpisalo",
+    "position": "G",
+    "group": "goalies",
+    "name": "Joonas Korpisalo"
+   },
+   "8478048": {
+    "first_name": "Igor",
+    "last_name": "Shesterkin",
+    "position": "G",
+    "group": "goalies",
+    "name": "Igor Shesterkin"
+   }
+  },
+  "OTT": {
+   "8478020": {
+    "first_name": "Michael",
+    "last_name": "Amadio",
+    "position": "R",
+    "group": "forwards",
+    "name": "Michael Amadio"
+   },
+   "8480208": {
+    "first_name": "Drake",
+    "last_name": "Batherson",
+    "position": "R",
+    "group": "forwards",
+    "name": "Drake Batherson"
+   },
+   "8477444": {
+    "first_name": "Andre",
+    "last_name": "Burakovsky",
+    "position": "L",
+    "group": "forwards",
+    "name": "Andre Burakovsky"
+   },
+   "8476393": {
+    "first_name": "Nick",
+    "last_name": "Cousins",
+    "position": "C",
+    "group": "forwards",
+    "name": "Nick Cousins"
+   },
+   "8481528": {
+    "first_name": "Dylan",
+    "last_name": "Cozens",
+    "position": "C",
+    "group": "forwards",
+    "name": "Dylan Cozens"
+   },
+   "8482667": {
+    "first_name": "William",
+    "last_name": "Eklund",
+    "position": "L",
+    "group": "forwards",
+    "name": "William Eklund"
+   },
+   "8477998": {
+    "first_name": "Warren",
+    "last_name": "Foegele",
+    "position": "L",
+    "group": "forwards",
+    "name": "Warren Foegele"
+   },
+   "8473512": {
+    "first_name": "Claude",
+    "last_name": "Giroux",
+    "position": "R",
+    "group": "forwards",
+    "name": "Claude Giroux"
+   },
+   "8482092": {
+    "first_name": "Ridly",
+    "last_name": "Greig",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ridly Greig"
+   },
+   "8483676": {
+    "first_name": "Stephen",
+    "last_name": "Halliday",
+    "position": "C",
+    "group": "forwards",
+    "name": "Stephen Halliday"
+   },
+   "8478173": {
+    "first_name": "Hayden",
+    "last_name": "Hodgson",
+    "position": "R",
+    "group": "forwards",
+    "name": "Hayden Hodgson"
+   },
+   "8481596": {
+    "first_name": "Shane",
+    "last_name": "Pinto",
+    "position": "C",
+    "group": "forwards",
+    "name": "Shane Pinto"
+   },
+   "8482116": {
+    "first_name": "Tim",
+    "last_name": "Stützle",
+    "position": "C",
+    "group": "forwards",
+    "name": "Tim Stützle"
+   },
+   "8481577": {
+    "first_name": "Philip",
+    "last_name": "Tomasino",
+    "position": "R",
+    "group": "forwards",
+    "name": "Philip Tomasino"
+   },
+   "8480188": {
+    "first_name": "Fabian",
+    "last_name": "Zetterlund",
+    "position": "L",
+    "group": "forwards",
+    "name": "Fabian Zetterlund"
+   },
+   "8478469": {
+    "first_name": "Thomas",
+    "last_name": "Chabot",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Thomas Chabot"
+   },
+   "8483435": {
+    "first_name": "Jorian",
+    "last_name": "Donovan",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jorian Donovan"
+   },
+   "8482095": {
+    "first_name": "Tyler",
+    "last_name": "Kleven",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Tyler Kleven"
+   },
+   "8484321": {
+    "first_name": "Nikolas",
+    "last_name": "Matinpalo",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Nikolas Matinpalo"
+   },
+   "8482105": {
+    "first_name": "Jake",
+    "last_name": "Sanderson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jake Sanderson"
+   },
+   "8481606": {
+    "first_name": "Jordan",
+    "last_name": "Spence",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jordan Spence"
+   },
+   "8484759": {
+    "first_name": "Carter",
+    "last_name": "Yakemchuk",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Carter Yakemchuk"
+   },
+   "8482245": {
+    "first_name": "Artem",
+    "last_name": "Zub",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Artem Zub"
+   },
+   "8481035": {
+    "first_name": "Samuel",
+    "last_name": "Ersson",
+    "position": "G",
+    "group": "goalies",
+    "name": "Samuel Ersson"
+   },
+   "8476999": {
+    "first_name": "Linus",
+    "last_name": "Ullmark",
+    "position": "G",
+    "group": "goalies",
+    "name": "Linus Ullmark"
+   }
+  },
+  "PHI": {
+   "8478569": {
+    "first_name": "Noel",
+    "last_name": "Acciari",
+    "position": "C",
+    "group": "forwards",
+    "name": "Noel Acciari"
+   },
+   "8484142": {
+    "first_name": "Denver",
+    "last_name": "Barkey",
+    "position": "C",
+    "group": "forwards",
+    "name": "Denver Barkey"
+   },
+   "8478047": {
+    "first_name": "Michael",
+    "last_name": "Bunting",
+    "position": "L",
+    "group": "forwards",
+    "name": "Michael Bunting"
+   },
+   "8480220": {
+    "first_name": "Noah",
+    "last_name": "Cates",
+    "position": "L",
+    "group": "forwards",
+    "name": "Noah Cates"
+   },
+   "8476461": {
+    "first_name": "Sean",
+    "last_name": "Couturier",
+    "position": "C",
+    "group": "forwards",
+    "name": "Sean Couturier"
+   },
+   "8477989": {
+    "first_name": "Christian",
+    "last_name": "Dvorak",
+    "position": "C",
+    "group": "forwards",
+    "name": "Christian Dvorak"
+   },
+   "8482159": {
+    "first_name": "Tyson",
+    "last_name": "Foerster",
+    "position": "R",
+    "group": "forwards",
+    "name": "Tyson Foerster"
+   },
+   "8483733": {
+    "first_name": "Nikita",
+    "last_name": "Grebenkin",
+    "position": "R",
+    "group": "forwards",
+    "name": "Nikita Grebenkin"
+   },
+   "8483787": {
+    "first_name": "Cole",
+    "last_name": "Knuble",
+    "position": "R",
+    "group": "forwards",
+    "name": "Cole Knuble"
+   },
+   "8478439": {
+    "first_name": "Travis",
+    "last_name": "Konecny",
+    "position": "R",
+    "group": "forwards",
+    "name": "Travis Konecny"
+   },
+   "8485406": {
+    "first_name": "Porter",
+    "last_name": "Martone",
+    "position": "R",
+    "group": "forwards",
+    "name": "Porter Martone"
+   },
+   "8484387": {
+    "first_name": "Matvei",
+    "last_name": "Michkov",
+    "position": "R",
+    "group": "forwards",
+    "name": "Matvei Michkov"
+   },
+   "8480015": {
+    "first_name": "Owen",
+    "last_name": "Tippett",
+    "position": "R",
+    "group": "forwards",
+    "name": "Owen Tippett"
+   },
+   "8481533": {
+    "first_name": "Trevor",
+    "last_name": "Zegras",
+    "position": "C",
+    "group": "forwards",
+    "name": "Trevor Zegras"
+   },
+   "8481122": {
+    "first_name": "Simon",
+    "last_name": "Benoit",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Simon Benoit"
+   },
+   "8484148": {
+    "first_name": "Oliver",
+    "last_name": "Bonk",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Oliver Bonk"
+   },
+   "8482142": {
+    "first_name": "Jamie",
+    "last_name": "Drysdale",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jamie Drysdale"
+   },
+   "8483460": {
+    "first_name": "David",
+    "last_name": "Jiricek",
+    "position": "D",
+    "group": "defensemen",
+    "name": "David Jiricek"
+   },
+   "8477499": {
+    "first_name": "Rasmus",
+    "last_name": "Ristolainen",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Rasmus Ristolainen"
+   },
+   "8477948": {
+    "first_name": "Travis",
+    "last_name": "Sanheim",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Travis Sanheim"
+   },
+   "8476372": {
+    "first_name": "Nick",
+    "last_name": "Seeler",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Nick Seeler"
+   },
+   "8481546": {
+    "first_name": "Cam",
+    "last_name": "York",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Cam York"
+   },
+   "8482783": {
+    "first_name": "Aleksei",
+    "last_name": "Kolosov",
+    "position": "G",
+    "group": "goalies",
+    "name": "Aleksei Kolosov"
+   },
+   "8478435": {
+    "first_name": "Dan",
+    "last_name": "Vladar",
+    "position": "G",
+    "group": "goalies",
+    "name": "Dan Vladar"
+   },
+   "8479361": {
+    "first_name": "Joseph",
+    "last_name": "Woll",
+    "position": "G",
+    "group": "goalies",
+    "name": "Joseph Woll"
+   }
+  },
+  "PIT": {
+   "8479638": {
+    "first_name": "Justin",
+    "last_name": "Brazeau",
+    "position": "R",
+    "group": "forwards",
+    "name": "Justin Brazeau"
+   },
+   "8483833": {
+    "first_name": "Atley",
+    "last_name": "Calvert",
+    "position": "C",
+    "group": "forwards",
+    "name": "Atley Calvert"
+   },
+   "8482475": {
+    "first_name": "Egor",
+    "last_name": "Chinakhov",
+    "position": "R",
+    "group": "forwards",
+    "name": "Egor Chinakhov"
+   },
+   "8471675": {
+    "first_name": "Sidney",
+    "last_name": "Crosby",
+    "position": "C",
+    "group": "forwards",
+    "name": "Sidney Crosby"
+   },
+   "8480980": {
+    "first_name": "Connor",
+    "last_name": "Dewar",
+    "position": "C",
+    "group": "forwards",
+    "name": "Connor Dewar"
+   },
+   "8485414": {
+    "first_name": "Ben",
+    "last_name": "Kindel",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ben Kindel"
+   },
+   "8482758": {
+    "first_name": "Ville",
+    "last_name": "Koivunen",
+    "position": "R",
+    "group": "forwards",
+    "name": "Ville Koivunen"
+   },
+   "8482148": {
+    "first_name": "Hendrix",
+    "last_name": "Lapierre",
+    "position": "C",
+    "group": "forwards",
+    "name": "Hendrix Lapierre"
+   },
+   "8481481": {
+    "first_name": "Blake",
+    "last_name": "Lizotte",
+    "position": "C",
+    "group": "forwards",
+    "name": "Blake Lizotte"
+   },
+   "8471215": {
+    "first_name": "Evgeni",
+    "last_name": "Malkin",
+    "position": "C",
+    "group": "forwards",
+    "name": "Evgeni Malkin"
+   },
+   "8483487": {
+    "first_name": "Rutger",
+    "last_name": "McGroarty",
+    "position": "R",
+    "group": "forwards",
+    "name": "Rutger McGroarty"
+   },
+   "8478438": {
+    "first_name": "Tommy",
+    "last_name": "Novak",
+    "position": "C",
+    "group": "forwards",
+    "name": "Tommy Novak"
+   },
+   "8476483": {
+    "first_name": "Rickard",
+    "last_name": "Rakell",
+    "position": "R",
+    "group": "forwards",
+    "name": "Rickard Rakell"
+   },
+   "8481582": {
+    "first_name": "Nick",
+    "last_name": "Robertson",
+    "position": "L",
+    "group": "forwards",
+    "name": "Nick Robertson"
+   },
+   "8475810": {
+    "first_name": "Bryan",
+    "last_name": "Rust",
+    "position": "R",
+    "group": "forwards",
+    "name": "Bryan Rust"
+   },
+   "8481725": {
+    "first_name": "Elmer",
+    "last_name": "Soderblom",
+    "position": "L",
+    "group": "forwards",
+    "name": "Elmer Soderblom"
+   },
+   "8483398": {
+    "first_name": "Declan",
+    "last_name": "Carlile",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Declan Carlile"
+   },
+   "8479398": {
+    "first_name": "Samuel",
+    "last_name": "Girard",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Samuel Girard"
+   },
+   "8474578": {
+    "first_name": "Erik",
+    "last_name": "Karlsson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Erik Karlsson"
+   },
+   "8481527": {
+    "first_name": "Kaedan",
+    "last_name": "Korczak",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Kaedan Korczak"
+   },
+   "8471724": {
+    "first_name": "Kris",
+    "last_name": "Letang",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Kris Letang"
+   },
+   "8482470": {
+    "first_name": "Ilya",
+    "last_name": "Solovyov",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ilya Solovyov"
+   },
+   "8481056": {
+    "first_name": "Spencer",
+    "last_name": "Stastney",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Spencer Stastney"
+   },
+   "8477845": {
+    "first_name": "Trevor",
+    "last_name": "van Riemsdyk",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Trevor van Riemsdyk"
+   },
+   "8483703": {
+    "first_name": "Sergei",
+    "last_name": "Murashov",
+    "position": "G",
+    "group": "goalies",
+    "name": "Sergei Murashov"
+   },
+   "8481668": {
+    "first_name": "Arturs",
+    "last_name": "Silovs",
+    "position": "G",
+    "group": "goalies",
+    "name": "Arturs Silovs"
+   }
+  },
+  "SEA": {
+   "8482665": {
+    "first_name": "Matty",
+    "last_name": "Beniers",
+    "position": "C",
+    "group": "forwards",
+    "name": "Matty Beniers"
+   },
+   "8484800": {
+    "first_name": "Berkly",
+    "last_name": "Catton",
+    "position": "C",
+    "group": "forwards",
+    "name": "Berkly Catton"
+   },
+   "8480876": {
+    "first_name": "Curtis",
+    "last_name": "Douglas",
+    "position": "C",
+    "group": "forwards",
+    "name": "Curtis Douglas"
+   },
+   "8474586": {
+    "first_name": "Jordan",
+    "last_name": "Eberle",
+    "position": "R",
+    "group": "forwards",
+    "name": "Jordan Eberle"
+   },
+   "8483442": {
+    "first_name": "Jagger",
+    "last_name": "Firkus",
+    "position": "R",
+    "group": "forwards",
+    "name": "Jagger Firkus"
+   },
+   "8484168": {
+    "first_name": "Oscar",
+    "last_name": "Fisker Molgaard",
+    "position": "C",
+    "group": "forwards",
+    "name": "Oscar Fisker Molgaard"
+   },
+   "8477919": {
+    "first_name": "Frederick",
+    "last_name": "Gaudreau",
+    "position": "C",
+    "group": "forwards",
+    "name": "Frederick Gaudreau"
+   },
+   "8481554": {
+    "first_name": "Kaapo",
+    "last_name": "Kakko",
+    "position": "R",
+    "group": "forwards",
+    "name": "Kaapo Kakko"
+   },
+   "8477955": {
+    "first_name": "Jared",
+    "last_name": "McCann",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jared McCann"
+   },
+   "8482259": {
+    "first_name": "Bobby",
+    "last_name": "McMann",
+    "position": "C",
+    "group": "forwards",
+    "name": "Bobby McMann"
+   },
+   "8482874": {
+    "first_name": "Jacob",
+    "last_name": "Melanson",
+    "position": "R",
+    "group": "forwards",
+    "name": "Jacob Melanson"
+   },
+   "8483570": {
+    "first_name": "Ben",
+    "last_name": "Meyers",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ben Meyers"
+   },
+   "8482713": {
+    "first_name": "Mackie",
+    "last_name": "Samoskevich",
+    "position": "R",
+    "group": "forwards",
+    "name": "Mackie Samoskevich"
+   },
+   "8476905": {
+    "first_name": "Chandler",
+    "last_name": "Stephenson",
+    "position": "C",
+    "group": "forwards",
+    "name": "Chandler Stephenson"
+   },
+   "8482751": {
+    "first_name": "Ryan",
+    "last_name": "Winterton",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ryan Winterton"
+   },
+   "8484241": {
+    "first_name": "Matthew",
+    "last_name": "Wood",
+    "position": "R",
+    "group": "forwards",
+    "name": "Matthew Wood"
+   },
+   "8478407": {
+    "first_name": "Vince",
+    "last_name": "Dunn",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Vince Dunn"
+   },
+   "8482858": {
+    "first_name": "Ryker",
+    "last_name": "Evans",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ryker Evans"
+   },
+   "8479985": {
+    "first_name": "Cale",
+    "last_name": "Fleury",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Cale Fleury"
+   },
+   "8476457": {
+    "first_name": "Adam",
+    "last_name": "Larsson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Adam Larsson"
+   },
+   "8479324": {
+    "first_name": "Ryan",
+    "last_name": "Lindgren",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ryan Lindgren"
+   },
+   "8479372": {
+    "first_name": "Josh",
+    "last_name": "Mahura",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Josh Mahura"
+   },
+   "8477986": {
+    "first_name": "Brandon",
+    "last_name": "Montour",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Brandon Montour"
+   },
+   "8478916": {
+    "first_name": "Joey",
+    "last_name": "Daccord",
+    "position": "G",
+    "group": "goalies",
+    "name": "Joey Daccord"
+   },
+   "8475831": {
+    "first_name": "Philipp",
+    "last_name": "Grubauer",
+    "position": "G",
+    "group": "goalies",
+    "name": "Philipp Grubauer"
+   }
+  },
+  "SJS": {
+   "8484801": {
+    "first_name": "Macklin",
+    "last_name": "Celebrini",
+    "position": "C",
+    "group": "forwards",
+    "name": "Macklin Celebrini"
+   },
+   "8484994": {
+    "first_name": "Igor",
+    "last_name": "Chernyshov",
+    "position": "L",
+    "group": "forwards",
+    "name": "Igor Chernyshov"
+   },
+   "8480848": {
+    "first_name": "Ty",
+    "last_name": "Dellandrea",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ty Dellandrea"
+   },
+   "8478874": {
+    "first_name": "Adam",
+    "last_name": "Gaudette",
+    "position": "R",
+    "group": "forwards",
+    "name": "Adam Gaudette"
+   },
+   "8476624": {
+    "first_name": "Barclay",
+    "last_name": "Goodrow",
+    "position": "C",
+    "group": "forwards",
+    "name": "Barclay Goodrow"
+   },
+   "8484911": {
+    "first_name": "Collin",
+    "last_name": "Graf",
+    "position": "R",
+    "group": "forwards",
+    "name": "Collin Graf"
+   },
+   "8483481": {
+    "first_name": "Cam",
+    "last_name": "Lund",
+    "position": "C",
+    "group": "forwards",
+    "name": "Cam Lund"
+   },
+   "8478975": {
+    "first_name": "Mason",
+    "last_name": "Marchment",
+    "position": "L",
+    "group": "forwards",
+    "name": "Mason Marchment"
+   },
+   "8485402": {
+    "first_name": "Michael",
+    "last_name": "Misa",
+    "position": "C",
+    "group": "forwards",
+    "name": "Michael Misa"
+   },
+   "8482859": {
+    "first_name": "Zack",
+    "last_name": "Ostapchuk",
+    "position": "C",
+    "group": "forwards",
+    "name": "Zack Ostapchuk"
+   },
+   "8480748": {
+    "first_name": "Kiefer",
+    "last_name": "Sherwood",
+    "position": "L",
+    "group": "forwards",
+    "name": "Kiefer Sherwood"
+   },
+   "8484227": {
+    "first_name": "Will",
+    "last_name": "Smith",
+    "position": "C",
+    "group": "forwards",
+    "name": "Will Smith"
+   },
+   "8486103": {
+    "first_name": "Ivar",
+    "last_name": "Stenberg",
+    "position": "L",
+    "group": "forwards",
+    "name": "Ivar Stenberg"
+   },
+   "8475726": {
+    "first_name": "Tyler",
+    "last_name": "Toffoli",
+    "position": "C",
+    "group": "forwards",
+    "name": "Tyler Toffoli"
+   },
+   "8477505": {
+    "first_name": "Alexander",
+    "last_name": "Wennberg",
+    "position": "C",
+    "group": "forwards",
+    "name": "Alexander Wennberg"
+   },
+   "8482700": {
+    "first_name": "Nolan",
+    "last_name": "Allan",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Nolan Allan"
+   },
+   "8484152": {
+    "first_name": "Luca",
+    "last_name": "Cagnoni",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Luca Cagnoni"
+   },
+   "8484806": {
+    "first_name": "Sam",
+    "last_name": "Dickinson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Sam Dickinson"
+   },
+   "8480891": {
+    "first_name": "Michael",
+    "last_name": "Kesselring",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Michael Kesselring"
+   },
+   "8477498": {
+    "first_name": "Darnell",
+    "last_name": "Nurse",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Darnell Nurse"
+   },
+   "8475200": {
+    "first_name": "Dmitry",
+    "last_name": "Orlov",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Dmitry Orlov"
+   },
+   "8476885": {
+    "first_name": "Jacob",
+    "last_name": "Trouba",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jacob Trouba"
+   },
+   "8482137": {
+    "first_name": "Yaroslav",
+    "last_name": "Askarov",
+    "position": "G",
+    "group": "goalies",
+    "name": "Yaroslav Askarov"
+   },
+   "8477968": {
+    "first_name": "Alex",
+    "last_name": "Nedeljkovic",
+    "position": "G",
+    "group": "goalies",
+    "name": "Alex Nedeljkovic"
+   }
+  },
+  "STL": {
+   "8481013": {
+    "first_name": "Jonatan",
+    "last_name": "Berggren",
+    "position": "R",
+    "group": "forwards",
+    "name": "Jonatan Berggren"
+   },
+   "8477402": {
+    "first_name": "Pavel",
+    "last_name": "Buchnevich",
+    "position": "L",
+    "group": "forwards",
+    "name": "Pavel Buchnevich"
+   },
+   "8479346": {
+    "first_name": "Dillon",
+    "last_name": "Dube",
+    "position": "C",
+    "group": "forwards",
+    "name": "Dillon Dube"
+   },
+   "8482077": {
+    "first_name": "Dylan",
+    "last_name": "Holloway",
+    "position": "L",
+    "group": "forwards",
+    "name": "Dylan Holloway"
+   },
+   "8477527": {
+    "first_name": "Ross",
+    "last_name": "Johnston",
+    "position": "L",
+    "group": "forwards",
+    "name": "Ross Johnston"
+   },
+   "8483463": {
+    "first_name": "Aleksanteri",
+    "last_name": "Kaskimaki",
+    "position": "C",
+    "group": "forwards",
+    "name": "Aleksanteri Kaskimaki"
+   },
+   "8481580": {
+    "first_name": "Connor",
+    "last_name": "McMichael",
+    "position": "L",
+    "group": "forwards",
+    "name": "Connor McMichael"
+   },
+   "8482745": {
+    "first_name": "Mason",
+    "last_name": "McTavish",
+    "position": "C",
+    "group": "forwards",
+    "name": "Mason McTavish"
+   },
+   "8482089": {
+    "first_name": "Jake",
+    "last_name": "Neighbours",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jake Neighbours"
+   },
+   "8483516": {
+    "first_name": "Jimmy",
+    "last_name": "Snuggerud",
+    "position": "R",
+    "group": "forwards",
+    "name": "Jimmy Snuggerud"
+   },
+   "8484230": {
+    "first_name": "Otto",
+    "last_name": "Stenberg",
+    "position": "C",
+    "group": "forwards",
+    "name": "Otto Stenberg"
+   },
+   "8480459": {
+    "first_name": "Pius",
+    "last_name": "Suter",
+    "position": "C",
+    "group": "forwards",
+    "name": "Pius Suter"
+   },
+   "8480023": {
+    "first_name": "Robert",
+    "last_name": "Thomas",
+    "position": "C",
+    "group": "forwards",
+    "name": "Robert Thomas"
+   },
+   "8480281": {
+    "first_name": "Alexey",
+    "last_name": "Toropchenko",
+    "position": "R",
+    "group": "forwards",
+    "name": "Alexey Toropchenko"
+   },
+   "8482111": {
+    "first_name": "Justin",
+    "last_name": "Barron",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Justin Barron"
+   },
+   "8481598": {
+    "first_name": "Philip",
+    "last_name": "Broberg",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Philip Broberg"
+   },
+   "8478443": {
+    "first_name": "Brandon",
+    "last_name": "Carlo",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Brandon Carlo"
+   },
+   "8475764": {
+    "first_name": "Cam",
+    "last_name": "Fowler",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Cam Fowler"
+   },
+   "8482733": {
+    "first_name": "Logan",
+    "last_name": "Mailloux",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Logan Mailloux"
+   },
+   "8476892": {
+    "first_name": "Colton",
+    "last_name": "Parayko",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Colton Parayko"
+   },
+   "8480157": {
+    "first_name": "Calle",
+    "last_name": "Rosen",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Calle Rosen"
+   },
+   "8481006": {
+    "first_name": "Tyler",
+    "last_name": "Tucker",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Tyler Tucker"
+   },
+   "8476412": {
+    "first_name": "Jordan",
+    "last_name": "Binnington",
+    "position": "G",
+    "group": "goalies",
+    "name": "Jordan Binnington"
+   },
+   "8480981": {
+    "first_name": "Joel",
+    "last_name": "Hofer",
+    "position": "G",
+    "group": "goalies",
+    "name": "Joel Hofer"
+   }
+  },
+  "TBL": {
+   "8481720": {
+    "first_name": "Nick",
+    "last_name": "Abruzzese",
+    "position": "C",
+    "group": "forwards",
+    "name": "Nick Abruzzese"
+   },
+   "8478519": {
+    "first_name": "Anthony",
+    "last_name": "Cirelli",
+    "position": "C",
+    "group": "forwards",
+    "name": "Anthony Cirelli"
+   },
+   "8483447": {
+    "first_name": "Conor",
+    "last_name": "Geekie",
+    "position": "C",
+    "group": "forwards",
+    "name": "Conor Geekie"
+   },
+   "8476878": {
+    "first_name": "Zemgus",
+    "last_name": "Girgensons",
+    "position": "C",
+    "group": "forwards",
+    "name": "Zemgus Girgensons"
+   },
+   "8482201": {
+    "first_name": "Gage",
+    "last_name": "Goncalves",
+    "position": "C",
+    "group": "forwards",
+    "name": "Gage Goncalves"
+   },
+   "8476826": {
+    "first_name": "Yanni",
+    "last_name": "Gourde",
+    "position": "C",
+    "group": "forwards",
+    "name": "Yanni Gourde"
+   },
+   "8477404": {
+    "first_name": "Jake",
+    "last_name": "Guentzel",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jake Guentzel"
+   },
+   "8479542": {
+    "first_name": "Brandon",
+    "last_name": "Hagel",
+    "position": "L",
+    "group": "forwards",
+    "name": "Brandon Hagel"
+   },
+   "8480995": {
+    "first_name": "Pontus",
+    "last_name": "Holmberg",
+    "position": "R",
+    "group": "forwards",
+    "name": "Pontus Holmberg"
+   },
+   "8476453": {
+    "first_name": "Nikita",
+    "last_name": "Kucherov",
+    "position": "R",
+    "group": "forwards",
+    "name": "Nikita Kucherov"
+   },
+   "8482518": {
+    "first_name": "Lucas",
+    "last_name": "Mercuri",
+    "position": "C",
+    "group": "forwards",
+    "name": "Lucas Mercuri"
+   },
+   "8481624": {
+    "first_name": "Ilya",
+    "last_name": "Mikheyev",
+    "position": "R",
+    "group": "forwards",
+    "name": "Ilya Mikheyev"
+   },
+   "8484770": {
+    "first_name": "Sam",
+    "last_name": "O'Reilly",
+    "position": "R",
+    "group": "forwards",
+    "name": "Sam O'Reilly"
+   },
+   "8481592": {
+    "first_name": "Jakob",
+    "last_name": "Pelletier",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jakob Pelletier"
+   },
+   "8478010": {
+    "first_name": "Brayden",
+    "last_name": "Point",
+    "position": "C",
+    "group": "forwards",
+    "name": "Brayden Point"
+   },
+   "8477149": {
+    "first_name": "Scott",
+    "last_name": "Sabourin",
+    "position": "R",
+    "group": "forwards",
+    "name": "Scott Sabourin"
+   },
+   "8479705": {
+    "first_name": "Jeffrey",
+    "last_name": "Viel",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jeffrey Viel"
+   },
+   "8474590": {
+    "first_name": "John",
+    "last_name": "Carlson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "John Carlson"
+   },
+   "8478416": {
+    "first_name": "Erik",
+    "last_name": "Cernak",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Erik Cernak"
+   },
+   "8481719": {
+    "first_name": "Max",
+    "last_name": "Crozier",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Max Crozier"
+   },
+   "8480426": {
+    "first_name": "Charle-Edouard",
+    "last_name": "D'Astous",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Charle-Edouard D'Astous"
+   },
+   "8475167": {
+    "first_name": "Victor",
+    "last_name": "Hedman",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Victor Hedman"
+   },
+   "8482929": {
+    "first_name": "Emil",
+    "last_name": "Lilleberg",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Emil Lilleberg"
+   },
+   "8474151": {
+    "first_name": "Ryan",
+    "last_name": "McDonagh",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ryan McDonagh"
+   },
+   "8482655": {
+    "first_name": "J.J.",
+    "last_name": "Moser",
+    "position": "D",
+    "group": "defensemen",
+    "name": "J.J. Moser"
+   },
+   "8483710": {
+    "first_name": "Dennis",
+    "last_name": "Hildeby",
+    "position": "G",
+    "group": "goalies",
+    "name": "Dennis Hildeby"
+   },
+   "8476883": {
+    "first_name": "Andrei",
+    "last_name": "Vasilevskiy",
+    "position": "G",
+    "group": "goalies",
+    "name": "Andrei Vasilevskiy"
+   }
+  },
+  "TOR": {
+   "8476927": {
+    "first_name": "Teddy",
+    "last_name": "Blueger",
+    "position": "C",
+    "group": "forwards",
+    "name": "Teddy Blueger"
+   },
+   "8484158": {
+    "first_name": "Easton",
+    "last_name": "Cowan",
+    "position": "R",
+    "group": "forwards",
+    "name": "Easton Cowan"
+   },
+   "8479520": {
+    "first_name": "Brandon",
+    "last_name": "Duhaime",
+    "position": "L",
+    "group": "forwards",
+    "name": "Brandon Duhaime"
+   },
+   "8478057": {
+    "first_name": "Dakota",
+    "last_name": "Joshua",
+    "position": "C",
+    "group": "forwards",
+    "name": "Dakota Joshua"
+   },
+   "8479772": {
+    "first_name": "Zack",
+    "last_name": "MacEwen",
+    "position": "R",
+    "group": "forwards",
+    "name": "Zack MacEwen"
+   },
+   "8480893": {
+    "first_name": "Kirill",
+    "last_name": "Marchenko",
+    "position": "R",
+    "group": "forwards",
+    "name": "Kirill Marchenko"
+   },
+   "8479318": {
+    "first_name": "Auston",
+    "last_name": "Matthews",
+    "position": "C",
+    "group": "forwards",
+    "name": "Auston Matthews"
+   },
+   "8486067": {
+    "first_name": "Gavin",
+    "last_name": "McKenna",
+    "position": "L",
+    "group": "forwards",
+    "name": "Gavin McKenna"
+   },
+   "8477939": {
+    "first_name": "William",
+    "last_name": "Nylander",
+    "position": "R",
+    "group": "forwards",
+    "name": "William Nylander"
+   },
+   "8477426": {
+    "first_name": "Nick",
+    "last_name": "Paul",
+    "position": "L",
+    "group": "forwards",
+    "name": "Nick Paul"
+   },
+   "8478458": {
+    "first_name": "Jack",
+    "last_name": "Roslovic",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jack Roslovic"
+   },
+   "8476925": {
+    "first_name": "Colton",
+    "last_name": "Sissons",
+    "position": "C",
+    "group": "forwards",
+    "name": "Colton Sissons"
+   },
+   "8475166": {
+    "first_name": "John",
+    "last_name": "Tavares",
+    "position": "C",
+    "group": "forwards",
+    "name": "John Tavares"
+   },
+   "8477425": {
+    "first_name": "Miles",
+    "last_name": "Wood",
+    "position": "L",
+    "group": "forwards",
+    "name": "Miles Wood"
+   },
+   "8483565": {
+    "first_name": "Nick",
+    "last_name": "Blankenburg",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Nick Blankenburg"
+   },
+   "8484805": {
+    "first_name": "Ben",
+    "last_name": "Danford",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ben Danford"
+   },
+   "8475171": {
+    "first_name": "Oliver",
+    "last_name": "Ekman-Larsson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Oliver Ekman-Larsson"
+   },
+   "8476931": {
+    "first_name": "Jake",
+    "last_name": "McCabe",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jake McCabe"
+   },
+   "8477541": {
+    "first_name": "Dakota",
+    "last_name": "Mermis",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Dakota Mermis"
+   },
+   "8478178": {
+    "first_name": "Darren",
+    "last_name": "Raddysh",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Darren Raddysh"
+   },
+   "8476853": {
+    "first_name": "Morgan",
+    "last_name": "Rielly",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Morgan Rielly"
+   },
+   "8483546": {
+    "first_name": "Marshall",
+    "last_name": "Rifai",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Marshall Rifai"
+   },
+   "8479442": {
+    "first_name": "Troy",
+    "last_name": "Stecher",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Troy Stecher"
+   },
+   "8475690": {
+    "first_name": "Chris",
+    "last_name": "Tanev",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Chris Tanev"
+   },
+   "8475683": {
+    "first_name": "Sergei",
+    "last_name": "Bobrovsky",
+    "position": "G",
+    "group": "goalies",
+    "name": "Sergei Bobrovsky"
+   },
+   "8476932": {
+    "first_name": "Anthony",
+    "last_name": "Stolarz",
+    "position": "G",
+    "group": "goalies",
+    "name": "Anthony Stolarz"
+   }
+  },
+  "UTA": {
+   "8485594": {
+    "first_name": "Yegor",
+    "last_name": "Borikov",
+    "position": "R",
+    "group": "forwards",
+    "name": "Yegor Borikov"
+   },
+   "8479619": {
+    "first_name": "Michael",
+    "last_name": "Carcone",
+    "position": "L",
+    "group": "forwards",
+    "name": "Michael Carcone"
+   },
+   "8483431": {
+    "first_name": "Logan",
+    "last_name": "Cooley",
+    "position": "C",
+    "group": "forwards",
+    "name": "Logan Cooley"
+   },
+   "8478474": {
+    "first_name": "Lawson",
+    "last_name": "Crouse",
+    "position": "L",
+    "group": "forwards",
+    "name": "Lawson Crouse"
+   },
+   "8482699": {
+    "first_name": "Dylan",
+    "last_name": "Guenther",
+    "position": "R",
+    "group": "forwards",
+    "name": "Dylan Guenther"
+   },
+   "8480849": {
+    "first_name": "Barrett",
+    "last_name": "Hayton",
+    "position": "C",
+    "group": "forwards",
+    "name": "Barrett Hayton"
+   },
+   "8479343": {
+    "first_name": "Clayton",
+    "last_name": "Keller",
+    "position": "R",
+    "group": "forwards",
+    "name": "Clayton Keller"
+   },
+   "8475314": {
+    "first_name": "Anders",
+    "last_name": "Lee",
+    "position": "L",
+    "group": "forwards",
+    "name": "Anders Lee"
+   },
+   "8480855": {
+    "first_name": "Jack",
+    "last_name": "McBain",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jack McBain"
+   },
+   "8477070": {
+    "first_name": "Liam",
+    "last_name": "O'Brien",
+    "position": "C",
+    "group": "forwards",
+    "name": "Liam O'Brien"
+   },
+   "8477951": {
+    "first_name": "Nick",
+    "last_name": "Schmaltz",
+    "position": "C",
+    "group": "forwards",
+    "name": "Nick Schmaltz"
+   },
+   "8478831": {
+    "first_name": "Kevin",
+    "last_name": "Stenlund",
+    "position": "C",
+    "group": "forwards",
+    "name": "Kevin Stenlund"
+   },
+   "8476389": {
+    "first_name": "Vincent",
+    "last_name": "Trocheck",
+    "position": "C",
+    "group": "forwards",
+    "name": "Vincent Trocheck"
+   },
+   "8479977": {
+    "first_name": "Kailer",
+    "last_name": "Yamamoto",
+    "position": "R",
+    "group": "forwards",
+    "name": "Kailer Yamamoto"
+   },
+   "8480084": {
+    "first_name": "Nick",
+    "last_name": "DeSimone",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Nick DeSimone"
+   },
+   "8481708": {
+    "first_name": "Zac",
+    "last_name": "Jones",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Zac Jones"
+   },
+   "8483472": {
+    "first_name": "Maveric",
+    "last_name": "Lamoureux",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Maveric Lamoureux"
+   },
+   "8478507": {
+    "first_name": "John",
+    "last_name": "Marino",
+    "position": "D",
+    "group": "defensemen",
+    "name": "John Marino"
+   },
+   "8479369": {
+    "first_name": "Andrew",
+    "last_name": "Peeke",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Andrew Peeke"
+   },
+   "8477220": {
+    "first_name": "Nate",
+    "last_name": "Schmidt",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Nate Schmidt"
+   },
+   "8479410": {
+    "first_name": "Mikhail",
+    "last_name": "Sergachev",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Mikhail Sergachev"
+   },
+   "8484386": {
+    "first_name": "Dmitri",
+    "last_name": "Simashev",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Dmitri Simashev"
+   },
+   "8477346": {
+    "first_name": "MacKenzie",
+    "last_name": "Weegar",
+    "position": "D",
+    "group": "defensemen",
+    "name": "MacKenzie Weegar"
+   },
+   "8482657": {
+    "first_name": "Sebastian",
+    "last_name": "Cossa",
+    "position": "G",
+    "group": "goalies",
+    "name": "Sebastian Cossa"
+   },
+   "8478872": {
+    "first_name": "Karel",
+    "last_name": "Vejmelka",
+    "position": "G",
+    "group": "goalies",
+    "name": "Karel Vejmelka"
+   }
+  },
+  "VAN": {
+   "8483395": {
+    "first_name": "Arshdeep",
+    "last_name": "Bains",
+    "position": "L",
+    "group": "forwards",
+    "name": "Arshdeep Bains"
+   },
+   "8478444": {
+    "first_name": "Brock",
+    "last_name": "Boeser",
+    "position": "R",
+    "group": "forwards",
+    "name": "Brock Boeser"
+   },
+   "8480078": {
+    "first_name": "Filip",
+    "last_name": "Chytil",
+    "position": "C",
+    "group": "forwards",
+    "name": "Filip Chytil"
+   },
+   "8481032": {
+    "first_name": "Paul",
+    "last_name": "Cotter",
+    "position": "L",
+    "group": "forwards",
+    "name": "Paul Cotter"
+   },
+   "8478498": {
+    "first_name": "Jake",
+    "last_name": "DeBrusk",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jake DeBrusk"
+   },
+   "8475848": {
+    "first_name": "Brendan",
+    "last_name": "Gallagher",
+    "position": "R",
+    "group": "forwards",
+    "name": "Brendan Gallagher"
+   },
+   "8481024": {
+    "first_name": "Linus",
+    "last_name": "Karlsson",
+    "position": "C",
+    "group": "forwards",
+    "name": "Linus Karlsson"
+   },
+   "8483476": {
+    "first_name": "Jonathan",
+    "last_name": "Lekkerimäki",
+    "position": "R",
+    "group": "forwards",
+    "name": "Jonathan Lekkerimäki"
+   },
+   "8484406": {
+    "first_name": "Ty",
+    "last_name": "Mueller",
+    "position": "C",
+    "group": "forwards",
+    "name": "Ty Mueller"
+   },
+   "8482055": {
+    "first_name": "Drew",
+    "last_name": "O'Connor",
+    "position": "L",
+    "group": "forwards",
+    "name": "Drew O'Connor"
+   },
+   "8483499": {
+    "first_name": "Liam",
+    "last_name": "Ohgren",
+    "position": "L",
+    "group": "forwards",
+    "name": "Liam Ohgren"
+   },
+   "8480012": {
+    "first_name": "Elias",
+    "last_name": "Pettersson",
+    "position": "C",
+    "group": "forwards",
+    "name": "Elias Pettersson"
+   },
+   "8484901": {
+    "first_name": "Jacob",
+    "last_name": "Quillan",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jacob Quillan"
+   },
+   "8481133": {
+    "first_name": "Cole",
+    "last_name": "Reinhardt",
+    "position": "L",
+    "group": "forwards",
+    "name": "Cole Reinhardt"
+   },
+   "8482079": {
+    "first_name": "Marco",
+    "last_name": "Rossi",
+    "position": "C",
+    "group": "forwards",
+    "name": "Marco Rossi"
+   },
+   "8481163": {
+    "first_name": "Chase",
+    "last_name": "Wouters",
+    "position": "C",
+    "group": "forwards",
+    "name": "Chase Wouters"
+   },
+   "8478465": {
+    "first_name": "Guillaume",
+    "last_name": "Brisebois",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Guillaume Brisebois"
+   },
+   "8484798": {
+    "first_name": "Zeev",
+    "last_name": "Buium",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Zeev Buium"
+   },
+   "8480075": {
+    "first_name": "Cameron",
+    "last_name": "Crotty",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Cameron Crotty"
+   },
+   "8479425": {
+    "first_name": "Filip",
+    "last_name": "Hronek",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Filip Hronek"
+   },
+   "8483467": {
+    "first_name": "Kirill",
+    "last_name": "Kudryavtsev",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Kirill Kudryavtsev"
+   },
+   "8476467": {
+    "first_name": "Jamie",
+    "last_name": "Oleksiak",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jamie Oleksiak"
+   },
+   "8483678": {
+    "first_name": "Elias",
+    "last_name": "Pettersson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Elias Pettersson"
+   },
+   "8474568": {
+    "first_name": "Luke",
+    "last_name": "Schenn",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Luke Schenn"
+   },
+   "8484240": {
+    "first_name": "Tom",
+    "last_name": "Willander",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Tom Willander"
+   },
+   "8477967": {
+    "first_name": "Thatcher",
+    "last_name": "Demko",
+    "position": "G",
+    "group": "goalies",
+    "name": "Thatcher Demko"
+   },
+   "8480947": {
+    "first_name": "Kevin",
+    "last_name": "Lankinen",
+    "position": "G",
+    "group": "goalies",
+    "name": "Kevin Lankinen"
+   },
+   "8482447": {
+    "first_name": "Leevi",
+    "last_name": "Meriläinen",
+    "position": "G",
+    "group": "goalies",
+    "name": "Leevi Meriläinen"
+   }
+  },
+  "VGK": {
+   "8477964": {
+    "first_name": "Ivan",
+    "last_name": "Barbashev",
+    "position": "L",
+    "group": "forwards",
+    "name": "Ivan Barbashev"
+   },
+   "8483890": {
+    "first_name": "Braeden",
+    "last_name": "Bowman",
+    "position": "R",
+    "group": "forwards",
+    "name": "Braeden Bowman"
+   },
+   "8484803": {
+    "first_name": "Trevor",
+    "last_name": "Connelly",
+    "position": "L",
+    "group": "forwards",
+    "name": "Trevor Connelly"
+   },
+   "8475343": {
+    "first_name": "Nic",
+    "last_name": "Dowd",
+    "position": "C",
+    "group": "forwards",
+    "name": "Nic Dowd"
+   },
+   "8478403": {
+    "first_name": "Jack",
+    "last_name": "Eichel",
+    "position": "C",
+    "group": "forwards",
+    "name": "Jack Eichel"
+   },
+   "8483553": {
+    "first_name": "Marc",
+    "last_name": "Gatcomb",
+    "position": "C",
+    "group": "forwards",
+    "name": "Marc Gatcomb"
+   },
+   "8476881": {
+    "first_name": "Tomas",
+    "last_name": "Hertl",
+    "position": "C",
+    "group": "forwards",
+    "name": "Tomas Hertl"
+   },
+   "8479353": {
+    "first_name": "Brett",
+    "last_name": "Howden",
+    "position": "C",
+    "group": "forwards",
+    "name": "Brett Howden"
+   },
+   "8476448": {
+    "first_name": "William",
+    "last_name": "Karlsson",
+    "position": "C",
+    "group": "forwards",
+    "name": "William Karlsson"
+   },
+   "8481534": {
+    "first_name": "Raphael",
+    "last_name": "Lavoie",
+    "position": "C",
+    "group": "forwards",
+    "name": "Raphael Lavoie"
+   },
+   "8478483": {
+    "first_name": "Mitch",
+    "last_name": "Marner",
+    "position": "R",
+    "group": "forwards",
+    "name": "Mitch Marner"
+   },
+   "8478109": {
+    "first_name": "Victor",
+    "last_name": "Olofsson",
+    "position": "L",
+    "group": "forwards",
+    "name": "Victor Olofsson"
+   },
+   "8480007": {
+    "first_name": "Jonas",
+    "last_name": "Rondbjerg",
+    "position": "R",
+    "group": "forwards",
+    "name": "Jonas Rondbjerg"
+   },
+   "8475913": {
+    "first_name": "Mark",
+    "last_name": "Stone",
+    "position": "R",
+    "group": "forwards",
+    "name": "Mark Stone"
+   },
+   "8478397": {
+    "first_name": "Rasmus",
+    "last_name": "Andersson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Rasmus Andersson"
+   },
+   "8479639": {
+    "first_name": "Dylan",
+    "last_name": "Coghlan",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Dylan Coghlan"
+   },
+   "8478396": {
+    "first_name": "Noah",
+    "last_name": "Hanifin",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Noah Hanifin"
+   },
+   "8478468": {
+    "first_name": "Jeremy",
+    "last_name": "Lauzon",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jeremy Lauzon"
+   },
+   "8475188": {
+    "first_name": "Brayden",
+    "last_name": "McNabb",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Brayden McNabb"
+   },
+   "8477447": {
+    "first_name": "Shea",
+    "last_name": "Theodore",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Shea Theodore"
+   },
+   "8478450": {
+    "first_name": "Parker",
+    "last_name": "Wotherspoon",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Parker Wotherspoon"
+   },
+   "8479394": {
+    "first_name": "Carter",
+    "last_name": "Hart",
+    "position": "G",
+    "group": "goalies",
+    "name": "Carter Hart"
+   },
+   "8478499": {
+    "first_name": "Adin",
+    "last_name": "Hill",
+    "position": "G",
+    "group": "goalies",
+    "name": "Adin Hill"
+   }
+  },
+  "WPG": {
+   "8480289": {
+    "first_name": "Morgan",
+    "last_name": "Barron",
+    "position": "C",
+    "group": "forwards",
+    "name": "Morgan Barron"
+   },
+   "8486025": {
+    "first_name": "Viggo",
+    "last_name": "Björck",
+    "position": "C",
+    "group": "forwards",
+    "name": "Viggo Björck"
+   },
+   "8478398": {
+    "first_name": "Kyle",
+    "last_name": "Connor",
+    "position": "L",
+    "group": "forwards",
+    "name": "Kyle Connor"
+   },
+   "8480113": {
+    "first_name": "Alex",
+    "last_name": "Iafallo",
+    "position": "L",
+    "group": "forwards",
+    "name": "Alex Iafallo"
+   },
+   "8481043": {
+    "first_name": "Cole",
+    "last_name": "Koepke",
+    "position": "L",
+    "group": "forwards",
+    "name": "Cole Koepke"
+   },
+   "8476392": {
+    "first_name": "Adam",
+    "last_name": "Lowry",
+    "position": "C",
+    "group": "forwards",
+    "name": "Adam Lowry"
+   },
+   "8482110": {
+    "first_name": "Dawson",
+    "last_name": "Mercer",
+    "position": "C",
+    "group": "forwards",
+    "name": "Dawson Mercer"
+   },
+   "8476480": {
+    "first_name": "Vladislav",
+    "last_name": "Namestnikov",
+    "position": "C",
+    "group": "forwards",
+    "name": "Vladislav Namestnikov"
+   },
+   "8482149": {
+    "first_name": "Cole",
+    "last_name": "Perfetti",
+    "position": "C",
+    "group": "forwards",
+    "name": "Cole Perfetti"
+   },
+   "8482765": {
+    "first_name": "Isak",
+    "last_name": "Rosen",
+    "position": "R",
+    "group": "forwards",
+    "name": "Isak Rosen"
+   },
+   "8476460": {
+    "first_name": "Mark",
+    "last_name": "Scheifele",
+    "position": "C",
+    "group": "forwards",
+    "name": "Mark Scheifele"
+   },
+   "8480014": {
+    "first_name": "Gabriel",
+    "last_name": "Vilardi",
+    "position": "C",
+    "group": "forwards",
+    "name": "Gabriel Vilardi"
+   },
+   "8484242": {
+    "first_name": "Brayden",
+    "last_name": "Yager",
+    "position": "C",
+    "group": "forwards",
+    "name": "Brayden Yager"
+   },
+   "8482459": {
+    "first_name": "Tyrel",
+    "last_name": "Bauer",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Tyrel Bauer"
+   },
+   "8476331": {
+    "first_name": "Dylan",
+    "last_name": "DeMelo",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Dylan DeMelo"
+   },
+   "8479983": {
+    "first_name": "Mario",
+    "last_name": "Ferraro",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Mario Ferraro"
+   },
+   "8477938": {
+    "first_name": "Haydn",
+    "last_name": "Fleury",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Haydn Fleury"
+   },
+   "8477504": {
+    "first_name": "Josh",
+    "last_name": "Morrissey",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Josh Morrissey"
+   },
+   "8480145": {
+    "first_name": "Neal",
+    "last_name": "Pionk",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Neal Pionk"
+   },
+   "8483510": {
+    "first_name": "Elias",
+    "last_name": "Salomonsson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Elias Salomonsson"
+   },
+   "8480049": {
+    "first_name": "Dylan",
+    "last_name": "Samberg",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Dylan Samberg"
+   },
+   "8481567": {
+    "first_name": "Henry",
+    "last_name": "Thrun",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Henry Thrun"
+   },
+   "8482076": {
+    "first_name": "Nico",
+    "last_name": "Daws",
+    "position": "G",
+    "group": "goalies",
+    "name": "Nico Daws"
+   },
+   "8479973": {
+    "first_name": "Stuart",
+    "last_name": "Skinner",
+    "position": "G",
+    "group": "goalies",
+    "name": "Stuart Skinner"
+   }
+  },
+  "WSH": {
+   "8478463": {
+    "first_name": "Anthony",
+    "last_name": "Beauvillier",
+    "position": "R",
+    "group": "forwards",
+    "name": "Anthony Beauvillier"
+   },
+   "8479400": {
+    "first_name": "Pierre-Luc",
+    "last_name": "Dubois",
+    "position": "C",
+    "group": "forwards",
+    "name": "Pierre-Luc Dubois"
+   },
+   "8483573": {
+    "first_name": "Ethen",
+    "last_name": "Frank",
+    "position": "R",
+    "group": "forwards",
+    "name": "Ethen Frank"
+   },
+   "8476432": {
+    "first_name": "Boone",
+    "last_name": "Jenner",
+    "position": "C",
+    "group": "forwards",
+    "name": "Boone Jenner"
+   },
+   "8479385": {
+    "first_name": "Jordan",
+    "last_name": "Kyrou",
+    "position": "R",
+    "group": "forwards",
+    "name": "Jordan Kyrou"
+   },
+   "8484186": {
+    "first_name": "Ryan",
+    "last_name": "Leonard",
+    "position": "R",
+    "group": "forwards",
+    "name": "Ryan Leonard"
+   },
+   "8483491": {
+    "first_name": "Ivan",
+    "last_name": "Miroshnichenko",
+    "position": "L",
+    "group": "forwards",
+    "name": "Ivan Miroshnichenko"
+   },
+   "8471214": {
+    "first_name": "Alex",
+    "last_name": "Ovechkin",
+    "position": "L",
+    "group": "forwards",
+    "name": "Alex Ovechkin"
+   },
+   "8481656": {
+    "first_name": "Aliaksei",
+    "last_name": "Protas",
+    "position": "L",
+    "group": "forwards",
+    "name": "Aliaksei Protas"
+   },
+   "8484999": {
+    "first_name": "Ilya",
+    "last_name": "Protas",
+    "position": "L",
+    "group": "forwards",
+    "name": "Ilya Protas"
+   },
+   "8482088": {
+    "first_name": "Justin",
+    "last_name": "Sourdif",
+    "position": "C",
+    "group": "forwards",
+    "name": "Justin Sourdif"
+   },
+   "8478440": {
+    "first_name": "Dylan",
+    "last_name": "Strome",
+    "position": "C",
+    "group": "forwards",
+    "name": "Dylan Strome"
+   },
+   "8477949": {
+    "first_name": "Alex",
+    "last_name": "Tuch",
+    "position": "R",
+    "group": "forwards",
+    "name": "Alex Tuch"
+   },
+   "8476880": {
+    "first_name": "Tom",
+    "last_name": "Wilson",
+    "position": "R",
+    "group": "forwards",
+    "name": "Tom Wilson"
+   },
+   "8483430": {
+    "first_name": "Ryan",
+    "last_name": "Chesley",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ryan Chesley"
+   },
+   "8479345": {
+    "first_name": "Jakob",
+    "last_name": "Chychrun",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jakob Chychrun"
+   },
+   "8479576": {
+    "first_name": "Vincent",
+    "last_name": "Desharnais",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Vincent Desharnais"
+   },
+   "8480796": {
+    "first_name": "Martin",
+    "last_name": "Fehérváry",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Martin Fehérváry"
+   },
+   "8484873": {
+    "first_name": "Cole",
+    "last_name": "Hutson",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Cole Hutson"
+   },
+   "8480043": {
+    "first_name": "Timothy",
+    "last_name": "Liljegren",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Timothy Liljegren"
+   },
+   "8478911": {
+    "first_name": "Matt",
+    "last_name": "Roy",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Matt Roy"
+   },
+   "8480873": {
+    "first_name": "Rasmus",
+    "last_name": "Sandin",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Rasmus Sandin"
+   },
+   "8481030": {
+    "first_name": "Jack",
+    "last_name": "St. Ivany",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jack St. Ivany"
+   },
+   "8479292": {
+    "first_name": "Charlie",
+    "last_name": "Lindgren",
+    "position": "G",
+    "group": "goalies",
+    "name": "Charlie Lindgren"
+   },
+   "8483532": {
+    "first_name": "Clay",
+    "last_name": "Stevenson",
+    "position": "G",
+    "group": "goalies",
+    "name": "Clay Stevenson"
+   },
+   "8480313": {
+    "first_name": "Logan",
+    "last_name": "Thompson",
+    "position": "G",
+    "group": "goalies",
+    "name": "Logan Thompson"
+   }
+  }
+ }
+}

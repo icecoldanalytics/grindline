@@ -556,8 +556,8 @@
       "home_ml_best": -107,
       "price_source": "live_06:00_MT",
       "graded": true,
-      "away_starter": null,
-      "goalie_bucket": null,
+      "away_starter": "C. Lindgren",
+      "goalie_bucket": "backup",
       "away_score": 4,
       "home_score": 3,
       "fade_won": false
@@ -640,9 +640,12 @@
       "home_ml_avg": 110.0,
       "home_ml_best": 112,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "S. Wedgewood",
+      "goalie_bucket": "backup",
+      "away_score": 2,
+      "home_score": 7,
+      "fade_won": true
     },
     {
       "date": "2026-11-03",
@@ -654,9 +657,12 @@
       "home_ml_avg": -258.0,
       "home_ml_best": -245,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "J. Gibson",
+      "goalie_bucket": "number_one",
+      "away_score": 2,
+      "home_score": 4,
+      "fade_won": true
     },
     {
       "date": "2026-11-03",
@@ -668,9 +674,12 @@
       "home_ml_avg": -107.3,
       "home_ml_best": -103,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "A. Hill",
+      "goalie_bucket": "backup",
+      "away_score": 3,
+      "home_score": 2,
+      "fade_won": false
     },
     {
       "date": "2026-11-05",
@@ -682,9 +691,12 @@
       "home_ml_avg": -411.9,
       "home_ml_best": -390,
       "price_source": "live_06:00_MT",
-      "graded": false,
+      "graded": true,
       "away_starter": "A. Soderblom",
-      "goalie_bucket": "backup"
+      "goalie_bucket": "backup",
+      "away_score": 1,
+      "home_score": 4,
+      "fade_won": true
     },
     {
       "date": "2026-11-06",
@@ -696,9 +708,12 @@
       "home_ml_avg": -125.6,
       "home_ml_best": -120,
       "price_source": "live_06:00_MT",
-      "graded": false,
+      "graded": true,
       "away_starter": "L. Dostal",
-      "goalie_bucket": "number_one"
+      "goalie_bucket": "number_one",
+      "away_score": 5,
+      "home_score": 3,
+      "fade_won": false
     },
     {
       "date": "2026-11-06",
@@ -710,9 +725,12 @@
       "home_ml_avg": -172.4,
       "home_ml_best": -169,
       "price_source": "live_06:00_MT",
-      "graded": false,
+      "graded": true,
       "away_starter": "J. Greaves",
-      "goalie_bucket": "number_one"
+      "goalie_bucket": "number_one",
+      "away_score": 2,
+      "home_score": 5,
+      "fade_won": true
     },
     {
       "date": "2026-11-07",
@@ -724,9 +742,12 @@
       "home_ml_avg": -299.5,
       "home_ml_best": -290,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "A. Nedeljkovic",
+      "goalie_bucket": "backup",
+      "away_score": 3,
+      "home_score": 4,
+      "fade_won": true
     },
     {
       "date": "2026-11-08",
@@ -738,9 +759,12 @@
       "home_ml_avg": -137.4,
       "home_ml_best": -132,
       "price_source": "live_06:00_MT",
-      "graded": false,
+      "graded": true,
       "away_starter": "J. Markstrom",
-      "goalie_bucket": "number_one"
+      "goalie_bucket": "number_one",
+      "away_score": 1,
+      "home_score": 4,
+      "fade_won": true
     },
     {
       "date": "2026-11-08",
@@ -752,9 +776,12 @@
       "home_ml_avg": -120.8,
       "home_ml_best": -119,
       "price_source": "live_06:00_MT",
-      "graded": false,
+      "graded": true,
       "away_starter": "A. Silovs",
-      "goalie_bucket": "number_one"
+      "goalie_bucket": "number_one",
+      "away_score": 2,
+      "home_score": 5,
+      "fade_won": true
     },
     {
       "date": "2026-11-08",
@@ -766,9 +793,12 @@
       "home_ml_avg": 122.5,
       "home_ml_best": 128,
       "price_source": "live_06:00_MT",
-      "graded": false,
+      "graded": true,
       "away_starter": "A. Vasilevskiy",
-      "goalie_bucket": "number_one"
+      "goalie_bucket": "number_one",
+      "away_score": 3,
+      "home_score": 4,
+      "fade_won": true
     },
     {
       "date": "2026-11-09",
@@ -780,9 +810,12 @@
       "home_ml_avg": 115.1,
       "home_ml_best": 118,
       "price_source": "live_06:00_MT",
-      "graded": false,
+      "graded": true,
       "away_starter": "J. Woll",
-      "goalie_bucket": "backup"
+      "goalie_bucket": "backup",
+      "away_score": 3,
+      "home_score": 1,
+      "fade_won": false
     },
     {
       "date": "2026-11-11",
@@ -794,9 +827,12 @@
       "home_ml_avg": -146.4,
       "home_ml_best": -141,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "J. Annunen",
+      "goalie_bucket": "backup",
+      "away_score": 4,
+      "home_score": 2,
+      "fade_won": false
     },
     {
       "date": "2026-11-16",
@@ -808,9 +844,12 @@
       "home_ml_avg": -335.5,
       "home_ml_best": -325,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "N. Tolopilo",
+      "goalie_bucket": "backup",
+      "away_score": 3,
+      "home_score": 2,
+      "fade_won": false
     },
     {
       "date": "2026-11-18",
@@ -822,9 +861,12 @@
       "home_ml_avg": -107.8,
       "home_ml_best": -101,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "J. Swayman",
+      "goalie_bucket": "number_one",
+      "away_score": 4,
+      "home_score": 1,
+      "fade_won": false
     },
     {
       "date": "2026-11-19",
@@ -836,9 +878,12 @@
       "home_ml_avg": -274.0,
       "home_ml_best": -260,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "J. Dobes",
+      "goalie_bucket": "backup",
+      "away_score": 2,
+      "home_score": 1,
+      "fade_won": false
     },
     {
       "date": "2026-11-22",
@@ -850,9 +895,12 @@
       "home_ml_avg": -203.6,
       "home_ml_best": -194,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "U. Luukkonen",
+      "goalie_bucket": "number_one",
+      "away_score": 6,
+      "home_score": 2,
+      "fade_won": false
     },
     {
       "date": "2026-11-22",
@@ -864,9 +912,12 @@
       "home_ml_avg": 132.8,
       "home_ml_best": 136,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "B. Bussi",
+      "goalie_bucket": "backup",
+      "away_score": 5,
+      "home_score": 2,
+      "fade_won": false
     },
     {
       "date": "2026-11-22",
@@ -878,9 +929,12 @@
       "home_ml_avg": -221.1,
       "home_ml_best": -210,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "A. Silovs",
+      "goalie_bucket": "number_one",
+      "away_score": 0,
+      "home_score": 1,
+      "fade_won": true
     },
     {
       "date": "2026-11-28",
@@ -892,9 +946,12 @@
       "home_ml_avg": -263.1,
       "home_ml_best": -254,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "S. Ersson",
+      "goalie_bucket": "backup",
+      "away_score": 2,
+      "home_score": 3,
+      "fade_won": true
     },
     {
       "date": "2026-11-30",
@@ -906,9 +963,12 @@
       "home_ml_avg": -280.7,
       "home_ml_best": -255,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "D. Commesso",
+      "goalie_bucket": "backup",
+      "away_score": 3,
+      "home_score": 2,
+      "fade_won": false
     },
     {
       "date": "2026-12-03",
@@ -920,9 +980,12 @@
       "home_ml_avg": -186.2,
       "home_ml_best": -180,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "S. Cossa",
+      "goalie_bucket": "backup",
+      "away_score": 1,
+      "home_score": 6,
+      "fade_won": true
     },
     {
       "date": "2026-12-04",
@@ -934,9 +997,12 @@
       "home_ml_avg": 173.8,
       "home_ml_best": 180,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "C. Ellis",
+      "goalie_bucket": "backup",
+      "away_score": 6,
+      "home_score": 4,
+      "fade_won": false
     },
     {
       "date": "2026-12-04",
@@ -948,9 +1014,12 @@
       "home_ml_avg": -279.2,
       "home_ml_best": -252,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "D. Commesso",
+      "goalie_bucket": "backup",
+      "away_score": 0,
+      "home_score": 3,
+      "fade_won": true
     },
     {
       "date": "2026-12-04",
@@ -962,9 +1031,12 @@
       "home_ml_avg": -190.0,
       "home_ml_best": -185,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "J. Daccord",
+      "goalie_bucket": "number_one",
+      "away_score": 4,
+      "home_score": 7,
+      "fade_won": true
     },
     {
       "date": "2026-12-06",
@@ -976,9 +1048,12 @@
       "home_ml_avg": -152.8,
       "home_ml_best": -148,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "J. Annunen",
+      "goalie_bucket": "backup",
+      "away_score": 4,
+      "home_score": 5,
+      "fade_won": true
     },
     {
       "date": "2026-12-06",
@@ -990,9 +1065,12 @@
       "home_ml_avg": -139.7,
       "home_ml_best": -135,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "S. Skinner",
+      "goalie_bucket": "number_one",
+      "away_score": 3,
+      "home_score": 4,
+      "fade_won": true
     },
     {
       "date": "2026-12-08",
@@ -1004,9 +1082,12 @@
       "home_ml_avg": -54.0,
       "home_ml_best": 101,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "I. Nabokov",
+      "goalie_bucket": "backup",
+      "away_score": 2,
+      "home_score": 5,
+      "fade_won": true
     },
     {
       "date": "2026-12-08",
@@ -1018,9 +1099,12 @@
       "home_ml_avg": -325.8,
       "home_ml_best": -310,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "D. Garand",
+      "goalie_bucket": "number_one",
+      "away_score": 0,
+      "home_score": 6,
+      "fade_won": true
     },
     {
       "date": "2026-12-09",
@@ -1032,9 +1116,12 @@
       "home_ml_avg": -212.7,
       "home_ml_best": -205,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "Y. Askarov",
+      "goalie_bucket": "number_one",
+      "away_score": 3,
+      "home_score": 6,
+      "fade_won": true
     },
     {
       "date": "2026-12-11",
@@ -1046,9 +1133,12 @@
       "home_ml_avg": -191.2,
       "home_ml_best": -178,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "D. Cooley",
+      "goalie_bucket": "backup",
+      "away_score": 0,
+      "home_score": 4,
+      "fade_won": true
     },
     {
       "date": "2026-12-11",
@@ -1060,9 +1150,12 @@
       "home_ml_avg": -407.1,
       "home_ml_best": -395,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "S. Varlamov",
+      "goalie_bucket": "backup",
+      "away_score": 2,
+      "home_score": 3,
+      "fade_won": true
     },
     {
       "date": "2026-12-13",
@@ -1074,9 +1167,12 @@
       "home_ml_avg": -398.0,
       "home_ml_best": -375,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "M. DiPietro",
+      "goalie_bucket": "backup",
+      "away_score": 1,
+      "home_score": 4,
+      "fade_won": true
     },
     {
       "date": "2026-12-13",
@@ -1088,9 +1184,12 @@
       "home_ml_avg": -140.5,
       "home_ml_best": -137,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "J. Greaves",
+      "goalie_bucket": "backup",
+      "away_score": 1,
+      "home_score": 2,
+      "fade_won": true
     },
     {
       "date": "2026-12-15",
@@ -1102,9 +1201,12 @@
       "home_ml_avg": -110.6,
       "home_ml_best": -105,
       "price_source": "live_06:00_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "J. Markstrom",
+      "goalie_bucket": "number_one",
+      "away_score": 3,
+      "home_score": 4,
+      "fade_won": true
     }
   ]
 }

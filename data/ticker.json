@@ -1,82 +1,106 @@
 {
   "date": "2026-12-15",
+  "odds_as_of": "2026-12-16T03:14:41+00:00",
+  "odds_as_of_label": "9:14 PM MT",
   "games": [
     {
       "away": "FLA",
       "home": "BOS",
       "time": "6:00 PM MT",
-      "away_ml": "-105",
-      "home_ml": "-115"
+      "away_ml": null,
+      "home_ml": null,
+      "away_ml_book": null,
+      "home_ml_book": null
     },
     {
       "away": "CGY",
       "home": "BUF",
       "time": "6:00 PM MT",
-      "away_ml": "+136",
-      "home_ml": "-162"
+      "away_ml": null,
+      "home_ml": null,
+      "away_ml_book": null,
+      "home_ml_book": null
     },
     {
       "away": "NYR",
       "home": "NJD",
       "time": "6:00 PM MT",
-      "away_ml": "+185",
-      "home_ml": "-225"
+      "away_ml": null,
+      "home_ml": null,
+      "away_ml_book": null,
+      "home_ml_book": null
     },
     {
       "away": "TBL",
       "home": "PIT",
       "time": "6:00 PM MT",
-      "away_ml": "-130",
-      "home_ml": "+110"
+      "away_ml": null,
+      "home_ml": null,
+      "away_ml_book": null,
+      "home_ml_book": null
     },
     {
       "away": "CAR",
       "home": "CBJ",
       "time": "6:00 PM MT",
-      "away_ml": "-265",
-      "home_ml": "+215"
+      "away_ml": null,
+      "home_ml": null,
+      "away_ml_book": null,
+      "home_ml_book": null
     },
     {
       "away": "LAK",
       "home": "DET",
       "time": "6:30 PM MT",
-      "away_ml": "-108",
-      "home_ml": "-112"
+      "away_ml": "+3300",
+      "home_ml": "-10000",
+      "away_ml_book": "betmgm",
+      "home_ml_book": "betmgm"
     },
     {
       "away": "WPG",
       "home": "STL",
       "time": "7:00 PM MT",
-      "away_ml": null,
-      "home_ml": null
+      "away_ml": "-110",
+      "home_ml": "-110",
+      "away_ml_book": "betmgm",
+      "home_ml_book": "draftkings"
     },
     {
       "away": "SEA",
       "home": "NSH",
       "time": "7:00 PM MT",
-      "away_ml": "+180",
-      "home_ml": "-218"
+      "away_ml": "-10000",
+      "home_ml": "+2200",
+      "away_ml_book": "draftkings",
+      "home_ml_book": "draftkings"
     },
     {
       "away": "TOR",
       "home": "MIN",
       "time": "7:00 PM MT",
-      "away_ml": "+160",
-      "home_ml": "-192"
+      "away_ml": "-395",
+      "home_ml": "+333",
+      "away_ml_book": "draftkings",
+      "home_ml_book": "betmgm"
     },
     {
       "away": "NYI",
       "home": "UTA",
       "time": "8:00 PM MT",
-      "away_ml": "+105",
-      "home_ml": "-125"
+      "away_ml": "-110",
+      "home_ml": "-110",
+      "away_ml_book": "betmgm",
+      "home_ml_book": "betmgm"
     },
     {
       "away": "WSH",
       "home": "DAL",
       "time": "8:30 PM MT",
-      "away_ml": "+102",
-      "home_ml": "-122"
+      "away_ml": "+200",
+      "home_ml": "-225",
+      "away_ml_book": "draftkings",
+      "home_ml_book": "betmgm"
     }
   ]
 }
