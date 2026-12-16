@@ -1,0 +1,160 @@
+name: Daily Build
+on:
+  # Triggered by ONE cron-job.org job (workflow_dispatch) at 05:55 MT. It
+  # replaces the separate morning workflows - Update Ticker Data, Update
+  # Fantasy Picks, Capture signals, Schedule Analysis, Season Board, Player
+  # Hub and Fetch Data - which only ran apart to spread out API calls.
+  # Now fetch_data.py is the only step that calls an API (plus Anthropic in
+  # update_fantasy.py); every other step reads data/raw/ and stops by itself
+  # (exit 1, previous output kept) if its inputs are missing or stale.
+  # GitHub's own scheduler is not used: it ran this repo's daily jobs
+  # 3-5+ hours late (see the old update-ticker.yml).
+  workflow_dispatch:
+
+concurrency:
+  group: daily-build          # never two builds at once
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60       # fetch_data.py may wait 10 min to retry a failed dataset
+    permissions:
+      contents: write
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests==2.34.2 anthropic==2.19.0
+
+      # Every step below has continue-on-error so one failure doesn't stop
+      # the steps that don't depend on it, and so the commit still saves
+      # whatever did succeed. The last step turns the run red, naming every
+      # step that failed. A step whose input failed upstream stops itself
+      # (each script checks its inputs are today's and fresh).
+
+      - name: Fetch data (NHL, odds, injuries)
+        id: fetch_data
+        continue-on-error: true
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python .github/scripts/prod/fetch_data.py
+
+      - name: Ticker
+        id: ticker
+        continue-on-error: true
+        run: python .github/scripts/prod/update_ticker.py
+
+      - name: Dashboard
+        id: dashboard
+        continue-on-error: true
+        run: python .github/scripts/prod/update_dashboard.py
+
+      - name: Grade signals / ROI
+        id: roi
+        continue-on-error: true
+        run: python .github/scripts/prod/update_roi.py
+
+      - name: Capture today's signals
+        # After update_roi: both write data/signal_log.json and
+        # data/emerging_edge_log.json, so they must not overlap.
+        id: capture_signals
+        continue-on-error: true
+        run: python .github/scripts/prod/capture_signals.py
+
+      - name: Schedule analysis
+        id: schedule_analysis
+        continue-on-error: true
+        run: python .github/scripts/prod/build_schedule_analysis.py
+
+      - name: Season board
+        # Reads data/schedule_analysis.json from the step above.
+        id: season_board
+        continue-on-error: true
+        run: python .github/scripts/prod/build_season_board.py
+
+      - name: Player hub
+        id: player_hub
+        continue-on-error: true
+        run: python .github/scripts/prod/build_player_hub.py
+
+      - name: Fantasy picks (Claude)
+        # Reads data/dashboard.json from the Dashboard step - it stops if
+        # that isn't today's.
+        id: fantasy
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python .github/scripts/prod/update_fantasy.py
+
+      - name: Grade prop picks / prop ROI
+        # After fantasy, which logs tonight's props to data/prop_log.json.
+        id: prop_roi
+        continue-on-error: true
+        run: python .github/scripts/prod/update_prop_roi.py
+
+      - name: Commit data (one commit for the whole build)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -- data/
+          git diff --staged --quiet || git commit -m "Daily build $(date -u '+%Y-%m-%d')"
+
+          # Same pull/push handling the old update-ticker.yml used - see the
+          # comments there (backup: migration_backups/scripts_before_restructure/
+          # workflows/update-ticker.yml) for why -X theirs (not ours) and why
+          # the stash list is checked as well as the exit codes.
+          set +e
+          git pull --rebase --autostash -X theirs
+          PULL_STATUS=$?
+          git push
+          PUSH_STATUS=$?
+          set -e
+          if [ "$PULL_STATUS" -ne 0 ] || [ "$PUSH_STATUS" -ne 0 ] || git stash list | grep -q .; then
+            echo "::error::Commit did not finish cleanly (pull exit $PULL_STATUS, push exit $PUSH_STATUS) and/or left entries in 'git stash list'."
+            exit 1
+          fi
+
+      - name: Data freshness self-check
+        # Independent of every step above: reads data/raw/manifest.json and
+        # fails if any CRITICAL dataset isn't ok and for today. A second net
+        # under each script's own staleness guard - catches a bypassed guard
+        # or a newly-added dataset with none. Non-critical odds only warn.
+        id: freshness
+        if: always()
+        continue-on-error: true
+        run: python .github/scripts/prod/monitor.py check-freshness
+
+      - name: Fail the run if any step failed, and alert
+        if: always()
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          GRINDLINE_ALERT_TO: ${{ secrets.GRINDLINE_ALERT_TO }}
+        run: |
+          failed=""
+          [ "${{ steps.fetch_data.outcome }}" = "failure" ] && failed="$failed fetch_data"
+          [ "${{ steps.ticker.outcome }}" = "failure" ] && failed="$failed ticker"
+          [ "${{ steps.dashboard.outcome }}" = "failure" ] && failed="$failed dashboard"
+          [ "${{ steps.roi.outcome }}" = "failure" ] && failed="$failed roi"
+          [ "${{ steps.capture_signals.outcome }}" = "failure" ] && failed="$failed capture_signals"
+          [ "${{ steps.schedule_analysis.outcome }}" = "failure" ] && failed="$failed schedule_analysis"
+          [ "${{ steps.season_board.outcome }}" = "failure" ] && failed="$failed season_board"
+          [ "${{ steps.player_hub.outcome }}" = "failure" ] && failed="$failed player_hub"
+          [ "${{ steps.fantasy.outcome }}" = "failure" ] && failed="$failed fantasy"
+          [ "${{ steps.prop_roi.outcome }}" = "failure" ] && failed="$failed prop_roi"
+          [ "${{ steps.freshness.outcome }}" = "failure" ] && failed="$failed freshness-check"
+          if [ -n "$failed" ]; then
+            msg="Daily Build failed step(s):$failed. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "::error::$msg - fetch errors are in data/raw/error_log.json"
+            python .github/scripts/prod/monitor.py alert "Grindline: Daily Build failed" "$msg" || true
+            exit 1
+          fi
+          echo "All steps succeeded."

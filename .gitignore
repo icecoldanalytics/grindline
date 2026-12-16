@@ -9,3 +9,13 @@ data/goalie_starts_backtest_cache.json
 *.bak
 data/historical_h2h_odds.json.corrupted-*
 supabase/.temp/
+
+# Local secrets for running the scripts off-CI. NEVER commit real keys;
+# CI reads these from GitHub Actions secrets, not from a file. .env.example
+# (committed) documents the names with placeholder values.
+.env
+.env.*
+!.env.example
+
+# Local run helpers (load .env + run a prod script off-CI). Not part of CI.
+scripts-local/

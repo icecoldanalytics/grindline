@@ -1,0 +1,32 @@
+name: Data Heartbeat
+on:
+  # Dead-man switch: catches the Daily Build NOT running at all (cron-job.org
+  # didn't fire, GitHub dropped the scheduled dispatch, or the run produced no
+  # data) - a failure a red-run check can never see, because a run that never
+  # starts is never red. Deliberately on GitHub's OWN scheduler, independent
+  # of cron-job.org (the thing most likely to fail), so the watcher and the
+  # watched don't share a failure mode.
+  #
+  # 15:00 UTC = 09:00 MT: well after the 05:55 MT build + its 10-min retry
+  # window, with slack for GitHub's scheduler running late. monitor.py's
+  # HEARTBEAT_MAX_AGE_HOURS (default 9h) is the real freshness threshold, so
+  # the exact fire time only needs to be "late enough", not precise.
+  schedule:
+    - cron: '0 15 * * *'
+  workflow_dispatch:
+
+jobs:
+  heartbeat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5        # a trivial read-only check; a stuck NHL call must not hang the runner
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.34.2
+      - name: Check data/raw freshness, alert if stale
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          GRINDLINE_ALERT_TO: ${{ secrets.GRINDLINE_ALERT_TO }}
+        run: python .github/scripts/prod/monitor.py heartbeat

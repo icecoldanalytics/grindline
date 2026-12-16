@@ -1276,6 +1276,35 @@ function bindTeamButtons(container) {
   });
 }
 
+// Finding #32: injured players stay listed but show their status. injury_status
+// is {status, injury, return_date, comment} from ESPN, or null when healthy.
+function phInjuryShort(inj) {
+  if (!inj || !inj.status) return '';
+  const map = { 'injured reserve': 'IR', 'long-term injured reserve': 'LTIR' };
+  const s = map[inj.status.toLowerCase()] || inj.status;
+  const part = (inj.injury || '').trim();
+  return part ? `${s} · ${part}` : s;
+}
+function phInjuryBadge(p) {
+  const label = phInjuryShort(p && p.injury_status);
+  if (!label) return '';
+  return ` <span style="display:inline-block;background:rgba(245,158,11,0.14);color:var(--orange);border:1px solid rgba(245,158,11,0.35);font-size:0.6rem;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;padding:1px 5px;border-radius:4px;vertical-align:middle;" title="${(p.injury_status.comment||'').replace(/"/g,'&quot;')}">${label}</span>`;
+}
+
+// Finding #33: the week's game count split into played vs. still to come.
+// `proj` is a skater's projection block or a goalie's top-level object - both
+// carry games_this_week + games_played + games_left. Once the week is underway
+// (some games already played), show "N of M played" with the remainder noted;
+// before it starts, or if the fields are absent (older data), just the total.
+function phGamesThisWeek(proj) {
+  const total = proj.games_this_week;
+  const played = proj.games_played;
+  const left = proj.games_left;
+  if (total == null) return '—';
+  if (played == null || left == null || played === 0) return String(total);
+  return `<span title="${played} played, ${left} left this week">${played} <span style="color:var(--muted);font-size:0.82em;">of ${total}</span></span>`;
+}
+
 // Shared by the Players table and the My Team table - same columns, both places.
 function phBaseCellsHtml(p) {
   const proj = p.projection;
@@ -1283,11 +1312,11 @@ function phBaseCellsHtml(p) {
   const lastSzn = p.seasons[phData.prior_seasons[0]];
   const isD = p.position === 'D';
   return `
-      <span class="rr-game"><strong>${p.name}</strong> <span style="color:var(--muted);font-size:0.72rem;">${p.position}</span></span>
+      <span class="rr-game"><strong>${p.name}</strong> <span style="color:var(--muted);font-size:0.72rem;">${p.position}</span>${phInjuryBadge(p)}</span>
       <span style="text-align:right;">${p.team}</span>
       <span style="text-align:right;color:var(--accent);font-weight:700;">${proj.projected_points == null ? '—' : proj.projected_points.toFixed(2)}</span>
       <span style="text-align:right;">${phNum(proj.blended_points_per_game, 2)}</span>
-      <span style="text-align:right;">${proj.games_this_week}</span>
+      <span style="text-align:right;">${phGamesThisWeek(proj)}</span>
       <span style="text-align:right;">${phNum(thisSzn.points_per_game, 2)}</span>
       <span style="text-align:right;">${thisSzn.goals}</span>
       <span style="text-align:right;">${thisSzn.assists}</span>
@@ -1347,12 +1376,12 @@ function phCardHtml(playerId, p) {
   const onTeam = isOnMyTeam(playerId);
   return `<div class="p-card">
       <div class="p-card-top">
-        <div class="p-card-name">${p.name} <span>${p.position}</span></div>
+        <div class="p-card-name">${p.name} <span>${p.position}</span>${phInjuryBadge(p)}</div>
         <div class="p-card-team">${p.team}</div>
       </div>
       <div class="p-card-stats">
         <div class="p-card-stat"><span class="p-card-stat-val">${proj.projected_points == null ? '—' : proj.projected_points.toFixed(2)}</span><span class="p-card-stat-label">Proj Pts Wk</span></div>
-        <div class="p-card-stat"><span class="p-card-stat-val">${proj.games_this_week}</span><span class="p-card-stat-label">Games Wk</span></div>
+        <div class="p-card-stat"><span class="p-card-stat-val">${phGamesThisWeek(proj)}</span><span class="p-card-stat-label">Games Wk</span></div>
       </div>
       <div class="p-card-detail">
         <div class="p-card-detail-item"><span class="p-card-detail-label">This Szn PPG</span><span class="p-card-detail-val">${phNum(thisSzn.points_per_game, 2)}</span></div>
@@ -1418,14 +1447,14 @@ function mtSearchRowHtml(playerId, p) {
 function mtGoalieBaseCellsHtml(g) {
   const s = g.seasons[phData.season];
   return `
-      <span class="rr-game"><strong>${g.name}</strong> <span style="color:var(--muted);font-size:0.72rem;">${g.position}</span></span>
+      <span class="rr-game"><strong>${g.name}</strong> <span style="color:var(--muted);font-size:0.72rem;">${g.position}</span>${phInjuryBadge(g)}</span>
       <span style="text-align:right;">${g.team}</span>
       <span style="text-align:right;">${s.games_played}</span>
       <span style="text-align:right;">${s.wins}</span>
       <span style="text-align:right;">${s.save_pct == null ? '—' : s.save_pct.toFixed(3)}</span>
       <span style="text-align:right;">${s.gaa == null ? '—' : s.gaa.toFixed(2)}</span>
       <span style="text-align:right;">${s.shutouts}</span>
-      <span style="text-align:right;">${g.games_this_week}</span>
+      <span style="text-align:right;">${phGamesThisWeek(g)}</span>
       <span style="text-align:right;">${g.last_start_date || '—'}</span>`;
 }
 function mtGoalieHeaderCellsHtml(lastLabel) {
@@ -1503,11 +1532,11 @@ function mtGoalieCardHtml(goalieId, g) {
   const onTeam = isOnMyTeam(goalieId);
   return `<div class="p-card">
       <div class="p-card-top">
-        <div class="p-card-name">${g.name} <span>${g.position}</span></div>
+        <div class="p-card-name">${g.name} <span>${g.position}</span>${phInjuryBadge(g)}</div>
         <div class="p-card-team">${g.team}</div>
       </div>
       <div class="p-card-stats">
-        <div class="p-card-stat"><span class="p-card-stat-val">${g.games_this_week}</span><span class="p-card-stat-label">Games Wk (team)</span></div>
+        <div class="p-card-stat"><span class="p-card-stat-val">${phGamesThisWeek(g)}</span><span class="p-card-stat-label">Games Wk (team)</span></div>
         <div class="p-card-stat"><span class="p-card-stat-val">${s.wins}</span><span class="p-card-stat-label">Wins (this szn)</span></div>
       </div>
       <div class="p-card-detail">
