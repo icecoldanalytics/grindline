@@ -2,38 +2,36 @@
  "games": {
   "service": "nhl",
   "endpoint": "club-schedule-season + boxscore",
-  "for_date": "2026-12-16",
-  "attempted_at": "2026-12-16T14:39:40+00:00",
+  "for_date": "2026-12-17",
+  "attempted_at": "2026-12-17T11:56:04+00:00",
   "ok": true,
-  "fetched_at": "2026-12-16T14:39:40+00:00",
+  "fetched_at": "2026-12-17T11:56:04+00:00",
   "items": 1409
  },
  "live_scores": {
   "service": "nhl",
-  "endpoint": "https://api-web.nhle.com/v1/score/2026-12-16",
-  "for_date": "2026-12-16",
-  "attempted_at": "2026-12-16T14:39:40+00:00",
+  "endpoint": "https://api-web.nhle.com/v1/score/2026-12-17",
+  "for_date": "2026-12-17",
+  "attempted_at": "2026-12-17T11:56:05+00:00",
   "ok": true,
-  "fetched_at": "2026-12-16T14:39:40+00:00",
-  "items": 4
+  "fetched_at": "2026-12-17T11:56:05+00:00",
+  "items": 8
  },
  "rosters": {
   "service": "nhl",
   "endpoint": "roster/{team}/current",
-  "for_date": "2026-12-16",
-  "attempted_at": "2026-12-16T14:40:01+00:00",
+  "for_date": "2026-12-17",
+  "attempted_at": "2026-12-17T11:56:29+00:00",
   "ok": true,
-  "fetched_at": "2026-12-16T14:40:01+00:00",
+  "fetched_at": "2026-12-17T11:56:29+00:00",
   "items": 32
  },
  "player_stats": {
-  "service": "nhl_stats",
-  "endpoint": "skater/summary + skater/realtime + goalie/summary",
-  "for_date": "2026-12-16",
-  "attempted_at": "2026-12-16T14:40:02+00:00",
-  "ok": true,
+  "ok": false,
+  "attempted_at": "2026-12-17T12:06:29+00:00",
+  "error": "attempt 2 of 2: skater/summary for 20262027 failed: HTTP 400",
   "fetched_at": "2026-12-16T14:40:02+00:00",
-  "items": 3
+  "for_date": "2026-12-16"
  },
  "team_stats": {
   "service": "nhl_stats",

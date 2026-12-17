@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-16 08:40 AM MT",
+  "generated": "2026-12-17 06:06 AM MT",
   "season": "2026-27",
-  "through_date": "2026-12-15",
+  "through_date": "2026-12-16",
   "pricing": {
     "method": "Real home moneyline, average across every US bookmaker the Odds API returns for that game (typically 9-11 books, not a fixed list \u2014 see rest_edge.home_ml_average), captured by the morning capture job. Never a fixed assumed time like 7 AM \u2014 each game's exact capture time is logged and shown per game in the results below.",
     "assumed_odds_used": false
   },
   "rest_edge": {
-    "games": 168,
-    "wins": 111,
+    "games": 170,
+    "wins": 113,
     "losses": 57,
-    "win_rate": 66.1,
-    "roi": 12.5,
-    "avg_odds": -148.0,
-    "breakeven_rate": 59.7,
-    "sd_above_breakeven": 1.7,
+    "win_rate": 66.5,
+    "roi": 13.0,
+    "avg_odds": -148.5,
+    "breakeven_rate": 59.8,
+    "sd_above_breakeven": 1.8,
     "sample_ok": true,
     "label": "Away B2B + Home Rested 2 Days",
-    "streak": "8W",
+    "streak": "10W",
     "best_month": "Dec 2026",
     "monthly": [
       {
@@ -76,9 +76,9 @@
       },
       {
         "month": "2026-12",
-        "wins": 8,
+        "wins": 10,
         "losses": 0,
-        "roi": 74.8
+        "roi": 70.3
       }
     ],
     "cumulative": [
@@ -753,6 +753,14 @@
       {
         "date": "2026-12-15",
         "units": 21.01
+      },
+      {
+        "date": "2026-12-16",
+        "units": 21.39
+      },
+      {
+        "date": "2026-12-16",
+        "units": 22.05
       }
     ],
     "status": "Active",
@@ -769,14 +777,14 @@
         "sample_ok": true
       },
       "live": {
-        "games": 32,
-        "wins": 23,
+        "games": 34,
+        "wins": 25,
         "losses": 9,
-        "win_rate": 71.9,
-        "roi": 20.1,
-        "avg_odds": -155.9,
-        "breakeven_rate": 60.9,
-        "sd_above_breakeven": 1.2,
+        "win_rate": 73.5,
+        "roi": 22.0,
+        "avg_odds": -158.0,
+        "breakeven_rate": 61.2,
+        "sd_above_breakeven": 1.4,
         "sample_ok": true
       }
     }
@@ -797,22 +805,22 @@
     "label": "Away B2B + Home Rested (Any Amount, Not B2B) + Away Started Its #1 Goalie",
     "what_emerging_means": "Fewer games than Rest Edge, and the 95% confidence interval on its backtested ROI still includes zero - it is not yet validated the way Rest Edge is. It's tracked live from opening night regardless, and results are published here either way, win or lose.",
     "retirement_test": {
-      "games_so_far": 16,
+      "games_so_far": 17,
       "games_needed": 100,
       "status": "pending",
-      "roi_so_far": 32.1
+      "roi_so_far": 34.2
     },
     "number_one": {
-      "games": 16,
-      "wins": 13,
+      "games": 17,
+      "wins": 14,
       "losses": 3,
-      "win_rate": 81.2,
-      "roi": 32.1,
-      "avg_odds": -162.3,
-      "breakeven_rate": 61.9,
-      "sd_above_breakeven": 1.5,
+      "win_rate": 82.4,
+      "roi": 34.2,
+      "avg_odds": -161.6,
+      "breakeven_rate": 61.8,
+      "sd_above_breakeven": 1.7,
       "sample_ok": false,
-      "streak": "6W",
+      "streak": "7W",
       "monthly": [
         {
           "month": "2026-10",
@@ -828,9 +836,9 @@
         },
         {
           "month": "2026-12",
-          "wins": 5,
+          "wins": 6,
           "losses": 0,
-          "roi": 58.5
+          "roi": 59.8
         }
       ],
       "cumulative": [
@@ -897,33 +905,27 @@
         {
           "date": "2026-12-15",
           "units": 5.14
+        },
+        {
+          "date": "2026-12-16",
+          "units": 5.81
         }
       ]
     },
     "backup_comparison": {
-      "games": 30,
-      "wins": 18,
+      "games": 31,
+      "wins": 19,
       "losses": 12,
-      "win_rate": 60.0,
-      "roi": -5.4,
-      "avg_odds": -165.7,
-      "breakeven_rate": 62.4,
-      "sd_above_breakeven": -0.3,
+      "win_rate": 61.3,
+      "roi": -4.0,
+      "avg_odds": -168.0,
+      "breakeven_rate": 62.7,
+      "sd_above_breakeven": -0.2,
       "sample_ok": true
     },
     "excluded_pre_min_games": 25,
     "pending_goalie_resolution": 0,
     "last5": [
-      {
-        "date": "2026-12-04",
-        "away": "SEA",
-        "home": "ANA",
-        "score": "4-7",
-        "odds": -190.0,
-        "fade_won": true,
-        "away_starter": "J. Daccord",
-        "price_time": "6:00 AM MT"
-      },
       {
         "date": "2026-12-06",
         "away": "WPG",
@@ -963,30 +965,22 @@
         "fade_won": true,
         "away_starter": "J. Markstrom",
         "price_time": "6:00 AM MT"
+      },
+      {
+        "date": "2026-12-16",
+        "away": "NYR",
+        "home": "PHI",
+        "score": "2-4",
+        "odds": -150.9,
+        "fade_won": true,
+        "away_starter": "D. Garand",
+        "price_time": "8:40 AM MT"
       }
     ]
   },
   "summary": {
-    "total_rest_edge_games": 168,
+    "total_rest_edge_games": 170,
     "last5_rest_edge": [
-      {
-        "date": "2026-12-06",
-        "away": "WPG",
-        "home": "ANA",
-        "score": "3-4",
-        "odds": -139.7,
-        "fade_won": true,
-        "price_time": "6:00 AM MT"
-      },
-      {
-        "date": "2026-12-08",
-        "away": "COL",
-        "home": "STL",
-        "score": "2-5",
-        "odds": -54.0,
-        "fade_won": true,
-        "price_time": "6:00 AM MT"
-      },
       {
         "date": "2026-12-13",
         "away": "BOS",
@@ -1013,6 +1007,24 @@
         "odds": -110.6,
         "fade_won": true,
         "price_time": "6:00 AM MT"
+      },
+      {
+        "date": "2026-12-16",
+        "away": "NYI",
+        "home": "COL",
+        "score": "3-5",
+        "odds": -262.0,
+        "fade_won": true,
+        "price_time": "8:40 AM MT"
+      },
+      {
+        "date": "2026-12-16",
+        "away": "NYR",
+        "home": "PHI",
+        "score": "2-4",
+        "odds": -150.9,
+        "fade_won": true,
+        "price_time": "8:40 AM MT"
       }
     ]
   }

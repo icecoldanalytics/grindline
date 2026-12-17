@@ -1,0 +1,36 @@
+[
+ {
+  "dataset": "player_stats",
+  "logged_at": "2026-12-17T11:56:29+00:00",
+  "partial": false,
+  "reason": "attempt 1 of 2: skater/summary for 20262027 failed: HTTP 400",
+  "failures": [
+   {
+    "service": "nhl_stats",
+    "endpoint": "https://api.nhle.com/stats/rest/en/skater/summary",
+    "status_code": 400,
+    "response_body": "{\"message\":\"Unsupported request (SEASON)\"}",
+    "attempt": 1,
+    "occurred_at": "2026-12-17T11:56:29+00:00",
+    "error": "HTTP 400"
+   }
+  ]
+ },
+ {
+  "dataset": "player_stats",
+  "logged_at": "2026-12-17T12:06:29+00:00",
+  "partial": false,
+  "reason": "attempt 2 of 2: skater/summary for 20262027 failed: HTTP 400",
+  "failures": [
+   {
+    "service": "nhl_stats",
+    "endpoint": "https://api.nhle.com/stats/rest/en/skater/summary",
+    "status_code": 400,
+    "response_body": "{\"message\":\"Unsupported request (SEASON)\"}",
+    "attempt": 1,
+    "occurred_at": "2026-12-17T12:06:29+00:00",
+    "error": "HTTP 400"
+   }
+  ]
+ }
+]

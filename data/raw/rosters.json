@@ -3,10 +3,10 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2026-12-16",
- "fetched_at": "2026-12-16T14:40:01+00:00",
+ "for_date": "2026-12-17",
+ "fetched_at": "2026-12-17T11:56:29+00:00",
  "meta": {
-  "players": 804
+  "players": 800
  },
  "data": {
   "ANA": {
@@ -1242,6 +1242,13 @@
    }
   },
   "COL": {
+   "8486151": {
+    "first_name": "Matthew",
+    "last_name": "DiMarsico",
+    "position": "C",
+    "group": "forwards",
+    "name": "Matthew DiMarsico"
+   },
    "8486171": {
     "first_name": "T.J.",
     "last_name": "Hughes",
@@ -1871,6 +1878,13 @@
     "group": "forwards",
     "name": "Vasily Podkolzin"
    },
+   "8483512": {
+    "first_name": "Matt",
+    "last_name": "Savoie",
+    "position": "C",
+    "group": "forwards",
+    "name": "Matt Savoie"
+   },
    "8480803": {
     "first_name": "Evan",
     "last_name": "Bouchard",
@@ -1905,13 +1919,6 @@
     "position": "D",
     "group": "defensemen",
     "name": "Connor Murphy"
-   },
-   "8480831": {
-    "first_name": "Alec",
-    "last_name": "Regula",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Alec Regula"
    },
    "8478854": {
     "first_name": "Ryan",
@@ -2728,13 +2735,6 @@
     "group": "forwards",
     "name": "Evan Rodrigues"
    },
-   "8484834": {
-    "first_name": "Ben",
-    "last_name": "Steeves",
-    "position": "L",
-    "group": "forwards",
-    "name": "Ben Steeves"
-   },
    "8480990": {
     "first_name": "Declan",
     "last_name": "Chisholm",
@@ -2748,13 +2748,6 @@
     "position": "D",
     "group": "defensemen",
     "name": "Brenden Dillon"
-   },
-   "8482194": {
-    "first_name": "Ethan",
-    "last_name": "Edwards",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Ethan Edwards"
    },
    "8476462": {
     "first_name": "Dougie",
@@ -4405,13 +4398,6 @@
     "group": "defensemen",
     "name": "Colton Parayko"
    },
-   "8480157": {
-    "first_name": "Calle",
-    "last_name": "Rosen",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Calle Rosen"
-   },
    "8481006": {
     "first_name": "Tyler",
     "last_name": "Tucker",
@@ -4435,13 +4421,6 @@
    }
   },
   "TBL": {
-   "8481720": {
-    "first_name": "Nick",
-    "last_name": "Abruzzese",
-    "position": "C",
-    "group": "forwards",
-    "name": "Nick Abruzzese"
-   },
    "8478519": {
     "first_name": "Anthony",
     "last_name": "Cirelli",
@@ -4525,13 +4504,6 @@
     "position": "R",
     "group": "forwards",
     "name": "Sam O'Reilly"
-   },
-   "8481592": {
-    "first_name": "Jakob",
-    "last_name": "Pelletier",
-    "position": "L",
-    "group": "forwards",
-    "name": "Jakob Pelletier"
    },
    "8478010": {
     "first_name": "Brayden",
