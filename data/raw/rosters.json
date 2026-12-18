@@ -4,9 +4,9 @@
  "endpoint": "roster/{team}/current",
  "params": {},
  "for_date": "2026-12-17",
- "fetched_at": "2026-12-17T11:56:29+00:00",
+ "fetched_at": "2026-12-18T04:08:51+00:00",
  "meta": {
-  "players": 800
+  "players": 802
  },
  "data": {
   "ANA": {
@@ -65,6 +65,13 @@
     "position": "L",
     "group": "forwards",
     "name": "Jeff Malott"
+   },
+   "8484201": {
+    "first_name": "Nico",
+    "last_name": "Myatovic",
+    "position": "L",
+    "group": "forwards",
+    "name": "Nico Myatovic"
    },
    "8481754": {
     "first_name": "Nikita",
@@ -1242,13 +1249,6 @@
    }
   },
   "COL": {
-   "8486151": {
-    "first_name": "Matthew",
-    "last_name": "DiMarsico",
-    "position": "C",
-    "group": "forwards",
-    "name": "Matthew DiMarsico"
-   },
    "8486171": {
     "first_name": "T.J.",
     "last_name": "Hughes",
@@ -1773,6 +1773,13 @@
    }
   },
   "EDM": {
+   "8479638": {
+    "first_name": "Justin",
+    "last_name": "Brazeau",
+    "position": "R",
+    "group": "forwards",
+    "name": "Justin Brazeau"
+   },
    "8482703": {
     "first_name": "Colton",
     "last_name": "Dach",
@@ -3727,13 +3734,6 @@
    }
   },
   "PIT": {
-   "8479638": {
-    "first_name": "Justin",
-    "last_name": "Brazeau",
-    "position": "R",
-    "group": "forwards",
-    "name": "Justin Brazeau"
-   },
    "8483833": {
     "first_name": "Atley",
     "last_name": "Calvert",
@@ -4398,6 +4398,13 @@
     "group": "defensemen",
     "name": "Colton Parayko"
    },
+   "8480157": {
+    "first_name": "Calle",
+    "last_name": "Rosen",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Calle Rosen"
+   },
    "8481006": {
     "first_name": "Tyler",
     "last_name": "Tucker",
@@ -4588,6 +4595,13 @@
     "position": "G",
     "group": "goalies",
     "name": "Dennis Hildeby"
+   },
+   "8481544": {
+    "first_name": "Mads",
+    "last_name": "Sogaard",
+    "position": "G",
+    "group": "goalies",
+    "name": "Mads Sogaard"
    },
    "8476883": {
     "first_name": "Andrei",
