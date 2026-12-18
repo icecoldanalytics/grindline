@@ -3,10 +3,10 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2026-12-17",
- "fetched_at": "2026-12-18T04:08:51+00:00",
+ "for_date": "2026-12-18",
+ "fetched_at": "2026-12-18T11:56:04+00:00",
  "meta": {
-  "players": 802
+  "players": 801
  },
  "data": {
   "ANA": {
@@ -2345,13 +2345,6 @@
     "position": "R",
     "group": "forwards",
     "name": "Ryan Hartman"
-   },
-   "8481560": {
-    "first_name": "Arthur",
-    "last_name": "Kaliyev",
-    "position": "R",
-    "group": "forwards",
-    "name": "Arthur Kaliyev"
    },
    "8478864": {
     "first_name": "Kirill",

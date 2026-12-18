@@ -7114,9 +7114,9 @@
       "side": "Yes",
       "price": "+525",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-17",
@@ -7127,9 +7127,9 @@
       "side": "Yes",
       "price": "+525",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-17",
@@ -7140,9 +7140,9 @@
       "side": "Yes",
       "price": "+700",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-17",
@@ -7153,9 +7153,9 @@
       "side": "Yes",
       "price": "+650",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-17",
@@ -7166,9 +7166,9 @@
       "side": "Yes",
       "price": "+600",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-17",
@@ -7179,9 +7179,9 @@
       "side": "Yes",
       "price": "+800",
       "book": "fanduel",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-17",
@@ -7192,6 +7192,110 @@
       "side": "Yes",
       "price": "+1200",
       "book": "fanduel",
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
+    },
+    {
+      "date": "2026-12-18",
+      "game": "Carolina Hurricanes @ Colorado Avalanche",
+      "player": "Cale Makar",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+100",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-18",
+      "game": "Anaheim Ducks @ Minnesota Wild",
+      "player": "Quinn Hughes",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+115",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-18",
+      "game": "New York Islanders @ Vegas Golden Knights",
+      "player": "Matthew Schaefer",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "-145",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-18",
+      "game": "Chicago Blackhawks @ Ottawa Senators",
+      "player": "Jake Sanderson",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-160",
+      "book": "fanduel",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-18",
+      "game": "Seattle Kraken @ Pittsburgh Penguins",
+      "player": "Brandon Montour",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+145",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-18",
+      "game": "Carolina Hurricanes @ Colorado Avalanche",
+      "player": "Cale Makar",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-160",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-18",
+      "game": "Anaheim Ducks @ Minnesota Wild",
+      "player": "Quinn Hughes",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-200",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-18",
+      "game": "Nashville Predators @ New York Rangers",
+      "player": "Roman Josi",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+100",
+      "book": "draftkings",
       "graded": false,
       "actual_stat": null,
       "hit": null

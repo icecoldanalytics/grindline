@@ -5,13 +5,13 @@
  "params": {
   "season": "20262027"
  },
- "for_date": "2026-12-17",
- "fetched_at": "2026-12-18T04:08:25+00:00",
+ "for_date": "2026-12-18",
+ "fetched_at": "2026-12-18T11:55:42+00:00",
  "meta": {
   "season": "20262027",
   "games": 1409,
-  "finished": 622,
-  "boxscores_added": 7
+  "finished": 623,
+  "boxscores_added": 1
  },
  "data": {
   "2026010009": {
@@ -66103,12 +66103,429 @@
    "start_time_utc": "2026-12-18T02:00:00Z",
    "away": "CAR",
    "home": "UTA",
-   "state": "LIVE",
+   "state": "OFF",
    "schedule_state": "OK",
    "away_score": 0,
    "home_score": 1,
-   "outcome": null,
-   "box": null
+   "outcome": "REG",
+   "box": {
+    "goalies": {
+     "away": {
+      "starter_id": 8483548,
+      "starter_name": "B. Bussi",
+      "all": [
+       {
+        "player_id": 8483548,
+        "name": "B. Bussi",
+        "starter": true,
+        "toi": "57:29",
+        "shots_against": 28,
+        "saves": 27,
+        "goals_against": 1,
+        "decision": "L"
+       },
+       {
+        "player_id": 8481611,
+        "name": "P. Kochetkov",
+        "starter": false,
+        "toi": "00:00",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       }
+      ]
+     },
+     "home": {
+      "starter_id": 8478872,
+      "starter_name": "K. Vejmelka",
+      "all": [
+       {
+        "player_id": 8482657,
+        "name": "S. Cossa",
+        "starter": false,
+        "toi": "00:00",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       },
+       {
+        "player_id": 8478872,
+        "name": "K. Vejmelka",
+        "starter": true,
+        "toi": "60:00",
+        "shots_against": 29,
+        "saves": 29,
+        "goals_against": 0,
+        "decision": "W"
+       }
+      ]
+     }
+    },
+    "skaters": {
+     "8473533": {
+      "name": "J. Staal",
+      "team": "CAR",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "17:47"
+     },
+     "8478427": {
+      "name": "S. Aho",
+      "team": "CAR",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "16:51"
+     },
+     "8482702": {
+      "name": "L. Stankoven",
+      "team": "CAR",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "17:22"
+     },
+     "8482093": {
+      "name": "S. Jarvis",
+      "team": "CAR",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "07:22"
+     },
+     "8477940": {
+      "name": "N. Ehlers",
+      "team": "CAR",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "15:45"
+     },
+     "8477478": {
+      "name": "W. Carrier",
+      "team": "CAR",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "11:38"
+     },
+     "8480830": {
+      "name": "A. Svechnikov",
+      "team": "CAR",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "15:58"
+     },
+     "8476921": {
+      "name": "J. Martinook",
+      "team": "CAR",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "14:08"
+     },
+     "8480762": {
+      "name": "E. Robinson",
+      "team": "CAR",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "11:01"
+     },
+     "8482809": {
+      "name": "J. Blake",
+      "team": "CAR",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "18:43"
+     },
+     "8475791": {
+      "name": "T. Hall",
+      "team": "CAR",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "16:54"
+     },
+     "8476873": {
+      "name": "M. Jankowski",
+      "team": "CAR",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "11:24"
+     },
+     "8476906": {
+      "name": "S. Gostisbehere",
+      "team": "CAR",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "18:25"
+     },
+     "8478970": {
+      "name": "J. Chatfield",
+      "team": "CAR",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "19:37"
+     },
+     "8480817": {
+      "name": "K. Miller",
+      "team": "CAR",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "22:49"
+     },
+     "8482100": {
+      "name": "A. Nikishin",
+      "team": "CAR",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "16:47"
+     },
+     "8480336": {
+      "name": "S. Walker",
+      "team": "CAR",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "20:41"
+     },
+     "8476958": {
+      "name": "J. Slavin",
+      "team": "CAR",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "20:19"
+     },
+     "8477951": {
+      "name": "N. Schmaltz",
+      "team": "UTA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "19:34"
+     },
+     "8479343": {
+      "name": "C. Keller",
+      "team": "UTA",
+      "position": "R",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "19:18"
+     },
+     "8482699": {
+      "name": "D. Guenther",
+      "team": "UTA",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "17:30"
+     },
+     "8476389": {
+      "name": "V. Trocheck",
+      "team": "UTA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "16:59"
+     },
+     "8480855": {
+      "name": "J. McBain",
+      "team": "UTA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "13:03"
+     },
+     "8480849": {
+      "name": "B. Hayton",
+      "team": "UTA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 5,
+      "toi": "16:37"
+     },
+     "8479977": {
+      "name": "K. Yamamoto",
+      "team": "UTA",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "14:24"
+     },
+     "8485594": {
+      "name": "Y. Borikov",
+      "team": "UTA",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "12:01"
+     },
+     "8478474": {
+      "name": "L. Crouse",
+      "team": "UTA",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "13:50"
+     },
+     "8475314": {
+      "name": "A. Lee",
+      "team": "UTA",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "13:29"
+     },
+     "8478831": {
+      "name": "K. Stenlund",
+      "team": "UTA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "13:59"
+     },
+     "8483431": {
+      "name": "L. Cooley",
+      "team": "UTA",
+      "position": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 6,
+      "toi": "17:51"
+     },
+     "8478507": {
+      "name": "J. Marino",
+      "team": "UTA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "17:03"
+     },
+     "8479369": {
+      "name": "A. Peeke",
+      "team": "UTA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "17:18"
+     },
+     "8484386": {
+      "name": "D. Simashev",
+      "team": "UTA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "21:01"
+     },
+     "8477346": {
+      "name": "M. Weegar",
+      "team": "UTA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "18:15"
+     },
+     "8477220": {
+      "name": "N. Schmidt",
+      "team": "UTA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "16:05"
+     },
+     "8479410": {
+      "name": "M. Sergachev",
+      "team": "UTA",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 2,
+      "toi": "21:43"
+     }
+    }
+   }
   },
   "2026020565": {
    "game_id": 2026020565,
@@ -136258,7 +136675,7 @@
    "start_time_utc": "2026-12-18T01:00:00Z",
    "away": "DAL",
    "home": "EDM",
-   "state": "FINAL",
+   "state": "OFF",
    "schedule_state": "OK",
    "away_score": 1,
    "home_score": 5,
