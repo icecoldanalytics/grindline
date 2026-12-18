@@ -17,7 +17,10 @@ PAGE_SIZE = 100
 
 
 def _cayenne(season: str, game_type: int, extra: Optional[str]) -> str:
-    expr = f"seasonId={season} and gameTypeId={game_type}"
+    # Since 2026-12-17 the API only accepts the season as a range, in this
+    # exact order; "seasonId=X and gameTypeId=N" now gets HTTP 400
+    # "Unsupported request (SEASON)". <=X and >=X is the same one season.
+    expr = f"gameTypeId={game_type} and seasonId<={season} and seasonId>={season}"
     return f"{expr} and {extra}" if extra else expr
 
 
@@ -42,7 +45,11 @@ def fetch_report(entity: str, report: str, season: str,
     while True:
         result = transport.get_json(
             f"{BASE}/{entity}/{report}",
-            params={"cayenneExp": _cayenne(season, game_type, None),
+            # isAggregate/isGame are required since 2026-12-17 (else HTTP 400
+            # "Unsupported request (PARAM)"); false/false = one row per player
+            # for the season, as the API returned by default before.
+            params={"isAggregate": "false", "isGame": "false",
+                    "cayenneExp": _cayenne(season, game_type, None),
                     "sort": f'[{{"property":"{id_field}","direction":"ASC"}}]',
                     "limit": PAGE_SIZE, "start": start},
             service=SERVICE, label=f"{entity}-{report}/{season}/{start}",
