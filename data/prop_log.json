@@ -7205,9 +7205,9 @@
       "side": "Over",
       "price": "+100",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 5,
+      "hit": true
     },
     {
       "date": "2026-12-18",
@@ -7218,9 +7218,9 @@
       "side": "Over",
       "price": "+115",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
     },
     {
       "date": "2026-12-18",
@@ -7231,9 +7231,9 @@
       "side": "Over",
       "price": "-145",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 5,
+      "hit": true
     },
     {
       "date": "2026-12-18",
@@ -7244,9 +7244,9 @@
       "side": "Over",
       "price": "-160",
       "book": "fanduel",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 3,
+      "hit": true
     },
     {
       "date": "2026-12-18",
@@ -7257,9 +7257,9 @@
       "side": "Over",
       "price": "+145",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
     },
     {
       "date": "2026-12-18",
@@ -7270,9 +7270,9 @@
       "side": "Over",
       "price": "-160",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-18",
@@ -7283,9 +7283,9 @@
       "side": "Over",
       "price": "-200",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-18",
@@ -7295,6 +7295,110 @@
       "line": "2.5",
       "side": "Over",
       "price": "+100",
+      "book": "draftkings",
+      "graded": true,
+      "actual_stat": 3,
+      "hit": true
+    },
+    {
+      "date": "2026-12-19",
+      "game": "Los Angeles Kings @ Columbus Blue Jackets",
+      "player": "Zach Werenski",
+      "market": "player_shots_on_goal",
+      "line": "3.5",
+      "side": "Over",
+      "price": "+125",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-19",
+      "game": "Utah Mammoth @ Edmonton Oilers",
+      "player": "Evan Bouchard",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+110",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-19",
+      "game": "Montr\u00e9al Canadiens @ Minnesota Wild",
+      "player": "Quinn Hughes",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+110",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-19",
+      "game": "Utah Mammoth @ Edmonton Oilers",
+      "player": "Evan Bouchard",
+      "market": "player_points",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+179",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-19",
+      "game": "Dallas Stars @ Winnipeg Jets",
+      "player": "Miro Heiskanen",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+107",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-19",
+      "game": "Tampa Bay Lightning @ Toronto Maple Leafs",
+      "player": "Darren Raddysh",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+130",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-19",
+      "game": "Boston Bruins @ New Jersey Devils",
+      "player": "Luke Hughes",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+122",
+      "book": "fanduel",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-19",
+      "game": "St Louis Blues @ Washington Capitals",
+      "player": "Philip Broberg",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+150",
       "book": "draftkings",
       "graded": false,
       "actual_stat": null,

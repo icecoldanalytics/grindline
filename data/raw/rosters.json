@@ -3,10 +3,10 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2026-12-18",
- "fetched_at": "2026-12-18T11:56:04+00:00",
+ "for_date": "2026-12-19",
+ "fetched_at": "2026-12-19T11:56:16+00:00",
  "meta": {
-  "players": 801
+  "players": 803
  },
  "data": {
   "ANA": {
@@ -278,13 +278,6 @@
     "group": "forwards",
     "name": "Matthew Poitras"
    },
-   "8482634": {
-    "first_name": "Alex",
-    "last_name": "Steeves",
-    "position": "C",
-    "group": "forwards",
-    "name": "Alex Steeves"
-   },
    "8478401": {
     "first_name": "Pavel",
     "last_name": "Zacha",
@@ -326,6 +319,13 @@
     "position": "D",
     "group": "defensemen",
     "name": "Jordan Harris"
+   },
+   "8480035": {
+    "first_name": "Henri",
+    "last_name": "Jokiharju",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Henri Jokiharju"
    },
    "8476854": {
     "first_name": "Hampus",
@@ -1290,6 +1290,13 @@
     "position": "L",
     "group": "forwards",
     "name": "Artturi Lehkonen"
+   },
+   "8482763": {
+    "first_name": "Fabian",
+    "last_name": "Lysell",
+    "position": "R",
+    "group": "forwards",
+    "name": "Fabian Lysell"
    },
    "8477492": {
     "first_name": "Nathan",
@@ -2280,6 +2287,13 @@
     "position": "G",
     "group": "goalies",
     "name": "Anton Forsberg"
+   },
+   "8484857": {
+    "first_name": "Carter",
+    "last_name": "George",
+    "position": "G",
+    "group": "goalies",
+    "name": "Carter George"
    },
    "8475311": {
     "first_name": "Darcy",
@@ -3939,13 +3953,6 @@
     "group": "forwards",
     "name": "Jagger Firkus"
    },
-   "8484168": {
-    "first_name": "Oscar",
-    "last_name": "Fisker Molgaard",
-    "position": "C",
-    "group": "forwards",
-    "name": "Oscar Fisker Molgaard"
-   },
    "8477919": {
     "first_name": "Frederick",
     "last_name": "Gaudreau",
@@ -4348,6 +4355,13 @@
     "position": "R",
     "group": "forwards",
     "name": "Alexey Toropchenko"
+   },
+   "8477573": {
+    "first_name": "Nathan",
+    "last_name": "Walker",
+    "position": "L",
+    "group": "forwards",
+    "name": "Nathan Walker"
    },
    "8482111": {
     "first_name": "Justin",

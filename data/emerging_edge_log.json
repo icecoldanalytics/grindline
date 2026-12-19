@@ -1297,9 +1297,12 @@
       },
       "n_books": 12,
       "price_source": "live_05:56_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "P. Kochetkov",
+      "goalie_bucket": "number_one",
+      "away_score": 4,
+      "home_score": 3,
+      "fade_won": false
     },
     {
       "date": "2026-12-18",
@@ -1326,9 +1329,12 @@
       },
       "n_books": 12,
       "price_source": "live_05:56_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "J. Gibson",
+      "goalie_bucket": "number_one",
+      "away_score": 2,
+      "home_score": 5,
+      "fade_won": true
     }
   ]
 }
