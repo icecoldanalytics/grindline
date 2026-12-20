@@ -3,10 +3,10 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2026-12-19",
- "fetched_at": "2026-12-19T11:56:16+00:00",
+ "for_date": "2026-12-20",
+ "fetched_at": "2026-12-20T11:56:10+00:00",
  "meta": {
-  "players": 803
+  "players": 799
  },
  "data": {
   "ANA": {
@@ -1156,13 +1156,6 @@
     "group": "forwards",
     "name": "Frank Nazar"
    },
-   "8482172": {
-    "first_name": "Landon",
-    "last_name": "Slaggert",
-    "position": "L",
-    "group": "forwards",
-    "name": "Landon Slaggert"
-   },
    "8482062": {
     "first_name": "Cole",
     "last_name": "Smith",
@@ -1290,13 +1283,6 @@
     "position": "L",
     "group": "forwards",
     "name": "Artturi Lehkonen"
-   },
-   "8482763": {
-    "first_name": "Fabian",
-    "last_name": "Lysell",
-    "position": "R",
-    "group": "forwards",
-    "name": "Fabian Lysell"
    },
    "8477492": {
     "first_name": "Nathan",
@@ -2572,13 +2558,6 @@
     "group": "forwards",
     "name": "Alexandre Texier"
    },
-   "8484403": {
-    "first_name": "Florian",
-    "last_name": "Xhekaj",
-    "position": "L",
-    "group": "forwards",
-    "name": "Florian Xhekaj"
-   },
    "8478851": {
     "first_name": "Alexandre",
     "last_name": "Carrier",
@@ -3175,13 +3154,6 @@
     "group": "forwards",
     "name": "Oliver Bjorkstrand"
    },
-   "8477320": {
-    "first_name": "Anton",
-    "last_name": "Blidh",
-    "position": "L",
-    "group": "forwards",
-    "name": "Anton Blidh"
-   },
    "8482877": {
     "first_name": "Jaroslav",
     "last_name": "Chmelar",
@@ -3202,13 +3174,6 @@
     "position": "R",
     "group": "forwards",
     "name": "Pavel Dorofeyev"
-   },
-   "8478446": {
-    "first_name": "Glenn",
-    "last_name": "Gawdin",
-    "position": "C",
-    "group": "forwards",
-    "name": "Glenn Gawdin"
    },
    "8481789": {
     "first_name": "Tye",
@@ -3845,6 +3810,20 @@
     "position": "L",
     "group": "forwards",
     "name": "Elmer Soderblom"
+   },
+   "8485351": {
+    "first_name": "Bill",
+    "last_name": "Zonnon",
+    "position": "R",
+    "group": "forwards",
+    "name": "Bill Zonnon"
+   },
+   "8483565": {
+    "first_name": "Nick",
+    "last_name": "Blankenburg",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Nick Blankenburg"
    },
    "8483398": {
     "first_name": "Declan",
@@ -4519,6 +4498,13 @@
     "group": "forwards",
     "name": "Sam O'Reilly"
    },
+   "8481592": {
+    "first_name": "Jakob",
+    "last_name": "Pelletier",
+    "position": "L",
+    "group": "forwards",
+    "name": "Jakob Pelletier"
+   },
    "8478010": {
     "first_name": "Brayden",
     "last_name": "Point",
@@ -4716,13 +4702,6 @@
     "position": "L",
     "group": "forwards",
     "name": "Miles Wood"
-   },
-   "8483565": {
-    "first_name": "Nick",
-    "last_name": "Blankenburg",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Nick Blankenburg"
    },
    "8484805": {
     "first_name": "Ben",
@@ -5678,13 +5657,6 @@
     "position": "G",
     "group": "goalies",
     "name": "Charlie Lindgren"
-   },
-   "8483532": {
-    "first_name": "Clay",
-    "last_name": "Stevenson",
-    "position": "G",
-    "group": "goalies",
-    "name": "Clay Stevenson"
    },
    "8480313": {
     "first_name": "Logan",

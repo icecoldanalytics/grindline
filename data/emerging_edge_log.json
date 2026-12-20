@@ -1335,6 +1335,64 @@
       "away_score": 2,
       "home_score": 5,
       "fade_won": true
+    },
+    {
+      "date": "2026-12-20",
+      "away": "LAK",
+      "home": "BUF",
+      "away_rest": 1,
+      "home_rest": 2,
+      "signal": "emerging_edge",
+      "home_ml_avg": -158.7,
+      "home_ml_best": -152,
+      "home_book_prices": {
+        "draftkings": -162,
+        "fanatics": -165,
+        "betmgm": -165,
+        "williamhill_us": -162,
+        "betrivers": -152,
+        "fanduel": -164,
+        "bovada": -155,
+        "betonlineag": -155,
+        "lowvig": -155,
+        "betus": -155,
+        "mybookieag": -157,
+        "circasports": -158
+      },
+      "n_books": 12,
+      "price_source": "live_05:56_MT",
+      "graded": false,
+      "away_starter": null,
+      "goalie_bucket": null
+    },
+    {
+      "date": "2026-12-20",
+      "away": "TBL",
+      "home": "DET",
+      "away_rest": 1,
+      "home_rest": 2,
+      "signal": "emerging_edge",
+      "home_ml_avg": 104.1,
+      "home_ml_best": 108,
+      "home_book_prices": {
+        "draftkings": 102,
+        "fanatics": 105,
+        "betmgm": 105,
+        "williamhill_us": 105,
+        "betrivers": 108,
+        "fanduel": 102,
+        "bovada": 105,
+        "betonlineag": 107,
+        "lowvig": 107,
+        "betus": 100,
+        "mybookieag": 100,
+        "circasports": 104
+      },
+      "n_books": 12,
+      "price_source": "live_05:56_MT",
+      "graded": false,
+      "away_starter": null,
+      "goalie_bucket": null
     }
   ]
 }

@@ -7309,9 +7309,9 @@
       "side": "Over",
       "price": "+125",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 4,
+      "hit": true
     },
     {
       "date": "2026-12-19",
@@ -7322,9 +7322,9 @@
       "side": "Over",
       "price": "+110",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 4,
+      "hit": true
     },
     {
       "date": "2026-12-19",
@@ -7335,9 +7335,9 @@
       "side": "Over",
       "price": "+110",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 2,
+      "hit": false
     },
     {
       "date": "2026-12-19",
@@ -7348,9 +7348,9 @@
       "side": "Over",
       "price": "+179",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
     },
     {
       "date": "2026-12-19",
@@ -7361,9 +7361,9 @@
       "side": "Over",
       "price": "+107",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-19",
@@ -7374,9 +7374,9 @@
       "side": "Over",
       "price": "+130",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 6,
+      "hit": true
     },
     {
       "date": "2026-12-19",
@@ -7387,9 +7387,9 @@
       "side": "Over",
       "price": "+122",
       "book": "fanduel",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 7,
+      "hit": true
     },
     {
       "date": "2026-12-19",
@@ -7399,6 +7399,110 @@
       "line": "0.5",
       "side": "Over",
       "price": "+150",
+      "book": "draftkings",
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
+    },
+    {
+      "date": "2026-12-20",
+      "game": "Seattle Kraken @ Colorado Avalanche",
+      "player": "Cale Makar",
+      "market": "player_goal_scorer_anytime",
+      "line": "Anytime",
+      "side": "Yes",
+      "price": "+285",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-20",
+      "game": "Philadelphia Flyers @ Boston Bruins",
+      "player": "Charlie McAvoy",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+100",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-20",
+      "game": "Tampa Bay Lightning @ Detroit Red Wings",
+      "player": "Moritz Seider",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+115",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-20",
+      "game": "Nashville Predators @ New Jersey Devils",
+      "player": "Roman Josi",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-164",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-20",
+      "game": "Philadelphia Flyers @ Boston Bruins",
+      "player": "Charlie McAvoy",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-114",
+      "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-20",
+      "game": "Ottawa Senators @ Chicago Blackhawks",
+      "player": "Jake Sanderson",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+140",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-20",
+      "game": "Los Angeles Kings @ Buffalo Sabres",
+      "player": "Rasmus Dahlin",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-140",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-20",
+      "game": "Anaheim Ducks @ Edmonton Oilers",
+      "player": "Evan Bouchard",
+      "market": "player_goal_scorer_anytime",
+      "line": "Anytime",
+      "side": "Yes",
+      "price": "+310",
       "book": "draftkings",
       "graded": false,
       "actual_stat": null,
