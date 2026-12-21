@@ -7413,9 +7413,9 @@
       "side": "Yes",
       "price": "+285",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-20",
@@ -7426,9 +7426,9 @@
       "side": "Over",
       "price": "+100",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 3,
+      "hit": true
     },
     {
       "date": "2026-12-20",
@@ -7439,9 +7439,9 @@
       "side": "Over",
       "price": "+115",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-20",
@@ -7452,9 +7452,9 @@
       "side": "Over",
       "price": "-164",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 2,
+      "hit": true
     },
     {
       "date": "2026-12-20",
@@ -7465,9 +7465,9 @@
       "side": "Over",
       "price": "-114",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-20",
@@ -7478,9 +7478,9 @@
       "side": "Over",
       "price": "+140",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
     },
     {
       "date": "2026-12-20",
@@ -7491,9 +7491,9 @@
       "side": "Over",
       "price": "-140",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-20",
@@ -7504,6 +7504,110 @@
       "side": "Yes",
       "price": "+310",
       "book": "draftkings",
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
+    },
+    {
+      "date": "2026-12-21",
+      "game": "Columbus Blue Jackets @ Philadelphia Flyers",
+      "player": "Zach Werenski",
+      "market": "player_shots_on_goal",
+      "line": "3.5",
+      "side": "Over",
+      "price": "+129",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-21",
+      "game": "Carolina Hurricanes @ Vegas Golden Knights",
+      "player": "Shea Theodore",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+178",
+      "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-21",
+      "game": "Carolina Hurricanes @ Vegas Golden Knights",
+      "player": "Jack Eichel",
+      "market": "player_points",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+169",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-21",
+      "game": "Washington Capitals @ Toronto Maple Leafs",
+      "player": "Darren Raddysh",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+120",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-21",
+      "game": "St Louis Blues @ Florida Panthers",
+      "player": "Seth Jones",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+110",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-21",
+      "game": "Utah Mammoth @ Vancouver Canucks",
+      "player": "Filip Hronek",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+104",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-21",
+      "game": "Washington Capitals @ Toronto Maple Leafs",
+      "player": "Auston Matthews",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+110",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-21",
+      "game": "Columbus Blue Jackets @ Philadelphia Flyers",
+      "player": "Jamie Drysdale",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+120",
+      "book": "betmgm",
       "graded": false,
       "actual_stat": null,
       "hit": null

@@ -1361,9 +1361,12 @@
       },
       "n_books": 12,
       "price_source": "live_05:56_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "C. George",
+      "goalie_bucket": "backup",
+      "away_score": 2,
+      "home_score": 5,
+      "fade_won": true
     },
     {
       "date": "2026-12-20",
@@ -1390,9 +1393,12 @@
       },
       "n_books": 12,
       "price_source": "live_05:56_MT",
-      "graded": false,
-      "away_starter": null,
-      "goalie_bucket": null
+      "graded": true,
+      "away_starter": "M. Sogaard",
+      "goalie_bucket": "backup",
+      "away_score": 1,
+      "home_score": 4,
+      "fade_won": true
     }
   ]
 }

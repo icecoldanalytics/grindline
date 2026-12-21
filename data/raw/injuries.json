@@ -3,10 +3,10 @@
  "service": "espn_injuries",
  "endpoint": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/injuries",
  "params": {},
- "for_date": "2026-12-20",
- "fetched_at": "2026-12-20T11:56:12+00:00",
+ "for_date": "2026-12-21",
+ "fetched_at": "2026-12-21T11:56:17+00:00",
  "meta": {
-  "espn_timestamp": "2026-12-20T11:56:10Z",
+  "espn_timestamp": "2026-12-21T11:56:11Z",
   "season": "2026-27",
   "teams_listed": [
    "ANA",
@@ -18,7 +18,6 @@
    "DAL",
    "DET",
    "EDM",
-   "FLA",
    "LAK",
    "MIN",
    "MTL",
@@ -42,6 +41,17 @@
   "skipped_entries": 0
  },
  "data": [
+  {
+   "team": "ANA",
+   "player": "Ryan Poehling",
+   "position": "C",
+   "status": "Day-To-Day",
+   "injury": "Upper Body",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-21T02:32Z",
+   "comment": "day-to-day",
+   "espn_player_id": "4233668"
+  },
   {
    "team": "ANA",
    "player": "Jeff Malott",
@@ -81,9 +91,9 @@
    "position": "D",
    "status": "Out",
    "injury": "Undisclosed",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-18T17:30Z",
-   "comment": "Borgen will not travel for Saturday's clash with New Jersey due to an undisclosed injury, Steve Conroy of the Boston Herald reports.",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-20T17:06Z",
+   "comment": "out",
    "espn_player_id": "3941946"
   },
   {
@@ -121,13 +131,35 @@
   },
   {
    "team": "BUF",
-   "player": "Jason Zucker",
+   "player": "Beck Malenstyn",
    "position": "LW",
    "status": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-21T02:44Z",
+   "comment": "Malenstyn is dealing with an illness, according to Joe Yerdon of Bleacher Report on Sunday.",
+   "espn_player_id": "4063240"
+  },
+  {
+   "team": "BUF",
+   "player": "Jiri Kulich",
+   "position": "C",
+   "status": "Out",
+   "injury": "Lower Body",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-21T02:41Z",
+   "comment": "Head coach Lindy Ruff said that Kulich played through a lower-body injury during Sunday's 5-2 win over the Kings and is doubtful for Tuesday's game in Pittsburgh, Joe Yerdon of Bleacher Report reports.",
+   "espn_player_id": "5080176"
+  },
+  {
+   "team": "BUF",
+   "player": "Jason Zucker",
+   "position": "LW",
+   "status": "Injured Reserve",
    "injury": "Upper Body",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T02:43Z",
-   "comment": "day-to-day",
+   "return_date": "2027-01-09",
+   "updated": "2026-12-20T19:35Z",
+   "comment": "ir",
    "espn_player_id": "2593315"
   },
   {
@@ -153,25 +185,14 @@
    "espn_player_id": "5080160"
   },
   {
-   "team": "BUF",
-   "player": "Matt Grzelcyk",
-   "position": "D",
-   "status": "Injured Reserve",
-   "injury": "Lower Body",
-   "return_date": "2026-12-20",
-   "updated": "2026-10-13T20:51Z",
-   "comment": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
-   "espn_player_id": "3069448"
-  },
-  {
    "team": "CGY",
    "player": "Zayne Parekh",
    "position": "D",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Upper Body",
    "return_date": "2026-12-22",
-   "updated": "2026-12-18T20:15Z",
-   "comment": "Parekh will not be in the lineup versus the Panthers on Saturday due to an upper-body injury, Flames TV host Brendan Parker reports.",
+   "updated": "2026-12-20T12:51Z",
+   "comment": "day-to-day",
    "espn_player_id": "5216878"
   },
   {
@@ -200,11 +221,11 @@
    "team": "CHI",
    "player": "Spencer Knight",
    "position": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "injury": "Illness",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T15:13Z",
-   "comment": "Knight (illness) didn't participate in Saturday's practice, according to Ben Pope of the Chicago Sun-Times.",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-20T12:13Z",
+   "comment": "out",
    "espn_player_id": "4565234"
   },
   {
@@ -275,17 +296,6 @@
   },
   {
    "team": "COL",
-   "player": "Nathan MacKinnon",
-   "position": "C",
-   "status": "Injured Reserve",
-   "injury": "Lower Body",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-15T20:25Z",
-   "comment": "MacKinnon (lower body) practiced Tuesday and is stringing together good days of progress, Jesse Montano of Altitude Sports Radio reports.",
-   "espn_player_id": "3041969"
-  },
-  {
-   "team": "COL",
    "player": "Josh Manson",
    "position": "D",
    "status": "Injured Reserve",
@@ -297,36 +307,25 @@
   },
   {
    "team": "DAL",
-   "player": "Nils Lundkvist",
+   "player": "Tyler Myers",
    "position": "D",
    "status": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-20T04:04Z",
-   "comment": "Lundkvist left Saturday's game against the Jets due to an illness, per Mike Heika of the Stars' official site.",
-   "espn_player_id": "4352800"
+   "injury": "Lower Body",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-21T05:17Z",
+   "comment": "day-to-day",
+   "espn_player_id": "5052"
   },
   {
    "team": "DAL",
    "player": "Mikko Rantanen",
    "position": "RW",
-   "status": "Day-To-Day",
-   "injury": "Upper Body",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-20T04:02Z",
-   "comment": "Rantanen (upper body) isn't likely to play Sunday versus Winnipeg, per Mike Heika of the Stars' official site.",
+   "status": "Injured Reserve",
+   "injury": "Hand",
+   "return_date": "2027-01-15",
+   "updated": "2026-12-20T17:25Z",
+   "comment": "ir",
    "espn_player_id": "3899938"
-  },
-  {
-   "team": "DAL",
-   "player": "Tyler Myers",
-   "position": "D",
-   "status": "Out",
-   "injury": "Lower Body",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T23:53Z",
-   "comment": "Myers (lower body) is expected to miss Saturday's game against Dallas, per Mike Heika of the Stars' official site.",
-   "espn_player_id": "5052"
   },
   {
    "team": "DAL",
@@ -362,26 +361,15 @@
    "espn_player_id": "5161"
   },
   {
-   "team": "DAL",
-   "player": "Lian Bichsel",
-   "position": "D",
-   "status": "Injured Reserve",
-   "injury": "Lower Body",
-   "return_date": "2026-12-22",
-   "updated": "2026-12-07T18:32Z",
-   "comment": "Bichsel (lower body) got onto the ice for the first time Monday, Robert Tiffin of NHL.com reports.",
-   "espn_player_id": "5080162"
-  },
-  {
    "team": "DET",
-   "player": "Nate Danielson",
-   "position": "C",
-   "status": "Out",
+   "player": "Ben Chiarot",
+   "position": "D",
+   "status": "Day-To-Day",
    "injury": "Upper Body",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-18T23:48Z",
-   "comment": "out",
-   "espn_player_id": "5149175"
+   "return_date": "2026-12-22",
+   "updated": "2026-12-21T02:04Z",
+   "comment": "day-to-day",
+   "espn_player_id": "5246"
   },
   {
    "team": "DET",
@@ -389,7 +377,7 @@
    "position": "G",
    "status": "Injured Reserve",
    "injury": "Lower Body",
-   "return_date": "2026-12-20",
+   "return_date": "2026-12-31",
    "updated": "2026-12-17T14:30Z",
    "comment": "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday.",
    "espn_player_id": "3942714"
@@ -400,7 +388,7 @@
    "position": "C",
    "status": "Injured Reserve",
    "injury": "Undisclosed",
-   "return_date": "2026-12-20",
+   "return_date": "2026-12-28",
    "updated": "2026-12-05T03:26Z",
    "comment": "Appleton (undisclosed) was placed on injured reserve Friday.",
    "espn_player_id": "3942043"
@@ -409,11 +397,11 @@
    "team": "EDM",
    "player": "Shakir Mukhamadullin",
    "position": "D",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Undisclosed",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T20:12Z",
-   "comment": "Mukhamadullin (undisclosed) won't play against Utah on Saturday, per Janson Duench of The Athletic.",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-21T05:17Z",
+   "comment": "day-to-day",
    "espn_player_id": "4697403"
   },
   {
@@ -472,22 +460,11 @@
    "espn_player_id": "4588331"
   },
   {
-   "team": "FLA",
-   "player": "Jonah Gadjovich",
-   "position": "LW",
-   "status": "Injured Reserve",
-   "injury": "Neck",
-   "return_date": "2027-01-24",
-   "updated": "2026-11-19T16:20Z",
-   "comment": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
-   "espn_player_id": "4233890"
-  },
-  {
    "team": "LAK",
    "player": "Darcy Kuemper",
    "position": "G",
    "status": "Injured Reserve",
-   "injury": "Undisclosed",
+   "injury": "Lower Body",
    "return_date": "2026-12-26",
    "updated": "2026-12-18T19:06Z",
    "comment": "Kuemper (undisclosed) was placed on injured reserve Friday.",
@@ -510,7 +487,7 @@
    "position": "RW",
    "status": "Out",
    "injury": "Undisclosed",
-   "return_date": "2026-12-22",
+   "return_date": "2026-12-26",
    "updated": "2026-12-17T18:27Z",
    "comment": "out",
    "espn_player_id": "5216860"
@@ -532,7 +509,7 @@
    "position": "LW",
    "status": "Injured Reserve",
    "injury": "Lower Body",
-   "return_date": "2026-12-22",
+   "return_date": "2026-12-26",
    "updated": "2026-12-17T17:24Z",
    "comment": "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports.",
    "espn_player_id": "5833"
@@ -550,17 +527,6 @@
   },
   {
    "team": "NJD",
-   "player": "Cody Glass",
-   "position": "C",
-   "status": "Injured Reserve",
-   "injury": "Lower Body",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-11T22:28Z",
-   "comment": "ir",
-   "espn_player_id": "4233568"
-  },
-  {
-   "team": "NJD",
    "player": "Johnathan Kovacevic",
    "position": "D",
    "status": "Injured Reserve",
@@ -572,6 +538,39 @@
   },
   {
    "team": "NYI",
+   "player": "Ilya Sorokin",
+   "position": "G",
+   "status": "Day-To-Day",
+   "injury": "Undisclosed",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-21T03:21Z",
+   "comment": "Sorokin (undisclosed) left Sunday's 4-3 overtime win over the Rangers in the third period, and there was no update on his status after the game, according to Stefen Rosner of NHL.com.",
+   "espn_player_id": "3151981"
+  },
+  {
+   "team": "NYI",
+   "player": "Mitchell Chaffee",
+   "position": "RW",
+   "status": "Out",
+   "injury": "Lower Body",
+   "return_date": "2026-12-30",
+   "updated": "2026-12-21T00:03Z",
+   "comment": "Chaffee (lower body) will miss 1-2 weeks, the Islanders announced Sunday.",
+   "espn_player_id": "4419646"
+  },
+  {
+   "team": "NYI",
+   "player": "Bo Horvat",
+   "position": "C",
+   "status": "Out",
+   "injury": "Lower Body",
+   "return_date": "2027-01-20",
+   "updated": "2026-12-20T23:51Z",
+   "comment": "Horvat (lower body) will be out for 4-6 weeks, the Islanders announced Sunday.",
+   "espn_player_id": "3042002"
+  },
+  {
+   "team": "NYI",
    "player": "Ryan Pulock",
    "position": "D",
    "status": "Injured Reserve",
@@ -580,28 +579,6 @@
    "updated": "2026-12-19T18:35Z",
    "comment": "Pulock (shoulder) was placed on injured reserve Saturday, retroactive to Nov. 19.",
    "espn_player_id": "3042019"
-  },
-  {
-   "team": "NYI",
-   "player": "Bo Horvat",
-   "position": "C",
-   "status": "Day-To-Day",
-   "injury": "Undisclosed",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T06:16Z",
-   "comment": "Horvat left Friday's game versus the Golden Knights due to an undisclosed injury, and there was no update on his status after the contest, Stefen Rosner of NHL.com reports.",
-   "espn_player_id": "3042002"
-  },
-  {
-   "team": "NYI",
-   "player": "Mitchell Chaffee",
-   "position": "RW",
-   "status": "Day-To-Day",
-   "injury": "Lower Body",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T04:23Z",
-   "comment": "Chaffee (lower body) won't return to Friday's game versus the Golden Knights.",
-   "espn_player_id": "4419646"
   },
   {
    "team": "NYI",
@@ -626,28 +603,6 @@
    "espn_player_id": "5517"
   },
   {
-   "team": "NYI",
-   "player": "Alexander Romanov",
-   "position": "D",
-   "status": "Injured Reserve",
-   "injury": "Knee",
-   "return_date": "2027-04-08",
-   "updated": "2026-10-19T13:56Z",
-   "comment": "ir",
-   "espn_player_id": "4587854"
-  },
-  {
-   "team": "NYR",
-   "player": "Sean Durzi",
-   "position": "D",
-   "status": "Day-To-Day",
-   "injury": "Undisclosed",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T18:25Z",
-   "comment": "Durzi (undisclosed) is considered a game-time decision for Sunday's road contest against the Islanders, per Vince Z. Mercogliano of The Athletic.",
-   "espn_player_id": "4378683"
-  },
-  {
    "team": "NYR",
    "player": "Eeli Tolvanen",
    "position": "RW",
@@ -660,17 +615,6 @@
   },
   {
    "team": "NYR",
-   "player": "Oliver Bjorkstrand",
-   "position": "RW",
-   "status": "Injured Reserve",
-   "injury": "Upper Body",
-   "return_date": "2027-01-30",
-   "updated": "2026-11-21T16:33Z",
-   "comment": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
-   "espn_player_id": "3042095"
-  },
-  {
-   "team": "NYR",
    "player": "Alberts Smits",
    "position": "D",
    "status": "Injured Reserve",
@@ -679,28 +623,6 @@
    "updated": "2026-11-21T16:18Z",
    "comment": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday.",
    "espn_player_id": "5334662"
-  },
-  {
-   "team": "NYR",
-   "player": "Joe Veleno",
-   "position": "C",
-   "status": "Injured Reserve",
-   "injury": "Lower Body",
-   "return_date": "2026-12-27",
-   "updated": "2026-11-20T16:23Z",
-   "comment": "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports.",
-   "espn_player_id": "4352804"
-  },
-  {
-   "team": "NYR",
-   "player": "Igor Shesterkin",
-   "position": "G",
-   "status": "Injured Reserve",
-   "injury": "Knee",
-   "return_date": "2027-09-15",
-   "updated": "2026-10-11T21:06Z",
-   "comment": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
-   "espn_player_id": "3151297"
   },
   {
    "team": "NYR",
@@ -737,6 +659,17 @@
   },
   {
    "team": "PHI",
+   "player": "Owen Tippett",
+   "position": "RW",
+   "status": "Out",
+   "injury": "Lower Body",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-20T16:12Z",
+   "comment": "Tippett (undisclosed) will not play in Sunday's road clash against the Bruins and is also expected to miss Monday's home contest against the Blue Jackets, per Gabriela Carroll of The Philadelphia Inquirer.",
+   "espn_player_id": "4392072"
+  },
+  {
+   "team": "PHI",
    "player": "Dan Vladar",
    "position": "G",
    "status": "Injured Reserve",
@@ -745,17 +678,6 @@
    "updated": "2026-12-07T16:44Z",
    "comment": "Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday.",
    "espn_player_id": "3942459"
-  },
-  {
-   "team": "PHI",
-   "player": "Nikita Grebenkin",
-   "position": "RW",
-   "status": "Injured Reserve",
-   "injury": "Back",
-   "return_date": "2027-02-13",
-   "updated": "2026-10-10T16:58Z",
-   "comment": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
-   "espn_player_id": "5188490"
   },
   {
    "team": "PIT",
@@ -824,25 +746,14 @@
    "espn_player_id": "3025524"
   },
   {
-   "team": "PIT",
-   "player": "Ryan Graves",
-   "position": "D",
-   "status": "Injured Reserve",
-   "injury": "Knee",
-   "return_date": "2027-01-31",
-   "updated": "2026-09-27T15:21Z",
-   "comment": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
-   "espn_player_id": "3042122"
-  },
-  {
    "team": "SJS",
    "player": "Yaroslav Askarov",
    "position": "G",
-   "status": "Day-To-Day",
+   "status": "Injured Reserve",
    "injury": "Hand",
-   "return_date": "2026-12-22",
-   "updated": "2026-12-20T07:07Z",
-   "comment": "Askarov sustained an apparent hand injury versus the Canucks on Saturday, and there was no update on his status after the contest, Curtis Pashelka of The San Jose Mercury News reports.",
+   "return_date": "2026-12-28",
+   "updated": "2026-12-20T17:52Z",
+   "comment": "Askarov (hand) was placed on injured reserve Sunday, per Curtis Pashelka of The San Jose Mercury News.",
    "espn_player_id": "4697394"
   },
   {
@@ -893,11 +804,11 @@
    "team": "STL",
    "player": "Pavel Buchnevich",
    "position": "LW",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Lower Body",
    "return_date": "2026-12-21",
-   "updated": "2026-12-19T22:53Z",
-   "comment": "out",
+   "updated": "2026-12-20T12:51Z",
+   "comment": "day-to-day",
    "espn_player_id": "3042081"
   },
   {
@@ -923,15 +834,15 @@
    "espn_player_id": "4063268"
   },
   {
-   "team": "STL",
-   "player": "Torey Krug",
-   "position": "D",
-   "status": "Injured Reserve",
-   "injury": "Ankle",
-   "return_date": "2027-07-01",
-   "updated": "2026-10-13T01:42Z",
-   "comment": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
-   "espn_player_id": "2952729"
+   "team": "TBL",
+   "player": "Andrei Vasilevskiy",
+   "position": "G",
+   "status": "Day-To-Day",
+   "injury": "Upper Body",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-21T05:17Z",
+   "comment": "day-to-day",
+   "espn_player_id": "2976847"
   },
   {
    "team": "TBL",
@@ -943,17 +854,6 @@
    "updated": "2026-12-19T22:18Z",
    "comment": "Gourde (lower body) is week-to-week, per Eduardo A. Encina of the Tampa Bay Times on Saturday.",
    "espn_player_id": "3094261"
-  },
-  {
-   "team": "TBL",
-   "player": "Andrei Vasilevskiy",
-   "position": "G",
-   "status": "Out",
-   "injury": "Upper Body",
-   "return_date": "2026-12-22",
-   "updated": "2026-12-19T17:00Z",
-   "comment": "Vasilevskiy isn't expected to be available for Tampa Bay's two-game road trip, which starts in Toronto on Saturday, Gabby Shirley of the Lightning's official site reports.",
-   "espn_player_id": "2976847"
   },
   {
    "team": "TBL",
@@ -972,7 +872,7 @@
    "position": "LW",
    "status": "Injured Reserve",
    "injury": "Lower Body",
-   "return_date": "2026-12-20",
+   "return_date": "2026-12-22",
    "updated": "2026-12-05T16:12Z",
    "comment": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times.",
    "espn_player_id": "4065019"
@@ -1012,17 +912,6 @@
   },
   {
    "team": "TOR",
-   "player": "Miles Wood",
-   "position": "LW",
-   "status": "Injured Reserve",
-   "injury": "Undisclosed",
-   "return_date": "2026-12-30",
-   "updated": "2026-10-29T00:11Z",
-   "comment": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
-   "espn_player_id": "3042110"
-  },
-  {
-   "team": "TOR",
    "player": "Marshall Rifai",
    "position": "D",
    "status": "Injured Reserve",
@@ -1031,17 +920,6 @@
    "updated": "2026-10-23T02:22Z",
    "comment": "ir",
    "espn_player_id": "4419778"
-  },
-  {
-   "team": "TOR",
-   "player": "Max Domi",
-   "position": "C",
-   "status": "Injured Reserve",
-   "injury": "Back",
-   "return_date": "2027-04-10",
-   "updated": "2026-09-30T18:51Z",
-   "comment": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
-   "espn_player_id": "3042014"
   },
   {
    "team": "TOR",
@@ -1080,11 +958,11 @@
    "team": "UTA",
    "player": "Logan Cooley",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Lower Body",
    "return_date": "2026-12-21",
-   "updated": "2026-12-19T20:21Z",
-   "comment": "Cooley (lower body) won't play against Edmonton on Saturday.",
+   "updated": "2026-12-20T12:51Z",
+   "comment": "day-to-day",
    "espn_player_id": "5080143"
   },
   {
@@ -1111,6 +989,17 @@
   },
   {
    "team": "VAN",
+   "player": "Elias Pettersson",
+   "position": "C",
+   "status": "Day-To-Day",
+   "injury": "Upper Body",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-20T12:51Z",
+   "comment": "day-to-day",
+   "espn_player_id": "4233566"
+  },
+  {
+   "team": "VAN",
    "player": "Jake DeBrusk",
    "position": "LW",
    "status": "Injured Reserve",
@@ -1119,17 +1008,6 @@
    "updated": "2026-12-19T20:48Z",
    "comment": "DeBrusk (upper body) is week-to-week, according to Sportsnet on Saturday.",
    "espn_player_id": "3900240"
-  },
-  {
-   "team": "VAN",
-   "player": "Elias Pettersson",
-   "position": "C",
-   "status": "Out",
-   "injury": "Upper Body",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-19T19:48Z",
-   "comment": "out",
-   "espn_player_id": "4233566"
   },
   {
    "team": "VAN",
@@ -1176,17 +1054,6 @@
    "espn_player_id": "3069342"
   },
   {
-   "team": "VAN",
-   "player": "Thatcher Demko",
-   "position": "G",
-   "status": "Injured Reserve",
-   "injury": "Hip",
-   "return_date": "2026-12-21",
-   "updated": "2026-09-28T17:58Z",
-   "comment": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
-   "espn_player_id": "3096217"
-  },
-  {
    "team": "VGK",
    "player": "Brett Howden",
    "position": "C",
@@ -1221,25 +1088,36 @@
   },
   {
    "team": "WPG",
-   "player": "Nico Daws",
-   "position": "G",
+   "player": "Elias Salomonsson",
+   "position": "D",
    "status": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-20T04:11Z",
-   "comment": "Although Daws entered Saturday's 4-2 win over Dallas in the third period to replace Stuart Skinner (illness), Daws is also dealing with an illness.",
-   "espn_player_id": "4697683"
+   "injury": "Undisclosed",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-21T02:00Z",
+   "comment": "day-to-day",
+   "espn_player_id": "5080223"
   },
   {
    "team": "WPG",
-   "player": "Stuart Skinner",
-   "position": "G",
+   "player": "Kyle Connor",
+   "position": "LW",
    "status": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-20T04:07Z",
-   "comment": "Skinner didn't complete Saturday's game against Dallas because he was dealing with an illness, per Mike McIntyre of the Winnipeg Free Press.",
-   "espn_player_id": "4268767"
+   "injury": "Undisclosed",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-21T01:55Z",
+   "comment": "Connor (undisclosed) exited Sunday's 5-3 loss to the Stars late in the third period, and there was no update on his status after the game, according to Ken Wiebe of The Winnipeg Free Press.",
+   "espn_player_id": "3899952"
+  },
+  {
+   "team": "WPG",
+   "player": "Nico Daws",
+   "position": "G",
+   "status": "Out",
+   "injury": "Undisclosed",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-21T01:41Z",
+   "comment": "Head coach Scott Arniel said Sunday that he doesn't think Daws (illness/undisclosed) will travel with the team for Tuesday's game in Nashville, Ken Wiebe of The Winnipeg Free Press reports.",
+   "espn_player_id": "4697683"
   },
   {
    "team": "WPG",
@@ -1251,17 +1129,6 @@
    "updated": "2026-12-10T16:38Z",
    "comment": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnipeg Free Press reports.",
    "espn_player_id": "2590861"
-  },
-  {
-   "team": "WPG",
-   "player": "Nick Bjugstad",
-   "position": "C",
-   "status": "Injured Reserve",
-   "injury": "Pectoral",
-   "return_date": "2027-03-11",
-   "updated": "2026-10-23T16:48Z",
-   "comment": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
-   "espn_player_id": "5828"
   }
  ]
 }

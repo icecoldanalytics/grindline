@@ -3,10 +3,10 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2026-12-20",
- "fetched_at": "2026-12-20T11:56:10+00:00",
+ "for_date": "2026-12-21",
+ "fetched_at": "2026-12-21T11:56:14+00:00",
  "meta": {
-  "players": 799
+  "players": 800
  },
  "data": {
   "ANA": {
@@ -313,13 +313,6 @@
     "group": "defensemen",
     "name": "Connor Clifton"
    },
-   "8480887": {
-    "first_name": "Jordan",
-    "last_name": "Harris",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Jordan Harris"
-   },
    "8480035": {
     "first_name": "Henri",
     "last_name": "Jokiharju",
@@ -447,6 +440,13 @@
     "position": "C",
     "group": "forwards",
     "name": "Noah Ostlund"
+   },
+   "8484255": {
+    "first_name": "Jason",
+    "last_name": "Polin",
+    "position": "R",
+    "group": "forwards",
+    "name": "Jason Polin"
    },
    "8482097": {
     "first_name": "Jack",
@@ -1454,6 +1454,13 @@
     "group": "forwards",
     "name": "Roope Hintz"
    },
+   "8486130": {
+    "first_name": "Dylan",
+    "last_name": "Hryckowian",
+    "position": "R",
+    "group": "forwards",
+    "name": "Dylan Hryckowian"
+   },
    "8484829": {
     "first_name": "Justin",
     "last_name": "Hryckowian",
@@ -1509,6 +1516,13 @@
     "position": "C",
     "group": "forwards",
     "name": "Tyler Seguin"
+   },
+   "8483514": {
+    "first_name": "Matthew",
+    "last_name": "Seminoff",
+    "position": "R",
+    "group": "forwards",
+    "name": "Matthew Seminoff"
    },
    "8479351": {
     "first_name": "Sam",
@@ -2572,13 +2586,6 @@
     "group": "defensemen",
     "name": "Noah Dobson"
    },
-   "8483686": {
-    "first_name": "Adam",
-    "last_name": "Engstrom",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Adam Engstrom"
-   },
    "8482087": {
     "first_name": "Kaiden",
     "last_name": "Guhle",
@@ -2671,13 +2678,6 @@
     "position": "R",
     "group": "forwards",
     "name": "Arseny Gritsyuk"
-   },
-   "8484177": {
-    "first_name": "Lenni",
-    "last_name": "Hameenaho",
-    "position": "R",
-    "group": "forwards",
-    "name": "Lenni Hameenaho"
    },
    "8480002": {
     "first_name": "Nico",
@@ -3039,6 +3039,13 @@
     "position": "L",
     "group": "forwards",
     "name": "Matias Maccelli"
+   },
+   "8481237": {
+    "first_name": "Kyle",
+    "last_name": "MacLean",
+    "position": "C",
+    "group": "forwards",
+    "name": "Kyle MacLean"
    },
    "8476419": {
     "first_name": "Jean-Gabriel",
@@ -3860,13 +3867,6 @@
     "group": "defensemen",
     "name": "Kris Letang"
    },
-   "8482470": {
-    "first_name": "Ilya",
-    "last_name": "Solovyov",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Ilya Solovyov"
-   },
    "8481056": {
     "first_name": "Spencer",
     "last_name": "Stastney",
@@ -4227,6 +4227,13 @@
     "position": "G",
     "group": "goalies",
     "name": "Yaroslav Askarov"
+   },
+   "8477480": {
+    "first_name": "Eric",
+    "last_name": "Comrie",
+    "position": "G",
+    "group": "goalies",
+    "name": "Eric Comrie"
    },
    "8477968": {
     "first_name": "Alex",
@@ -5404,13 +5411,6 @@
     "group": "forwards",
     "name": "Gabriel Vilardi"
    },
-   "8484242": {
-    "first_name": "Brayden",
-    "last_name": "Yager",
-    "position": "C",
-    "group": "forwards",
-    "name": "Brayden Yager"
-   },
    "8482459": {
     "first_name": "Tyrel",
     "last_name": "Bauer",
@@ -5480,6 +5480,13 @@
     "position": "G",
     "group": "goalies",
     "name": "Nico Daws"
+   },
+   "8483659": {
+    "first_name": "Isaac",
+    "last_name": "Poulter",
+    "position": "G",
+    "group": "goalies",
+    "name": "Isaac Poulter"
    },
    "8479973": {
     "first_name": "Stuart",
