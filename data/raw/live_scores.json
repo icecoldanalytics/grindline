@@ -1,33 +1,20 @@
 {
  "name": "live_scores",
  "service": "nhl",
- "endpoint": "https://api-web.nhle.com/v1/score/2026-12-21",
+ "endpoint": "https://api-web.nhle.com/v1/score/2026-12-22",
  "params": {
-  "date": "2026-12-21"
+  "date": "2026-12-22"
  },
- "for_date": "2026-12-21",
- "fetched_at": "2026-12-21T11:55:49+00:00",
+ "for_date": "2026-12-22",
+ "fetched_at": "2026-12-22T11:55:50+00:00",
  "meta": {},
  "data": {
-  "2026020585": {
+  "2026020590": {
    "game_type": 2,
    "state": "FUT",
-   "start_time_utc": "2026-12-21T19:00:00Z",
-   "away": "WSH",
-   "home": "TOR",
-   "away_score": null,
-   "home_score": null,
-   "period": null,
-   "period_type": null,
-   "clock": null,
-   "in_intermission": null
-  },
-  "2026020586": {
-   "game_type": 2,
-   "state": "FUT",
-   "start_time_utc": "2026-12-22T00:00:00Z",
+   "start_time_utc": "2026-12-23T00:00:00Z",
    "away": "STL",
-   "home": "FLA",
+   "home": "TBL",
    "away_score": null,
    "home_score": null,
    "period": null,
@@ -35,12 +22,12 @@
    "clock": null,
    "in_intermission": null
   },
-  "2026020587": {
+  "2026020591": {
    "game_type": 2,
    "state": "FUT",
-   "start_time_utc": "2026-12-22T00:00:00Z",
-   "away": "CBJ",
-   "home": "PHI",
+   "start_time_utc": "2026-12-23T00:00:00Z",
+   "away": "BOS",
+   "home": "NYI",
    "away_score": null,
    "home_score": null,
    "period": null,
@@ -48,12 +35,12 @@
    "clock": null,
    "in_intermission": null
   },
-  "2026020588": {
+  "2026020592": {
    "game_type": 2,
    "state": "FUT",
-   "start_time_utc": "2026-12-22T02:00:00Z",
-   "away": "UTA",
-   "home": "VAN",
+   "start_time_utc": "2026-12-23T00:00:00Z",
+   "away": "NJD",
+   "home": "NYR",
    "away_score": null,
    "home_score": null,
    "period": null,
@@ -61,12 +48,103 @@
    "clock": null,
    "in_intermission": null
   },
-  "2026020589": {
+  "2026020593": {
    "game_type": 2,
    "state": "FUT",
-   "start_time_utc": "2026-12-22T03:00:00Z",
-   "away": "CAR",
-   "home": "VGK",
+   "start_time_utc": "2026-12-23T00:00:00Z",
+   "away": "BUF",
+   "home": "PIT",
+   "away_score": null,
+   "home_score": null,
+   "period": null,
+   "period_type": null,
+   "clock": null,
+   "in_intermission": null
+  },
+  "2026020594": {
+   "game_type": 2,
+   "state": "FUT",
+   "start_time_utc": "2026-12-23T00:00:00Z",
+   "away": "MTL",
+   "home": "CBJ",
+   "away_score": null,
+   "home_score": null,
+   "period": null,
+   "period_type": null,
+   "clock": null,
+   "in_intermission": null
+  },
+  "2026020595": {
+   "game_type": 2,
+   "state": "FUT",
+   "start_time_utc": "2026-12-23T00:00:00Z",
+   "away": "TOR",
+   "home": "DET",
+   "away_score": null,
+   "home_score": null,
+   "period": null,
+   "period_type": null,
+   "clock": null,
+   "in_intermission": null
+  },
+  "2026020596": {
+   "game_type": 2,
+   "state": "FUT",
+   "start_time_utc": "2026-12-23T01:00:00Z",
+   "away": "WPG",
+   "home": "NSH",
+   "away_score": null,
+   "home_score": null,
+   "period": null,
+   "period_type": null,
+   "clock": null,
+   "in_intermission": null
+  },
+  "2026020597": {
+   "game_type": 2,
+   "state": "FUT",
+   "start_time_utc": "2026-12-23T01:00:00Z",
+   "away": "CGY",
+   "home": "DAL",
+   "away_score": null,
+   "home_score": null,
+   "period": null,
+   "period_type": null,
+   "clock": null,
+   "in_intermission": null
+  },
+  "2026020598": {
+   "game_type": 2,
+   "state": "FUT",
+   "start_time_utc": "2026-12-23T01:00:00Z",
+   "away": "LAK",
+   "home": "MIN",
+   "away_score": null,
+   "home_score": null,
+   "period": null,
+   "period_type": null,
+   "clock": null,
+   "in_intermission": null
+  },
+  "2026020600": {
+   "game_type": 2,
+   "state": "FUT",
+   "start_time_utc": "2026-12-23T02:30:00Z",
+   "away": "VGK",
+   "home": "ANA",
+   "away_score": null,
+   "home_score": null,
+   "period": null,
+   "period_type": null,
+   "clock": null,
+   "in_intermission": null
+  },
+  "2026020599": {
+   "game_type": 2,
+   "state": "FUT",
+   "start_time_utc": "2026-12-23T02:40:00Z",
+   "away": "SJS",
+   "home": "SEA",
    "away_score": null,
    "home_score": null,
    "period": null,

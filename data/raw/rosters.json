@@ -3,10 +3,10 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2026-12-21",
- "fetched_at": "2026-12-21T11:56:14+00:00",
+ "for_date": "2026-12-22",
+ "fetched_at": "2026-12-22T11:56:14+00:00",
  "meta": {
-  "players": 800
+  "players": 799
  },
  "data": {
   "ANA": {
@@ -312,6 +312,13 @@
     "position": "D",
     "group": "defensemen",
     "name": "Connor Clifton"
+   },
+   "8480887": {
+    "first_name": "Jordan",
+    "last_name": "Harris",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Jordan Harris"
    },
    "8480035": {
     "first_name": "Henri",
@@ -2346,13 +2353,6 @@
     "group": "forwards",
     "name": "Nick Foligno"
    },
-   "8479580": {
-    "first_name": "Dylan",
-    "last_name": "Gambrell",
-    "position": "C",
-    "group": "forwards",
-    "name": "Dylan Gambrell"
-   },
    "8477451": {
     "first_name": "Ryan",
     "last_name": "Hartman",
@@ -2380,6 +2380,13 @@
     "position": "R",
     "group": "forwards",
     "name": "Maxim Shabanov"
+   },
+   "8484231": {
+    "first_name": "Charlie",
+    "last_name": "Stramel",
+    "position": "C",
+    "group": "forwards",
+    "name": "Charlie Stramel"
    },
    "8481477": {
     "first_name": "Nico",
@@ -3471,13 +3478,6 @@
     "group": "defensemen",
     "name": "Thomas Chabot"
    },
-   "8483435": {
-    "first_name": "Jorian",
-    "last_name": "Donovan",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Jorian Donovan"
-   },
    "8482095": {
     "first_name": "Tyler",
     "last_name": "Kleven",
@@ -4051,6 +4051,13 @@
     "group": "defensemen",
     "name": "Brandon Montour"
    },
+   "8482866": {
+    "first_name": "Ville",
+    "last_name": "Ottavainen",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ville Ottavainen"
+   },
    "8478916": {
     "first_name": "Joey",
     "last_name": "Daccord",
@@ -4391,13 +4398,6 @@
     "group": "defensemen",
     "name": "Colton Parayko"
    },
-   "8480157": {
-    "first_name": "Calle",
-    "last_name": "Rosen",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Calle Rosen"
-   },
    "8481006": {
     "first_name": "Tyler",
     "last_name": "Tucker",
@@ -4595,13 +4595,6 @@
     "position": "G",
     "group": "goalies",
     "name": "Dennis Hildeby"
-   },
-   "8481544": {
-    "first_name": "Mads",
-    "last_name": "Sogaard",
-    "position": "G",
-    "group": "goalies",
-    "name": "Mads Sogaard"
    },
    "8476883": {
     "first_name": "Andrei",
@@ -5411,12 +5404,12 @@
     "group": "forwards",
     "name": "Gabriel Vilardi"
    },
-   "8482459": {
-    "first_name": "Tyrel",
-    "last_name": "Bauer",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Tyrel Bauer"
+   "8486141": {
+    "first_name": "Lucas",
+    "last_name": "Wahlin",
+    "position": "R",
+    "group": "forwards",
+    "name": "Lucas Wahlin"
    },
    "8476331": {
     "first_name": "Dylan",
@@ -5481,12 +5474,12 @@
     "group": "goalies",
     "name": "Nico Daws"
    },
-   "8483659": {
-    "first_name": "Isaac",
-    "last_name": "Poulter",
+   "8483711": {
+    "first_name": "Domenic",
+    "last_name": "DiVincentiis",
     "position": "G",
     "group": "goalies",
-    "name": "Isaac Poulter"
+    "name": "Domenic DiVincentiis"
    },
    "8479973": {
     "first_name": "Stuart",

@@ -3541,6 +3541,87 @@
       "away_score": 1,
       "home_score": 4,
       "fade_won": true
+    },
+    {
+      "date": "2026-12-22",
+      "away": "STL",
+      "home": "TBL",
+      "away_rest": 1,
+      "home_rest": 2,
+      "signal": "rest_edge",
+      "home_ml_avg": -235.2,
+      "home_ml_best": -226,
+      "home_book_prices": {
+        "fanduel": -245,
+        "fanatics": -235,
+        "betrivers": -245,
+        "draftkings": -245,
+        "williamhill_us": -245,
+        "betmgm": -235,
+        "betonlineag": -230,
+        "lowvig": -230,
+        "betus": -230,
+        "bovada": -230,
+        "mybookieag": -228,
+        "circasports": -226
+      },
+      "n_books": 12,
+      "price_source": "live_05:56_MT",
+      "graded": false
+    },
+    {
+      "date": "2026-12-22",
+      "away": "TOR",
+      "home": "DET",
+      "away_rest": 1,
+      "home_rest": 2,
+      "signal": "rest_edge",
+      "home_ml_avg": -152.5,
+      "home_ml_best": -148,
+      "home_book_prices": {
+        "fanduel": -154,
+        "fanatics": -155,
+        "draftkings": -155,
+        "williamhill_us": -160,
+        "betmgm": -155,
+        "betrivers": -152,
+        "lowvig": -150,
+        "betonlineag": -150,
+        "betus": -150,
+        "bovada": -150,
+        "mybookieag": -151,
+        "circasports": -148
+      },
+      "n_books": 12,
+      "price_source": "live_05:56_MT",
+      "graded": false
+    },
+    {
+      "date": "2026-12-22",
+      "away": "VGK",
+      "home": "ANA",
+      "away_rest": 1,
+      "home_rest": 2,
+      "signal": "rest_edge",
+      "home_ml_avg": 101.2,
+      "home_ml_best": 104,
+      "home_book_prices": {
+        "fanduel": 102,
+        "fanatics": 100,
+        "draftkings": 102,
+        "williamhill_us": 102,
+        "betmgm": 100,
+        "betrivers": 100,
+        "bovada": 102,
+        "mybookieag": -101,
+        "lowvig": 104,
+        "betonlineag": 104,
+        "betus": 100,
+        "circasports": 100
+      },
+      "n_books": 12,
+      "price_source": "live_05:56_MT",
+      "graded": false
     }
   ]
 }

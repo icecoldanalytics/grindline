@@ -3,10 +3,10 @@
  "service": "espn_injuries",
  "endpoint": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/injuries",
  "params": {},
- "for_date": "2026-12-21",
- "fetched_at": "2026-12-21T11:56:17+00:00",
+ "for_date": "2026-12-22",
+ "fetched_at": "2026-12-22T11:56:17+00:00",
  "meta": {
-  "espn_timestamp": "2026-12-21T11:56:11Z",
+  "espn_timestamp": "2026-12-22T11:56:15Z",
   "season": "2026-27",
   "teams_listed": [
    "ANA",
@@ -367,8 +367,8 @@
    "status": "Day-To-Day",
    "injury": "Upper Body",
    "return_date": "2026-12-22",
-   "updated": "2026-12-21T02:04Z",
-   "comment": "day-to-day",
+   "updated": "2026-12-21T17:08Z",
+   "comment": "Chiarot (upper body) is considered questionable heading into Tuesday's matchup with Toronto, Ansar Khan of MLive.com reports.",
    "espn_player_id": "5246"
   },
   {
@@ -414,17 +414,6 @@
    "updated": "2026-12-17T20:50Z",
    "comment": "Frederic (undisclosed) was put on injured reserve Thursday.",
    "espn_player_id": "4024997"
-  },
-  {
-   "team": "EDM",
-   "player": "Mattias Janmark",
-   "position": "C",
-   "status": "Injured Reserve",
-   "injury": "Undisclosed",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-17T20:47Z",
-   "comment": "Janmark (undisclosed) was recalled from his conditioning loan Thursday but will remain on long-term injured reserve.",
-   "espn_player_id": "3042085"
   },
   {
    "team": "EDM",
@@ -509,7 +498,7 @@
    "position": "LW",
    "status": "Injured Reserve",
    "injury": "Lower Body",
-   "return_date": "2026-12-26",
+   "return_date": "2026-12-22",
    "updated": "2026-12-17T17:24Z",
    "comment": "Kreider (lower body) participated in Thursday's practice session and will travel with the Canadiens during their upcoming three-game road trip, Eric Engels of Sportsnet reports.",
    "espn_player_id": "5833"
@@ -541,11 +530,22 @@
    "player": "Ilya Sorokin",
    "position": "G",
    "status": "Day-To-Day",
-   "injury": "Undisclosed",
+   "injury": "Lower Body",
    "return_date": "2026-12-22",
-   "updated": "2026-12-21T03:21Z",
-   "comment": "Sorokin (undisclosed) left Sunday's 4-3 overtime win over the Rangers in the third period, and there was no update on his status after the game, according to Stefen Rosner of NHL.com.",
+   "updated": "2026-12-22T00:04Z",
+   "comment": "Sorokin is day-to-day due to a lower-body injury, the Islanders announced Monday.",
    "espn_player_id": "3151981"
+  },
+  {
+   "team": "NYI",
+   "player": "Bo Horvat",
+   "position": "C",
+   "status": "Injured Reserve",
+   "injury": "Lower Body",
+   "return_date": "2027-01-20",
+   "updated": "2026-12-21T16:36Z",
+   "comment": "Horvat (lower body) was placed on injured reserve Monday.",
+   "espn_player_id": "3042002"
   },
   {
    "team": "NYI",
@@ -557,17 +557,6 @@
    "updated": "2026-12-21T00:03Z",
    "comment": "Chaffee (lower body) will miss 1-2 weeks, the Islanders announced Sunday.",
    "espn_player_id": "4419646"
-  },
-  {
-   "team": "NYI",
-   "player": "Bo Horvat",
-   "position": "C",
-   "status": "Out",
-   "injury": "Lower Body",
-   "return_date": "2027-01-20",
-   "updated": "2026-12-20T23:51Z",
-   "comment": "Horvat (lower body) will be out for 4-6 weeks, the Islanders announced Sunday.",
-   "espn_player_id": "3042002"
   },
   {
    "team": "NYI",
@@ -659,6 +648,17 @@
   },
   {
    "team": "PHI",
+   "player": "Matvei Michkov",
+   "position": "RW",
+   "status": "Out",
+   "injury": "Upper Body",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-21T21:50Z",
+   "comment": "out",
+   "espn_player_id": "5149170"
+  },
+  {
+   "team": "PHI",
    "player": "Owen Tippett",
    "position": "RW",
    "status": "Out",
@@ -683,11 +683,11 @@
    "team": "PIT",
    "player": "Evgeni Malkin",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Upper Body",
    "return_date": "2026-12-22",
-   "updated": "2026-12-18T23:32Z",
-   "comment": "out",
+   "updated": "2026-12-21T15:54Z",
+   "comment": "day-to-day",
    "espn_player_id": "3124"
   },
   {
@@ -799,28 +799,6 @@
    "updated": "2026-12-02T19:01Z",
    "comment": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months.",
    "espn_player_id": "5216877"
-  },
-  {
-   "team": "STL",
-   "player": "Pavel Buchnevich",
-   "position": "LW",
-   "status": "Day-To-Day",
-   "injury": "Lower Body",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-20T12:51Z",
-   "comment": "day-to-day",
-   "espn_player_id": "3042081"
-  },
-  {
-   "team": "STL",
-   "player": "Tyler Tucker",
-   "position": "D",
-   "status": "Injured Reserve",
-   "injury": "Knee",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-10T17:10Z",
-   "comment": "Tucker (knee) was assigned to AHL Springfield on Thursday for conditioning purposes.",
-   "espn_player_id": "4587904"
   },
   {
    "team": "STL",
@@ -956,17 +934,6 @@
   },
   {
    "team": "UTA",
-   "player": "Logan Cooley",
-   "position": "C",
-   "status": "Day-To-Day",
-   "injury": "Lower Body",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-20T12:51Z",
-   "comment": "day-to-day",
-   "espn_player_id": "5080143"
-  },
-  {
-   "team": "UTA",
    "player": "Michael Carcone",
    "position": "LW",
    "status": "Injured Reserve",
@@ -991,11 +958,11 @@
    "team": "VAN",
    "player": "Elias Pettersson",
    "position": "C",
-   "status": "Day-To-Day",
+   "status": "Out",
    "injury": "Upper Body",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-20T12:51Z",
-   "comment": "day-to-day",
+   "return_date": "2027-01-05",
+   "updated": "2026-12-22T05:11Z",
+   "comment": "Head coach Manny Malhotra said Monday that Pettersson (upper body) has no timeline for a return to the lineup and is week-to-week, Farhan Lalji of TSN reports.",
    "espn_player_id": "4233566"
   },
   {

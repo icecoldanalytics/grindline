@@ -2,73 +2,73 @@
  "games": {
   "service": "nhl",
   "endpoint": "club-schedule-season + boxscore",
-  "for_date": "2026-12-21",
-  "attempted_at": "2026-12-21T11:55:48+00:00",
+  "for_date": "2026-12-22",
+  "attempted_at": "2026-12-22T11:55:50+00:00",
   "ok": true,
-  "fetched_at": "2026-12-21T11:55:48+00:00",
+  "fetched_at": "2026-12-22T11:55:50+00:00",
   "items": 1409
  },
  "live_scores": {
   "service": "nhl",
-  "endpoint": "https://api-web.nhle.com/v1/score/2026-12-21",
-  "for_date": "2026-12-21",
-  "attempted_at": "2026-12-21T11:55:49+00:00",
+  "endpoint": "https://api-web.nhle.com/v1/score/2026-12-22",
+  "for_date": "2026-12-22",
+  "attempted_at": "2026-12-22T11:55:50+00:00",
   "ok": true,
-  "fetched_at": "2026-12-21T11:55:49+00:00",
-  "items": 5
+  "fetched_at": "2026-12-22T11:55:50+00:00",
+  "items": 11
  },
  "rosters": {
   "service": "nhl",
   "endpoint": "roster/{team}/current",
-  "for_date": "2026-12-21",
-  "attempted_at": "2026-12-21T11:56:14+00:00",
+  "for_date": "2026-12-22",
+  "attempted_at": "2026-12-22T11:56:14+00:00",
   "ok": true,
-  "fetched_at": "2026-12-21T11:56:14+00:00",
+  "fetched_at": "2026-12-22T11:56:14+00:00",
   "items": 32
  },
  "player_stats": {
   "service": "nhl_stats",
   "endpoint": "skater/summary + skater/realtime + goalie/summary",
-  "for_date": "2026-12-21",
-  "attempted_at": "2026-12-21T11:56:17+00:00",
+  "for_date": "2026-12-22",
+  "attempted_at": "2026-12-22T11:56:17+00:00",
   "ok": true,
-  "fetched_at": "2026-12-21T11:56:17+00:00",
+  "fetched_at": "2026-12-22T11:56:17+00:00",
   "items": 3
  },
  "team_stats": {
   "service": "nhl_stats",
   "endpoint": "https://api.nhle.com/stats/rest/en/team/summary",
-  "for_date": "2026-12-21",
-  "attempted_at": "2026-12-21T11:56:17+00:00",
+  "for_date": "2026-12-22",
+  "attempted_at": "2026-12-22T11:56:17+00:00",
   "ok": true,
-  "fetched_at": "2026-12-21T11:56:17+00:00",
+  "fetched_at": "2026-12-22T11:56:17+00:00",
   "items": 32
  },
  "injuries": {
   "service": "espn_injuries",
   "endpoint": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/injuries",
-  "for_date": "2026-12-21",
-  "attempted_at": "2026-12-21T11:56:17+00:00",
+  "for_date": "2026-12-22",
+  "attempted_at": "2026-12-22T11:56:17+00:00",
   "ok": true,
-  "fetched_at": "2026-12-21T11:56:17+00:00",
-  "items": 99
+  "fetched_at": "2026-12-22T11:56:17+00:00",
+  "items": 96
  },
  "odds_h2h": {
   "service": "odds_api",
   "endpoint": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/odds/",
-  "for_date": "2026-12-21",
-  "attempted_at": "2026-12-21T11:56:17+00:00",
+  "for_date": "2026-12-22",
+  "attempted_at": "2026-12-22T11:56:17+00:00",
   "ok": true,
-  "fetched_at": "2026-12-21T11:56:17+00:00",
-  "items": 5
+  "fetched_at": "2026-12-22T11:56:17+00:00",
+  "items": 11
  },
  "odds_props": {
   "service": "odds_api",
   "endpoint": "https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/{event_id}/odds",
-  "for_date": "2026-12-21",
-  "attempted_at": "2026-12-21T11:56:23+00:00",
+  "for_date": "2026-12-22",
+  "attempted_at": "2026-12-22T11:56:23+00:00",
   "ok": true,
-  "fetched_at": "2026-12-21T11:56:23+00:00",
-  "items": 5
+  "fetched_at": "2026-12-22T11:56:23+00:00",
+  "items": 11
  }
 }
