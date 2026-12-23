@@ -3,8 +3,8 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2026-12-22",
- "fetched_at": "2026-12-22T11:56:14+00:00",
+ "for_date": "2026-12-23",
+ "fetched_at": "2026-12-23T11:56:10+00:00",
  "meta": {
   "players": 799
  },
@@ -3145,6 +3145,13 @@
     "group": "defensemen",
     "name": "Logan Stanley"
    },
+   "8486136": {
+    "first_name": "Joshua",
+    "last_name": "Kotai",
+    "position": "G",
+    "group": "goalies",
+    "name": "Joshua Kotai"
+   },
    "8478009": {
     "first_name": "Ilya",
     "last_name": "Sorokin",
@@ -3867,6 +3874,13 @@
     "group": "defensemen",
     "name": "Kris Letang"
    },
+   "8485019": {
+    "first_name": "Chase",
+    "last_name": "Pietila",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Chase Pietila"
+   },
    "8481056": {
     "first_name": "Spencer",
     "last_name": "Stastney",
@@ -4504,13 +4518,6 @@
     "position": "R",
     "group": "forwards",
     "name": "Sam O'Reilly"
-   },
-   "8481592": {
-    "first_name": "Jakob",
-    "last_name": "Pelletier",
-    "position": "L",
-    "group": "forwards",
-    "name": "Jakob Pelletier"
    },
    "8478010": {
     "first_name": "Brayden",
@@ -5587,13 +5594,6 @@
     "position": "R",
     "group": "forwards",
     "name": "Tom Wilson"
-   },
-   "8483430": {
-    "first_name": "Ryan",
-    "last_name": "Chesley",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Ryan Chesley"
    },
    "8479345": {
     "first_name": "Jakob",
