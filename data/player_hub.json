@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23 05:56",
+  "generated": "2026-12-24 05:56",
   "season": "20262027",
   "season_label": "2026-27",
   "prior_seasons": [
@@ -2047,7 +2047,7 @@
       "injury_status": {
         "status": "Out",
         "injury": "Lower Body",
-        "return_date": "2026-12-27",
+        "return_date": "2027-01-03",
         "comment": "out"
       },
       "seasons": {
@@ -3386,10 +3386,10 @@
       "team": "BOS",
       "position": "D",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Undisclosed",
         "return_date": "2026-12-26",
-        "comment": "out"
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
@@ -4217,10 +4217,10 @@
       "team": "BUF",
       "position": "C",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Lower Body",
         "return_date": "2026-12-26",
-        "comment": "Kulich (lower body) won't play against Pittsburgh on Tuesday, Rachel Lenzi of The Buffalo News reports."
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
@@ -4741,12 +4741,7 @@
       "name": "Matt Grzelcyk",
       "team": "BUF",
       "position": "D",
-      "injury_status": {
-        "status": "Injured Reserve",
-        "injury": "Lower Body",
-        "return_date": "2026-12-28",
-        "comment": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
-      },
+      "injury_status": null,
       "seasons": {
         "20262027": {
           "games_played": 1,
@@ -6281,7 +6276,12 @@
       "name": "Adam Fantilli",
       "team": "CBJ",
       "position": "C",
-      "injury_status": null,
+      "injury_status": {
+        "status": "Day-To-Day",
+        "injury": "Illness",
+        "return_date": "2026-12-26",
+        "comment": "day-to-day"
+      },
       "seasons": {
         "20262027": {
           "games_played": 35,
@@ -8388,10 +8388,10 @@
       "team": "CGY",
       "position": "D",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Upper Body",
         "return_date": "2026-12-26",
-        "comment": "Parekh  (upper body) is slated to miss Tuesday's matchup against Dallas, according to Pat Steinberg of QR Calgary 770 AM."
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
@@ -12783,10 +12783,10 @@
       "team": "DET",
       "position": "D",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Upper Body",
         "return_date": "2026-12-26",
-        "comment": "Chiarot (upper body) won't play against Toronto on Tuesday, according to Michael Whitaker of The Hockey News."
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
@@ -14541,12 +14541,7 @@
       "name": "Jonah Gadjovich",
       "team": "FLA",
       "position": "L",
-      "injury_status": {
-        "status": "Injured Reserve",
-        "injury": "Neck",
-        "return_date": "2027-01-24",
-        "comment": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
-      },
+      "injury_status": null,
       "seasons": {
         "20262027": {
           "games_played": 0,
@@ -15567,10 +15562,10 @@
       "team": "LAK",
       "position": "L",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Personal",
         "return_date": "2026-12-26",
-        "comment": "out"
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
@@ -17046,57 +17041,6 @@
         "projected_points": 1.21
       }
     },
-    "8484231": {
-      "name": "Charlie Stramel",
-      "team": "MIN",
-      "position": "C",
-      "injury_status": null,
-      "seasons": {
-        "20262027": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2026-27"
-        },
-        "20252026": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2025-26"
-        },
-        "20242025": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2024-25"
-        }
-      },
-      "projection": {
-        "games_this_week": 2,
-        "games_played": 1,
-        "games_left": 1,
-        "weight_this_season": 0.0,
-        "prior_points_per_game": null,
-        "prior_games_pooled": 0,
-        "blended_points_per_game": null,
-        "projected_points": null
-      }
-    },
     "8481477": {
       "name": "Nico Sturm",
       "team": "MIN",
@@ -17923,10 +17867,10 @@
       "team": "MTL",
       "position": "R",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Undisclosed",
         "return_date": "2026-12-26",
-        "comment": "out"
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
@@ -20954,7 +20898,7 @@
       "injury_status": {
         "status": "Out",
         "injury": "Lower Body",
-        "return_date": "2026-12-30",
+        "return_date": "2027-01-02",
         "comment": "Chaffee (lower body) will miss 1-2 weeks, the Islanders announced Sunday."
       },
       "seasons": {
@@ -22047,12 +21991,7 @@
       "name": "Alexander Romanov",
       "team": "NYI",
       "position": "D",
-      "injury_status": {
-        "status": "Injured Reserve",
-        "injury": "Knee",
-        "return_date": "2027-04-08",
-        "comment": "ir"
-      },
+      "injury_status": null,
       "seasons": {
         "20262027": {
           "games_played": 3,
@@ -22205,12 +22144,7 @@
       "name": "Oliver Bjorkstrand",
       "team": "NYR",
       "position": "R",
-      "injury_status": {
-        "status": "Injured Reserve",
-        "injury": "Upper Body",
-        "return_date": "2027-01-30",
-        "comment": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
-      },
+      "injury_status": null,
       "seasons": {
         "20262027": {
           "games_played": 22,
@@ -25035,12 +24969,7 @@
       "name": "Nikita Grebenkin",
       "team": "PHI",
       "position": "R",
-      "injury_status": {
-        "status": "Injured Reserve",
-        "injury": "Back",
-        "return_date": "2027-02-13",
-        "comment": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
-      },
+      "injury_status": null,
       "seasons": {
         "20262027": {
           "games_played": 0,
@@ -26234,10 +26163,10 @@
       "team": "PIT",
       "position": "C",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Upper Body",
         "return_date": "2026-12-26",
-        "comment": "Malkin (upper body) won't play against Buffalo on Tuesday, per Michelle Crechiolo of the Penguins' official site."
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
@@ -26754,10 +26683,10 @@
       "team": "PIT",
       "position": "D",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Lower Body",
         "return_date": "2026-12-26",
-        "comment": "Girard (lower body) won't play against Buffalo on Tuesday, Michelle Crechiolo of the Penguins' official site reports."
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
@@ -28931,10 +28860,10 @@
       "team": "SJS",
       "position": "L",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Lower Body",
         "return_date": "2026-12-26",
-        "comment": "out"
+        "comment": "Stenberg (lower body) is not expected to miss much more time, Sheng Peng of San Jose Hockey Now reports Wednesday."
       },
       "seasons": {
         "20262027": {
@@ -32433,12 +32362,7 @@
       "name": "Miles Wood",
       "team": "TOR",
       "position": "L",
-      "injury_status": {
-        "status": "Injured Reserve",
-        "injury": "Undisclosed",
-        "return_date": "2026-12-30",
-        "comment": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
-      },
+      "injury_status": null,
       "seasons": {
         "20262027": {
           "games_played": 0,
@@ -32798,7 +32722,7 @@
       "injury_status": {
         "status": "Injured Reserve",
         "injury": "Lower Body",
-        "return_date": "2026-12-29",
+        "return_date": "2027-01-02",
         "comment": "ir"
       },
       "seasons": {
@@ -34715,7 +34639,7 @@
       "injury_status": {
         "status": "Out",
         "injury": "Upper Body",
-        "return_date": "2027-01-05",
+        "return_date": "2027-01-16",
         "comment": "Head coach Manny Malhotra said Monday that Pettersson (upper body) has no timeline for a return to the lineup and is week-to-week, Farhan Lalji of TSN reports."
       },
       "seasons": {
@@ -34975,7 +34899,7 @@
       "injury_status": {
         "status": "Injured Reserve",
         "injury": "Undisclosed",
-        "return_date": "2026-12-26",
+        "return_date": "2027-01-18",
         "comment": "ir"
       },
       "seasons": {
@@ -35291,7 +35215,7 @@
       "injury_status": {
         "status": "Out",
         "injury": "Upper Body",
-        "return_date": "2027-01-05",
+        "return_date": "2027-01-16",
         "comment": "Head coach Manny Malhotra said Monday that Pettersson (upper body) has no timeline for a return to the lineup and is week-to-week, Farhan Lalji of TSN reports."
       },
       "seasons": {
@@ -36013,10 +35937,10 @@
       "team": "VGK",
       "position": "L",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Undisclosed",
         "return_date": "2026-12-26",
-        "comment": "out"
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
@@ -36170,7 +36094,12 @@
       "name": "Rasmus Andersson",
       "team": "VGK",
       "position": "D",
-      "injury_status": null,
+      "injury_status": {
+        "status": "Day-To-Day",
+        "injury": "Lower Body",
+        "return_date": "2026-12-26",
+        "comment": "day-to-day"
+      },
       "seasons": {
         "20262027": {
           "games_played": 37,
@@ -37135,57 +37064,6 @@
         "projected_points": 1.38
       }
     },
-    "8486141": {
-      "name": "Lucas Wahlin",
-      "team": "WPG",
-      "position": "R",
-      "injury_status": null,
-      "seasons": {
-        "20262027": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2026-27"
-        },
-        "20252026": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2025-26"
-        },
-        "20242025": {
-          "games_played": 0,
-          "points": 0,
-          "goals": 0,
-          "assists": 0,
-          "shots": 0,
-          "blocked_shots": 0,
-          "points_per_game": null,
-          "shots_per_game": null,
-          "label": "2024-25"
-        }
-      },
-      "projection": {
-        "games_this_week": 2,
-        "games_played": 1,
-        "games_left": 1,
-        "weight_this_season": 0.0,
-        "prior_points_per_game": null,
-        "prior_games_pooled": 0,
-        "blended_points_per_game": null,
-        "projected_points": null
-      }
-    },
     "8476331": {
       "name": "Dylan DeMelo",
       "team": "WPG",
@@ -37451,10 +37329,10 @@
       "team": "WPG",
       "position": "D",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Lower Body",
         "return_date": "2026-12-26",
-        "comment": "Salomonsson (undisclosed) is not expected to be in the lineup against the Predators on Tuesday."
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
@@ -38968,10 +38846,10 @@
       "team": "BUF",
       "position": "G",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Lower Body",
         "return_date": "2026-12-26",
-        "comment": "Luukkonen (lower body) won't be in the lineup for Tuesday's road matchup against Pittsburgh, Rachel Lenzi of The Buffalo News reports."
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
@@ -39378,10 +39256,10 @@
       "team": "CHI",
       "position": "G",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Illness",
         "return_date": "2026-12-27",
-        "comment": "out"
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
@@ -39430,7 +39308,7 @@
       "injury_status": {
         "status": "Out",
         "injury": "Ankle",
-        "return_date": "2027-01-02",
+        "return_date": "2027-01-16",
         "comment": "Blackwood (ankle) underwent a procedure Friday and is expected to miss multiple more weeks, Jesse Montano of Altitude Sports Radio reports."
       },
       "seasons": {
@@ -40613,10 +40491,10 @@
       "team": "NYI",
       "position": "G",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Lower Body",
         "return_date": "2026-12-26",
-        "comment": "out"
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
@@ -40797,12 +40675,7 @@
       "name": "Igor Shesterkin",
       "team": "NYR",
       "position": "G",
-      "injury_status": {
-        "status": "Injured Reserve",
-        "injury": "Knee",
-        "return_date": "2027-09-15",
-        "comment": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday."
-      },
+      "injury_status": null,
       "seasons": {
         "20262027": {
           "games_played": 5,
@@ -41757,12 +41630,7 @@
       "name": "Thatcher Demko",
       "team": "VAN",
       "position": "G",
-      "injury_status": {
-        "status": "Injured Reserve",
-        "injury": "Hip",
-        "return_date": "2026-12-26",
-        "comment": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
-      },
+      "injury_status": null,
       "seasons": {
         "20262027": {
           "games_played": 0,
@@ -41988,10 +41856,10 @@
       "team": "WPG",
       "position": "G",
       "injury_status": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "injury": "Undisclosed",
         "return_date": "2026-12-26",
-        "comment": "Head coach Scott Arniel said Sunday that he doesn't think Daws (illness/undisclosed) will travel with the team for Tuesday's game in Nashville, Ken Wiebe of The Winnipeg Free Press reports."
+        "comment": "day-to-day"
       },
       "seasons": {
         "20262027": {
