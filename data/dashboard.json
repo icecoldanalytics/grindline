@@ -1,10 +1,22 @@
 {
-  "date": "2026-12-24",
-  "date_label": "December 24, 2026",
-  "yesterday_label": "December 23",
+  "date": "2026-12-25",
+  "date_label": "December 25, 2026",
+  "yesterday_label": "December 24",
   "n_games": 0,
   "n_rest_edge": 0,
   "games_tonight": [],
   "last_night": [],
-  "lookahead": []
+  "lookahead": [
+    {
+      "date": "2026-12-27",
+      "date_label": "Sunday, December 27",
+      "away": "BOS",
+      "home": "NJD",
+      "signal": "cancel",
+      "away_b2b": true,
+      "home_b2b": true,
+      "home_rest": 1,
+      "time_et": "7:00 PM ET"
+    }
+  ]
 }
