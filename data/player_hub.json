@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25 05:56",
+  "generated": "2026-12-26 05:56",
   "season": "20262027",
   "season_label": "2026-27",
   "prior_seasons": [
@@ -4741,7 +4741,12 @@
       "name": "Matt Grzelcyk",
       "team": "BUF",
       "position": "D",
-      "injury_status": null,
+      "injury_status": {
+        "status": "Injured Reserve",
+        "injury": "Lower Body",
+        "return_date": "2026-12-28",
+        "comment": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday."
+      },
       "seasons": {
         "20262027": {
           "games_played": 1,
@@ -14541,7 +14546,12 @@
       "name": "Jonah Gadjovich",
       "team": "FLA",
       "position": "L",
-      "injury_status": null,
+      "injury_status": {
+        "status": "Injured Reserve",
+        "injury": "Neck",
+        "return_date": "2027-01-24",
+        "comment": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
+      },
       "seasons": {
         "20262027": {
           "games_played": 0,
@@ -21991,7 +22001,12 @@
       "name": "Alexander Romanov",
       "team": "NYI",
       "position": "D",
-      "injury_status": null,
+      "injury_status": {
+        "status": "Injured Reserve",
+        "injury": "Knee",
+        "return_date": "2027-04-08",
+        "comment": "ir"
+      },
       "seasons": {
         "20262027": {
           "games_played": 3,
@@ -22144,7 +22159,12 @@
       "name": "Oliver Bjorkstrand",
       "team": "NYR",
       "position": "R",
-      "injury_status": null,
+      "injury_status": {
+        "status": "Injured Reserve",
+        "injury": "Upper Body",
+        "return_date": "2027-01-30",
+        "comment": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
+      },
       "seasons": {
         "20262027": {
           "games_played": 22,
@@ -24969,7 +24989,12 @@
       "name": "Nikita Grebenkin",
       "team": "PHI",
       "position": "R",
-      "injury_status": null,
+      "injury_status": {
+        "status": "Injured Reserve",
+        "injury": "Back",
+        "return_date": "2027-02-13",
+        "comment": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
+      },
       "seasons": {
         "20262027": {
           "games_played": 0,
@@ -32362,7 +32387,12 @@
       "name": "Miles Wood",
       "team": "TOR",
       "position": "L",
-      "injury_status": null,
+      "injury_status": {
+        "status": "Injured Reserve",
+        "injury": "Undisclosed",
+        "return_date": "2027-01-30",
+        "comment": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
+      },
       "seasons": {
         "20262027": {
           "games_played": 0,
@@ -36605,6 +36635,57 @@
         "projected_points": 2.41
       }
     },
+    "8479393": {
+      "name": "Noah Gregor",
+      "team": "WPG",
+      "position": "L",
+      "injury_status": null,
+      "seasons": {
+        "20262027": {
+          "games_played": 0,
+          "points": 0,
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "blocked_shots": 0,
+          "points_per_game": null,
+          "shots_per_game": null,
+          "label": "2026-27"
+        },
+        "20252026": {
+          "games_played": 37,
+          "points": 9,
+          "goals": 4,
+          "assists": 5,
+          "shots": 41,
+          "blocked_shots": 0,
+          "points_per_game": 0.243,
+          "shots_per_game": 1.108,
+          "label": "2025-26"
+        },
+        "20242025": {
+          "games_played": 52,
+          "points": 7,
+          "goals": 4,
+          "assists": 3,
+          "shots": 60,
+          "blocked_shots": 0,
+          "points_per_game": 0.135,
+          "shots_per_game": 1.154,
+          "label": "2024-25"
+        }
+      },
+      "projection": {
+        "games_this_week": 2,
+        "games_played": 1,
+        "games_left": 1,
+        "weight_this_season": 0.0,
+        "prior_points_per_game": 0.18,
+        "prior_games_pooled": 89,
+        "blended_points_per_game": 0.18,
+        "projected_points": 0.36
+      }
+    },
     "8480113": {
       "name": "Alex Iafallo",
       "team": "WPG",
@@ -37017,7 +37098,12 @@
       "name": "Gabriel Vilardi",
       "team": "WPG",
       "position": "C",
-      "injury_status": null,
+      "injury_status": {
+        "status": "Injured Reserve",
+        "injury": "Undisclosed",
+        "return_date": "2026-12-31",
+        "comment": "ir"
+      },
       "seasons": {
         "20262027": {
           "games_played": 39,
@@ -37062,6 +37148,57 @@
         "prior_games_pooled": 153,
         "blended_points_per_game": 0.692,
         "projected_points": 1.38
+      }
+    },
+    "8482459": {
+      "name": "Tyrel Bauer",
+      "team": "WPG",
+      "position": "D",
+      "injury_status": null,
+      "seasons": {
+        "20262027": {
+          "games_played": 26,
+          "points": 2,
+          "goals": 1,
+          "assists": 1,
+          "shots": 9,
+          "blocked_shots": 14,
+          "points_per_game": 0.077,
+          "shots_per_game": 0.346,
+          "label": "2026-27"
+        },
+        "20252026": {
+          "games_played": 0,
+          "points": 0,
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "blocked_shots": 0,
+          "points_per_game": null,
+          "shots_per_game": null,
+          "label": "2025-26"
+        },
+        "20242025": {
+          "games_played": 0,
+          "points": 0,
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "blocked_shots": 0,
+          "points_per_game": null,
+          "shots_per_game": null,
+          "label": "2024-25"
+        }
+      },
+      "projection": {
+        "games_this_week": 2,
+        "games_played": 1,
+        "games_left": 1,
+        "weight_this_season": 1.0,
+        "prior_points_per_game": null,
+        "prior_games_pooled": 0,
+        "blended_points_per_game": 0.077,
+        "projected_points": 0.15
       }
     },
     "8476331": {
@@ -40675,7 +40812,12 @@
       "name": "Igor Shesterkin",
       "team": "NYR",
       "position": "G",
-      "injury_status": null,
+      "injury_status": {
+        "status": "Injured Reserve",
+        "injury": "Knee",
+        "return_date": "2027-09-15",
+        "comment": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday."
+      },
       "seasons": {
         "20262027": {
           "games_played": 5,
@@ -41630,7 +41772,12 @@
       "name": "Thatcher Demko",
       "team": "VAN",
       "position": "G",
-      "injury_status": null,
+      "injury_status": {
+        "status": "Injured Reserve",
+        "injury": "Hip",
+        "return_date": "2026-12-26",
+        "comment": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
+      },
       "seasons": {
         "20262027": {
           "games_played": 0,
@@ -41856,10 +42003,10 @@
       "team": "WPG",
       "position": "G",
       "injury_status": {
-        "status": "Day-To-Day",
+        "status": "Injured Reserve",
         "injury": "Undisclosed",
-        "return_date": "2026-12-26",
-        "comment": "day-to-day"
+        "return_date": "2026-12-28",
+        "comment": "ir"
       },
       "seasons": {
         "20262027": {

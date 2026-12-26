@@ -3,10 +3,10 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2026-12-25",
- "fetched_at": "2026-12-25T11:56:13+00:00",
+ "for_date": "2026-12-26",
+ "fetched_at": "2026-12-26T11:55:58+00:00",
  "meta": {
-  "players": 797
+  "players": 799
  },
  "data": {
   "ANA": {
@@ -5341,6 +5341,13 @@
     "group": "forwards",
     "name": "Kyle Connor"
    },
+   "8479393": {
+    "first_name": "Noah",
+    "last_name": "Gregor",
+    "position": "L",
+    "group": "forwards",
+    "name": "Noah Gregor"
+   },
    "8480113": {
     "first_name": "Alex",
     "last_name": "Iafallo",
@@ -5403,6 +5410,13 @@
     "position": "C",
     "group": "forwards",
     "name": "Gabriel Vilardi"
+   },
+   "8482459": {
+    "first_name": "Tyrel",
+    "last_name": "Bauer",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Tyrel Bauer"
    },
    "8476331": {
     "first_name": "Dylan",
