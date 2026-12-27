@@ -7725,9 +7725,9 @@
       "side": "Over",
       "price": "-105",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-26",
@@ -7738,9 +7738,9 @@
       "side": "Over",
       "price": "+205",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-26",
@@ -7751,9 +7751,9 @@
       "side": "Over",
       "price": "+100",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-26",
@@ -7764,9 +7764,9 @@
       "side": "Over",
       "price": "-110",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-26",
@@ -7777,9 +7777,9 @@
       "side": "Over",
       "price": "-110",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2026-12-26",
@@ -7790,9 +7790,9 @@
       "side": "Over",
       "price": "-156",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
     },
     {
       "date": "2026-12-26",
@@ -7803,9 +7803,9 @@
       "side": "Over",
       "price": "-138",
       "book": "fanduel",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 5,
+      "hit": true
     },
     {
       "date": "2026-12-26",
@@ -7815,6 +7815,110 @@
       "line": "2.5",
       "side": "Over",
       "price": "+120",
+      "book": "fanatics",
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
+    },
+    {
+      "date": "2026-12-27",
+      "game": "Ottawa Senators @ New York Islanders",
+      "player": "Matthew Schaefer",
+      "market": "player_shots_on_goal",
+      "line": "3.5",
+      "side": "Over",
+      "price": "+120",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-27",
+      "game": "Dallas Stars @ Montr\u00e9al Canadiens",
+      "player": "Miro Heiskanen",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+143",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-27",
+      "game": "Edmonton Oilers @ Columbus Blue Jackets",
+      "player": "Zach Werenski",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+100",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-27",
+      "game": "Dallas Stars @ Montr\u00e9al Canadiens",
+      "player": "Miro Heiskanen",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-102",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-27",
+      "game": "New York Rangers @ St Louis Blues",
+      "player": "Philip Broberg",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-105",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-27",
+      "game": "Colorado Avalanche @ Anaheim Ducks",
+      "player": "Cale Makar",
+      "market": "player_goal_scorer_anytime",
+      "line": "Anytime",
+      "side": "Yes",
+      "price": "+280",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-27",
+      "game": "Philadelphia Flyers @ Chicago Blackhawks",
+      "player": "Jamie Drysdale",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+110",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-27",
+      "game": "New York Rangers @ St Louis Blues",
+      "player": "Philip Broberg",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-130",
       "book": "fanatics",
       "graded": false,
       "actual_stat": null,

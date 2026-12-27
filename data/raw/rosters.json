@@ -3,10 +3,10 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2026-12-26",
- "fetched_at": "2026-12-26T11:55:58+00:00",
+ "for_date": "2026-12-27",
+ "fetched_at": "2026-12-27T11:56:14+00:00",
  "meta": {
-  "players": 799
+  "players": 804
  },
  "data": {
   "ANA": {
@@ -368,6 +368,13 @@
     "position": "G",
     "group": "goalies",
     "name": "Jeremy Swayman"
+   },
+   "8485538": {
+    "first_name": "Simon",
+    "last_name": "Zajicek",
+    "position": "G",
+    "group": "goalies",
+    "name": "Simon Zajicek"
    }
   },
   "BUF": {
@@ -2728,6 +2735,13 @@
     "group": "forwards",
     "name": "Evan Rodrigues"
    },
+   "8484834": {
+    "first_name": "Ben",
+    "last_name": "Steeves",
+    "position": "L",
+    "group": "forwards",
+    "name": "Ben Steeves"
+   },
    "8480990": {
     "first_name": "Declan",
     "last_name": "Chisholm",
@@ -3550,6 +3564,13 @@
     "group": "forwards",
     "name": "Denver Barkey"
    },
+   "8483731": {
+    "first_name": "Alex",
+    "last_name": "Bump",
+    "position": "L",
+    "group": "forwards",
+    "name": "Alex Bump"
+   },
    "8478047": {
     "first_name": "Michael",
     "last_name": "Bunting",
@@ -3740,6 +3761,13 @@
     "position": "C",
     "group": "forwards",
     "name": "Connor Dewar"
+   },
+   "8481019": {
+    "first_name": "David",
+    "last_name": "Gustafsson",
+    "position": "C",
+    "group": "forwards",
+    "name": "David Gustafsson"
    },
    "8485414": {
     "first_name": "Ben",
@@ -5275,6 +5303,13 @@
     "position": "D",
     "group": "defensemen",
     "name": "Noah Hanifin"
+   },
+   "8485138": {
+    "first_name": "Viliam",
+    "last_name": "Kmec",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Viliam Kmec"
    },
    "8478468": {
     "first_name": "Jeremy",
