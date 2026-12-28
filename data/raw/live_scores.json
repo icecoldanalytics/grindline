@@ -1,20 +1,20 @@
 {
  "name": "live_scores",
  "service": "nhl",
- "endpoint": "https://api-web.nhle.com/v1/score/2026-12-27",
+ "endpoint": "https://api-web.nhle.com/v1/score/2026-12-28",
  "params": {
-  "date": "2026-12-27"
+  "date": "2026-12-28"
  },
- "for_date": "2026-12-27",
- "fetched_at": "2026-12-27T11:55:51+00:00",
+ "for_date": "2026-12-28",
+ "fetched_at": "2026-12-28T11:55:52+00:00",
  "meta": {},
  "data": {
-  "2026020612": {
+  "2026020619": {
    "game_type": 2,
    "state": "FUT",
-   "start_time_utc": "2026-12-27T20:00:00Z",
-   "away": "PHI",
-   "home": "CHI",
+   "start_time_utc": "2026-12-28T19:00:00Z",
+   "away": "VGK",
+   "home": "MIN",
    "away_score": null,
    "home_score": null,
    "period": null,
@@ -22,12 +22,12 @@
    "clock": null,
    "in_intermission": null
   },
-  "2026020614": {
+  "2026020620": {
    "game_type": 2,
    "state": "FUT",
-   "start_time_utc": "2026-12-27T22:00:00Z",
-   "away": "NYR",
-   "home": "STL",
+   "start_time_utc": "2026-12-29T00:00:00Z",
+   "away": "DET",
+   "home": "BUF",
    "away_score": null,
    "home_score": null,
    "period": null,
@@ -35,12 +35,25 @@
    "clock": null,
    "in_intermission": null
   },
-  "2026020613": {
+  "2026020621": {
    "game_type": 2,
    "state": "FUT",
-   "start_time_utc": "2026-12-27T23:00:00Z",
+   "start_time_utc": "2026-12-29T00:00:00Z",
+   "away": "NSH",
+   "home": "FLA",
+   "away_score": null,
+   "home_score": null,
+   "period": null,
+   "period_type": null,
+   "clock": null,
+   "in_intermission": null
+  },
+  "2026020622": {
+   "game_type": 2,
+   "state": "FUT",
+   "start_time_utc": "2026-12-29T00:00:00Z",
    "away": "EDM",
-   "home": "CBJ",
+   "home": "WSH",
    "away_score": null,
    "home_score": null,
    "period": null,
@@ -48,12 +61,12 @@
    "clock": null,
    "in_intermission": null
   },
-  "2026020615": {
+  "2026020623": {
    "game_type": 2,
    "state": "FUT",
-   "start_time_utc": "2026-12-28T00:00:00Z",
-   "away": "DAL",
-   "home": "MTL",
+   "start_time_utc": "2026-12-29T00:00:00Z",
+   "away": "TBL",
+   "home": "CAR",
    "away_score": null,
    "home_score": null,
    "period": null,
@@ -61,12 +74,12 @@
    "clock": null,
    "in_intermission": null
   },
-  "2026020616": {
+  "2026020624": {
    "game_type": 2,
    "state": "FUT",
-   "start_time_utc": "2026-12-28T00:00:00Z",
-   "away": "BOS",
-   "home": "NJD",
+   "start_time_utc": "2026-12-29T00:00:00Z",
+   "away": "SJS",
+   "home": "WPG",
    "away_score": null,
    "home_score": null,
    "period": null,
@@ -74,25 +87,12 @@
    "clock": null,
    "in_intermission": null
   },
-  "2026020617": {
+  "2026020625": {
    "game_type": 2,
    "state": "FUT",
-   "start_time_utc": "2026-12-28T00:00:00Z",
-   "away": "OTT",
-   "home": "NYI",
-   "away_score": null,
-   "home_score": null,
-   "period": null,
-   "period_type": null,
-   "clock": null,
-   "in_intermission": null
-  },
-  "2026020618": {
-   "game_type": 2,
-   "state": "FUT",
-   "start_time_utc": "2026-12-28T01:00:00Z",
-   "away": "COL",
-   "home": "ANA",
+   "start_time_utc": "2026-12-29T02:30:00Z",
+   "away": "LAK",
+   "home": "VAN",
    "away_score": null,
    "home_score": null,
    "period": null,

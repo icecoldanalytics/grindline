@@ -7829,9 +7829,9 @@
       "side": "Over",
       "price": "+120",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 5,
+      "hit": true
     },
     {
       "date": "2026-12-27",
@@ -7842,9 +7842,9 @@
       "side": "Over",
       "price": "+143",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-27",
@@ -7855,9 +7855,9 @@
       "side": "Over",
       "price": "+100",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-27",
@@ -7868,9 +7868,9 @@
       "side": "Over",
       "price": "-102",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-27",
@@ -7881,9 +7881,9 @@
       "side": "Over",
       "price": "-105",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-27",
@@ -7894,9 +7894,9 @@
       "side": "Yes",
       "price": "+280",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-27",
@@ -7907,9 +7907,9 @@
       "side": "Over",
       "price": "+110",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
     },
     {
       "date": "2026-12-27",
@@ -7920,6 +7920,110 @@
       "side": "Over",
       "price": "-130",
       "book": "fanatics",
+      "graded": true,
+      "actual_stat": 2,
+      "hit": true
+    },
+    {
+      "date": "2026-12-28",
+      "game": "Edmonton Oilers @ Washington Capitals",
+      "player": "Connor McDavid",
+      "market": "player_goal_scorer_anytime",
+      "line": "Anytime",
+      "side": "Yes",
+      "price": "+145",
+      "book": "fanduel",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-28",
+      "game": "Tampa Bay Lightning @ Carolina Hurricanes",
+      "player": "Nikita Kucherov",
+      "market": "player_points",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+175",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-28",
+      "game": "Vegas Golden Knights @ Minnesota Wild",
+      "player": "Quinn Hughes",
+      "market": "player_points",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+177",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-28",
+      "game": "Tampa Bay Lightning @ Carolina Hurricanes",
+      "player": "Jake Guentzel",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+145",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-28",
+      "game": "Edmonton Oilers @ Washington Capitals",
+      "player": "Evan Bouchard",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+130",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-28",
+      "game": "San Jose Sharks @ Winnipeg Jets",
+      "player": "Josh Morrissey",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+131",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-28",
+      "game": "Detroit Red Wings @ Buffalo Sabres",
+      "player": "Moritz Seider",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+140",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-28",
+      "game": "Los Angeles Kings @ Vancouver Canucks",
+      "player": "Filip Hronek",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-108",
+      "book": "fanduel",
       "graded": false,
       "actual_stat": null,
       "hit": null

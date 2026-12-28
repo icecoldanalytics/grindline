@@ -3,10 +3,10 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2026-12-27",
- "fetched_at": "2026-12-27T11:56:14+00:00",
+ "for_date": "2026-12-28",
+ "fetched_at": "2026-12-28T11:56:18+00:00",
  "meta": {
-  "players": 804
+  "players": 806
  },
  "data": {
   "ANA": {
@@ -1608,6 +1608,13 @@
     "group": "goalies",
     "name": "Casey DeSmith"
    },
+   "8477990": {
+    "first_name": "Brandon",
+    "last_name": "Halverson",
+    "position": "G",
+    "group": "goalies",
+    "name": "Brandon Halverson"
+   },
    "8479979": {
     "first_name": "Jake",
     "last_name": "Oettinger",
@@ -2494,6 +2501,13 @@
     "position": "C",
     "group": "forwards",
     "name": "Owen Beck"
+   },
+   "8482132": {
+    "first_name": "Brett",
+    "last_name": "Berard",
+    "position": "L",
+    "group": "forwards",
+    "name": "Brett Berard"
    },
    "8482737": {
     "first_name": "Zachary",
@@ -3710,13 +3724,6 @@
     "position": "D",
     "group": "defensemen",
     "name": "Cam York"
-   },
-   "8482783": {
-    "first_name": "Aleksei",
-    "last_name": "Kolosov",
-    "position": "G",
-    "group": "goalies",
-    "name": "Aleksei Kolosov"
    },
    "8478435": {
     "first_name": "Dan",
@@ -5021,6 +5028,13 @@
     "position": "L",
     "group": "forwards",
     "name": "Jake DeBrusk"
+   },
+   "8480441": {
+    "first_name": "Trey",
+    "last_name": "Fix-Wolansky",
+    "position": "R",
+    "group": "forwards",
+    "name": "Trey Fix-Wolansky"
    },
    "8475848": {
     "first_name": "Brendan",
