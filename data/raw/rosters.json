@@ -3,8 +3,8 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2026-12-28",
- "fetched_at": "2026-12-28T11:56:18+00:00",
+ "for_date": "2026-12-29",
+ "fetched_at": "2026-12-29T11:56:08+00:00",
  "meta": {
   "players": 806
  },
@@ -170,6 +170,13 @@
     "position": "D",
     "group": "defensemen",
     "name": "Stian Solberg"
+   },
+   "8476316": {
+    "first_name": "Laurent",
+    "last_name": "Brossoit",
+    "position": "G",
+    "group": "goalies",
+    "name": "Laurent Brossoit"
    },
    "8480843": {
     "first_name": "Lukas",
@@ -368,13 +375,6 @@
     "position": "G",
     "group": "goalies",
     "name": "Jeremy Swayman"
-   },
-   "8485538": {
-    "first_name": "Simon",
-    "last_name": "Zajicek",
-    "position": "G",
-    "group": "goalies",
-    "name": "Simon Zajicek"
    }
   },
   "BUF": {
@@ -2302,6 +2302,13 @@
     "group": "defensemen",
     "name": "Erik Gustafsson"
    },
+   "8482922": {
+    "first_name": "Kirill",
+    "last_name": "Kirsanov",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Kirill Kirsanov"
+   },
    "8476341": {
     "first_name": "Anton",
     "last_name": "Forsberg",
@@ -2380,6 +2387,13 @@
     "position": "L",
     "group": "forwards",
     "name": "Kirill Kaprizov"
+   },
+   "8483478": {
+    "first_name": "Rieger",
+    "last_name": "Lorenz",
+    "position": "L",
+    "group": "forwards",
+    "name": "Rieger Lorenz"
    },
    "8477446": {
     "first_name": "Michael",
@@ -3166,13 +3180,6 @@
     "group": "defensemen",
     "name": "Logan Stanley"
    },
-   "8486136": {
-    "first_name": "Joshua",
-    "last_name": "Kotai",
-    "position": "G",
-    "group": "goalies",
-    "name": "Joshua Kotai"
-   },
    "8478009": {
     "first_name": "Ilya",
     "last_name": "Sorokin",
@@ -3279,13 +3286,6 @@
     "position": "C",
     "group": "forwards",
     "name": "Max Sasson"
-   },
-   "8483669": {
-    "first_name": "Adam",
-    "last_name": "Sykora",
-    "position": "L",
-    "group": "forwards",
-    "name": "Adam Sykora"
    },
    "8475765": {
     "first_name": "Vladimir",
@@ -4123,13 +4123,6 @@
     "group": "forwards",
     "name": "Macklin Celebrini"
    },
-   "8484994": {
-    "first_name": "Igor",
-    "last_name": "Chernyshov",
-    "position": "L",
-    "group": "forwards",
-    "name": "Igor Chernyshov"
-   },
    "8480848": {
     "first_name": "Ty",
     "last_name": "Dellandrea",
@@ -4143,6 +4136,13 @@
     "position": "R",
     "group": "forwards",
     "name": "Adam Gaudette"
+   },
+   "8480825": {
+    "first_name": "Patrick",
+    "last_name": "Giles",
+    "position": "R",
+    "group": "forwards",
+    "name": "Patrick Giles"
    },
    "8476624": {
     "first_name": "Barclay",
@@ -4390,13 +4390,6 @@
     "position": "R",
     "group": "forwards",
     "name": "Alexey Toropchenko"
-   },
-   "8477573": {
-    "first_name": "Nathan",
-    "last_name": "Walker",
-    "position": "L",
-    "group": "forwards",
-    "name": "Nathan Walker"
    },
    "8482111": {
     "first_name": "Justin",
@@ -5105,6 +5098,13 @@
     "position": "C",
     "group": "forwards",
     "name": "Marco Rossi"
+   },
+   "8480851": {
+    "first_name": "Akil",
+    "last_name": "Thomas",
+    "position": "C",
+    "group": "forwards",
+    "name": "Akil Thomas"
    },
    "8481163": {
     "first_name": "Chase",
