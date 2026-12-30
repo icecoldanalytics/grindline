@@ -8037,9 +8037,9 @@
       "side": "Over",
       "price": "-105",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-29",
@@ -8050,9 +8050,9 @@
       "side": "Over",
       "price": "+104",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-29",
@@ -8063,9 +8063,9 @@
       "side": "Over",
       "price": "+155",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": false
     },
     {
       "date": "2026-12-29",
@@ -8076,9 +8076,9 @@
       "side": "Over",
       "price": "-105",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 2,
+      "hit": true
     },
     {
       "date": "2026-12-29",
@@ -8102,9 +8102,9 @@
       "side": "Over",
       "price": "+146",
       "book": "fanduel",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 2,
+      "hit": false
     },
     {
       "date": "2026-12-29",
@@ -8115,9 +8115,9 @@
       "side": "Over",
       "price": "-145",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-29",
@@ -8128,6 +8128,110 @@
       "side": "Over",
       "price": "-135",
       "book": "draftkings",
+      "graded": true,
+      "actual_stat": 2,
+      "hit": true
+    },
+    {
+      "date": "2026-12-30",
+      "game": "Edmonton Oilers @ Boston Bruins",
+      "player": "Connor McDavid",
+      "market": "player_goal_scorer_anytime",
+      "line": "Anytime",
+      "side": "Yes",
+      "price": "+140",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-30",
+      "game": "Toronto Maple Leafs @ Los Angeles Kings",
+      "player": "Auston Matthews",
+      "market": "player_goal_scorer_anytime",
+      "line": "Anytime",
+      "side": "Yes",
+      "price": "+142",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-30",
+      "game": "Toronto Maple Leafs @ Los Angeles Kings",
+      "player": "Auston Matthews",
+      "market": "player_shots_on_goal",
+      "line": "3.5",
+      "side": "Over",
+      "price": "+130",
+      "book": "fanatics",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-30",
+      "game": "Buffalo Sabres @ Florida Panthers",
+      "player": "Rasmus Dahlin",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+100",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-30",
+      "game": "Washington Capitals @ New York Islanders",
+      "player": "Matthew Schaefer",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+100",
+      "book": "betmgm",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-30",
+      "game": "Washington Capitals @ New York Islanders",
+      "player": "Matthew Schaefer",
+      "market": "player_shots_on_goal",
+      "line": "3.5",
+      "side": "Over",
+      "price": "+105",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-30",
+      "game": "Toronto Maple Leafs @ Los Angeles Kings",
+      "player": "Darren Raddysh",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+130",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-30",
+      "game": "Washington Capitals @ New York Islanders",
+      "player": "Jakob Chychrun",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+155",
+      "book": "betmgm",
       "graded": false,
       "actual_stat": null,
       "hit": null
