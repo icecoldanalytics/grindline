@@ -3747,7 +3747,10 @@
       },
       "n_books": 12,
       "price_source": "live_05:56_MT",
-      "graded": false
+      "graded": true,
+      "away_score": 1,
+      "home_score": 3,
+      "fade_won": true
     },
     {
       "date": "2026-12-30",
@@ -3771,6 +3774,36 @@
         "betus": -170,
         "mybookieag": -175,
         "circasports": -170
+      },
+      "n_books": 12,
+      "price_source": "live_05:56_MT",
+      "graded": true,
+      "away_score": 2,
+      "home_score": 3,
+      "fade_won": true
+    },
+    {
+      "date": "2026-12-31",
+      "away": "WSH",
+      "home": "CBJ",
+      "away_rest": 1,
+      "home_rest": 2,
+      "signal": "rest_edge",
+      "home_ml_avg": -105.0,
+      "home_ml_best": 100,
+      "home_book_prices": {
+        "draftkings": -102,
+        "fanatics": -105,
+        "betrivers": 100,
+        "betonlineag": -104,
+        "betus": -110,
+        "lowvig": -104,
+        "williamhill_us": -105,
+        "betmgm": -105,
+        "fanduel": -108,
+        "mybookieag": -107,
+        "bovada": -103,
+        "circasports": -108
       },
       "n_books": 12,
       "price_source": "live_05:56_MT",

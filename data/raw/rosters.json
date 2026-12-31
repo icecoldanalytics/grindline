@@ -3,10 +3,10 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2026-12-30",
- "fetched_at": "2026-12-30T11:56:08+00:00",
+ "for_date": "2026-12-31",
+ "fetched_at": "2026-12-31T11:56:09+00:00",
  "meta": {
-  "players": 808
+  "players": 805
  },
  "data": {
   "ANA": {
@@ -1601,13 +1601,6 @@
     "group": "goalies",
     "name": "Casey DeSmith"
    },
-   "8477990": {
-    "first_name": "Brandon",
-    "last_name": "Halverson",
-    "position": "G",
-    "group": "goalies",
-    "name": "Brandon Halverson"
-   },
    "8479979": {
     "first_name": "Jake",
     "last_name": "Oettinger",
@@ -1863,13 +1856,6 @@
     "position": "C",
     "group": "forwards",
     "name": "Mattias Janmark"
-   },
-   "8479368": {
-    "first_name": "Max",
-    "last_name": "Jones",
-    "position": "L",
-    "group": "forwards",
-    "name": "Max Jones"
    },
    "8478472": {
     "first_name": "Mathieu",
@@ -2791,6 +2777,13 @@
     "group": "defensemen",
     "name": "Brenden Dillon"
    },
+   "8482194": {
+    "first_name": "Ethan",
+    "last_name": "Edwards",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Ethan Edwards"
+   },
    "8476462": {
     "first_name": "Dougie",
     "last_name": "Hamilton",
@@ -3547,13 +3540,6 @@
     "position": "D",
     "group": "defensemen",
     "name": "Jordan Spence"
-   },
-   "8484759": {
-    "first_name": "Carter",
-    "last_name": "Yakemchuk",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Carter Yakemchuk"
    },
    "8482245": {
     "first_name": "Artem",
@@ -4525,13 +4511,6 @@
     "position": "C",
     "group": "forwards",
     "name": "Dominic James"
-   },
-   "8476453": {
-    "first_name": "Nikita",
-    "last_name": "Kucherov",
-    "position": "R",
-    "group": "forwards",
-    "name": "Nikita Kucherov"
    },
    "8482518": {
     "first_name": "Lucas",

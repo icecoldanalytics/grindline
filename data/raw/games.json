@@ -5,13 +5,13 @@
  "params": {
   "season": "20262027"
  },
- "for_date": "2026-12-30",
- "fetched_at": "2026-12-30T11:55:47+00:00",
+ "for_date": "2026-12-31",
+ "fetched_at": "2026-12-31T11:55:45+00:00",
  "meta": {
   "season": "20262027",
   "games": 1409,
-  "finished": 701,
-  "boxscores_added": 11
+  "finished": 706,
+  "boxscores_added": 5
  },
  "data": {
   "2026010009": {
@@ -38251,12 +38251,429 @@
    "start_time_utc": "2026-12-31T00:30:00Z",
    "away": "EDM",
    "home": "BOS",
-   "state": "FUT",
+   "state": "OFF",
    "schedule_state": "OK",
-   "away_score": null,
-   "home_score": null,
-   "outcome": null,
-   "box": null
+   "away_score": 4,
+   "home_score": 1,
+   "outcome": "REG",
+   "box": {
+    "goalies": {
+     "away": {
+      "starter_id": 8482221,
+      "starter_name": "D. Levi",
+      "all": [
+       {
+        "player_id": 8482221,
+        "name": "D. Levi",
+        "starter": true,
+        "toi": "60:00",
+        "shots_against": 28,
+        "saves": 27,
+        "goals_against": 1,
+        "decision": "W"
+       },
+       {
+        "player_id": 8477465,
+        "name": "T. Jarry",
+        "starter": false,
+        "toi": "00:00",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       }
+      ]
+     },
+     "home": {
+      "starter_id": 8480022,
+      "starter_name": "M. DiPietro",
+      "all": [
+       {
+        "player_id": 8480280,
+        "name": "J. Swayman",
+        "starter": false,
+        "toi": "00:00",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       },
+       {
+        "player_id": 8480022,
+        "name": "M. DiPietro",
+        "starter": true,
+        "toi": "59:40",
+        "shots_against": 27,
+        "saves": 24,
+        "goals_against": 3,
+        "decision": "L"
+       }
+      ]
+     }
+    },
+    "skaters": {
+     "8479638": {
+      "name": "J. Brazeau",
+      "team": "EDM",
+      "position": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 3,
+      "toi": "08:45"
+     },
+     "8477450": {
+      "name": "J. Dickinson",
+      "team": "EDM",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "13:06"
+     },
+     "8478472": {
+      "name": "M. Joseph",
+      "team": "EDM",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "14:07"
+     },
+     "8483512": {
+      "name": "M. Savoie",
+      "team": "EDM",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "07:55"
+     },
+     "8480029": {
+      "name": "A. Formenton",
+      "team": "EDM",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "13:41"
+     },
+     "8477934": {
+      "name": "L. Draisaitl",
+      "team": "EDM",
+      "position": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 4,
+      "toi": "21:25"
+     },
+     "8482703": {
+      "name": "C. Dach",
+      "team": "EDM",
+      "position": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 1,
+      "toi": "14:07"
+     },
+     "8477953": {
+      "name": "K. Kapanen",
+      "team": "EDM",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "17:52"
+     },
+     "8486161": {
+      "name": "O. Michaels",
+      "team": "EDM",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "08:06"
+     },
+     "8481617": {
+      "name": "V. Podkolzin",
+      "team": "EDM",
+      "position": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 2,
+      "toi": "16:27"
+     },
+     "8476454": {
+      "name": "R. Nugent-Hopkins",
+      "team": "EDM",
+      "position": "C",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "shots": 0,
+      "toi": "17:37"
+     },
+     "8478402": {
+      "name": "C. McDavid",
+      "team": "EDM",
+      "position": "C",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "shots": 4,
+      "toi": "22:44"
+     },
+     "8480803": {
+      "name": "E. Bouchard",
+      "team": "EDM",
+      "position": "D",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "shots": 5,
+      "toi": "26:09"
+     },
+     "8476473": {
+      "name": "C. Murphy",
+      "team": "EDM",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 0,
+      "toi": "21:54"
+     },
+     "8478854": {
+      "name": "R. Shea",
+      "team": "EDM",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 2,
+      "toi": "25:16"
+     },
+     "8475218": {
+      "name": "M. Ekholm",
+      "team": "EDM",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "22:39"
+     },
+     "8477384": {
+      "name": "J. Brown",
+      "team": "EDM",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "08:42"
+     },
+     "8478013": {
+      "name": "J. Walman",
+      "team": "EDM",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "11:28"
+     },
+     "8482175": {
+      "name": "J. Peterka",
+      "team": "BOS",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "17:32"
+     },
+     "8479999": {
+      "name": "C. Mittelstadt",
+      "team": "BOS",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "14:16"
+     },
+     "8478401": {
+      "name": "P. Zacha",
+      "team": "BOS",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "19:15"
+     },
+     "8479987": {
+      "name": "M. Geekie",
+      "team": "BOS",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "15:22"
+     },
+     "8485395": {
+      "name": "J. Hagens",
+      "team": "BOS",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "14:03"
+     },
+     "8480355": {
+      "name": "M. Kastelic",
+      "team": "BOS",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "10:44"
+     },
+     "8483930": {
+      "name": "I. Ivan",
+      "team": "BOS",
+      "position": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "11:41"
+     },
+     "8483505": {
+      "name": "M. Poitras",
+      "team": "BOS",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "11:50"
+     },
+     "8479661": {
+      "name": "T. Jeannot",
+      "team": "BOS",
+      "position": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 2,
+      "toi": "12:59"
+     },
+     "8477956": {
+      "name": "D. Pastrnak",
+      "team": "BOS",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 5,
+      "toi": "22:00"
+     },
+     "8482177": {
+      "name": "M. Khusnutdinov",
+      "team": "BOS",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "13:22"
+     },
+     "8483489": {
+      "name": "F. Minten",
+      "team": "BOS",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "16:26"
+     },
+     "8482511": {
+      "name": "M. Lohrei",
+      "team": "BOS",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "23:12"
+     },
+     "8480035": {
+      "name": "H. Jokiharju",
+      "team": "BOS",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "16:30"
+     },
+     "8483017": {
+      "name": "F. Brunet",
+      "team": "BOS",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "16:07"
+     },
+     "8481219": {
+      "name": "J. Aspirot",
+      "team": "BOS",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "16:25"
+     },
+     "8479325": {
+      "name": "C. McAvoy",
+      "team": "BOS",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "25:05"
+     },
+     "8477365": {
+      "name": "C. Clifton",
+      "team": "BOS",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 0,
+      "toi": "16:47"
+     }
+    }
+   }
   },
   "2026020651": {
    "game_id": 2026020651,
@@ -56623,12 +57040,429 @@
    "start_time_utc": "2026-12-31T00:00:00Z",
    "away": "BUF",
    "home": "FLA",
-   "state": "FUT",
+   "state": "OFF",
    "schedule_state": "OK",
-   "away_score": null,
-   "home_score": null,
-   "outcome": null,
-   "box": null
+   "away_score": 3,
+   "home_score": 4,
+   "outcome": "SO",
+   "box": {
+    "goalies": {
+     "away": {
+      "starter_id": 8480045,
+      "starter_name": "U. Luukkonen",
+      "all": [
+       {
+        "player_id": 8480045,
+        "name": "U. Luukkonen",
+        "starter": true,
+        "toi": "65:00",
+        "shots_against": 37,
+        "saves": 34,
+        "goals_against": 3,
+        "decision": "O"
+       },
+       {
+        "player_id": 8481551,
+        "name": "C. Ellis",
+        "starter": false,
+        "toi": "00:00",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       }
+      ]
+     },
+     "home": {
+      "starter_id": 8474593,
+      "starter_name": "J. Markstrom",
+      "all": [
+       {
+        "player_id": 8474593,
+        "name": "J. Markstrom",
+        "starter": true,
+        "toi": "65:00",
+        "shots_against": 34,
+        "saves": 31,
+        "goals_against": 3,
+        "decision": "W"
+       },
+       {
+        "player_id": 8481033,
+        "name": "A. Schmid",
+        "starter": false,
+        "toi": "00:00",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       }
+      ]
+     }
+    },
+    "skaters": {
+     "8484145": {
+      "name": "Z. Benson",
+      "team": "BUF",
+      "position": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "shots": 5,
+      "toi": "22:41"
+     },
+     "8475842": {
+      "name": "S. Carrick",
+      "team": "BUF",
+      "position": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "10:08"
+     },
+     "8479941": {
+      "name": "J. Danforth",
+      "team": "BUF",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "14:11"
+     },
+     "8475722": {
+      "name": "J. Zucker",
+      "team": "BUF",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "14:56"
+     },
+     "8481522": {
+      "name": "P. Krebs",
+      "team": "BUF",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "13:37"
+     },
+     "8483468": {
+      "name": "J.Kulich",
+      "team": "BUF",
+      "position": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 4,
+      "toi": "18:34"
+     },
+     "8479359": {
+      "name": "B. Malenstyn",
+      "team": "BUF",
+      "position": "L",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "11:16"
+     },
+     "8484255": {
+      "name": "J. Polin",
+      "team": "BUF",
+      "position": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 3,
+      "toi": "07:46"
+     },
+     "8482896": {
+      "name": "T. Kozak",
+      "team": "BUF",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "16:39"
+     },
+     "8479420": {
+      "name": "T. Thompson",
+      "team": "BUF",
+      "position": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 2,
+      "toi": "20:32"
+     },
+     "8482659": {
+      "name": "J. Doan",
+      "team": "BUF",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "18:29"
+     },
+     "8484797": {
+      "name": "K. Helenius",
+      "team": "BUF",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 4,
+      "toi": "17:55"
+     },
+     "8482073": {
+      "name": "B. Schneider",
+      "team": "BUF",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "21:03"
+     },
+     "8482803": {
+      "name": "O. Zellweger",
+      "team": "BUF",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "17:47"
+     },
+     "8479982": {
+      "name": "C. Timmins",
+      "team": "BUF",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "19:51"
+     },
+     "8482671": {
+      "name": "O. Power",
+      "team": "BUF",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "25:13"
+     },
+     "8480839": {
+      "name": "R. Dahlin",
+      "team": "BUF",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 4,
+      "toi": "26:36"
+     },
+     "8481806": {
+      "name": "L. Crevier",
+      "team": "BUF",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "11:46"
+     },
+     "8480801": {
+      "name": "B. Tkachuk",
+      "team": "FLA",
+      "position": "L",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "17:29"
+     },
+     "8477935": {
+      "name": "S. Bennett",
+      "team": "FLA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 4,
+      "toi": "20:41"
+     },
+     "8477933": {
+      "name": "S. Reinhart",
+      "team": "FLA",
+      "position": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 7,
+      "toi": "19:54"
+     },
+     "8482113": {
+      "name": "A. Lundell",
+      "team": "FLA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "15:03"
+     },
+     "8477493": {
+      "name": "A. Barkov",
+      "team": "FLA",
+      "position": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 0,
+      "toi": "20:27"
+     },
+     "8479314": {
+      "name": "M. Tkachuk",
+      "team": "FLA",
+      "position": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 2,
+      "toi": "18:10"
+     },
+     "8474189": {
+      "name": "L. Eller",
+      "team": "FLA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "10:20"
+     },
+     "8477903": {
+      "name": "G. Hathaway",
+      "team": "FLA",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "09:26"
+     },
+     "8477409": {
+      "name": "C. Verhaeghe",
+      "team": "FLA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 4,
+      "toi": "20:55"
+     },
+     "8480185": {
+      "name": "E. Luostarinen",
+      "team": "FLA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "13:09"
+     },
+     "8473419": {
+      "name": "B. Marchand",
+      "team": "FLA",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "14:49"
+     },
+     "8483771": {
+      "name": "S. Vilmanis",
+      "team": "FLA",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "10:49"
+     },
+     "8477495": {
+      "name": "S. Jones",
+      "team": "FLA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "23:21"
+     },
+     "8477932": {
+      "name": "A. Ekblad",
+      "team": "FLA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "22:32"
+     },
+     "8475179": {
+      "name": "D. Kulikov",
+      "team": "FLA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "15:11"
+     },
+     "8484304": {
+      "name": "U. Balinskis",
+      "team": "FLA",
+      "position": "D",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 3,
+      "toi": "17:20"
+     },
+     "8478055": {
+      "name": "G. Forsling",
+      "team": "FLA",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 3,
+      "toi": "23:03"
+     },
+     "8478859": {
+      "name": "N. Mikkola",
+      "team": "FLA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "19:11"
+     }
+    }
+   }
   },
   "2026020657": {
    "game_id": 2026020657,
@@ -204925,12 +205759,429 @@
    "start_time_utc": "2026-12-31T03:00:00Z",
    "away": "TOR",
    "home": "LAK",
-   "state": "FUT",
+   "state": "OFF",
    "schedule_state": "OK",
-   "away_score": null,
-   "home_score": null,
-   "outcome": null,
-   "box": null
+   "away_score": 2,
+   "home_score": 3,
+   "outcome": "REG",
+   "box": {
+    "goalies": {
+     "away": {
+      "starter_id": 8475683,
+      "starter_name": "S. Bobrovsky",
+      "all": [
+       {
+        "player_id": 8476932,
+        "name": "A. Stolarz",
+        "starter": false,
+        "toi": "00:00",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       },
+       {
+        "player_id": 8475683,
+        "name": "S. Bobrovsky",
+        "starter": true,
+        "toi": "58:39",
+        "shots_against": 22,
+        "saves": 19,
+        "goals_against": 3,
+        "decision": "L"
+       }
+      ]
+     },
+     "home": {
+      "starter_id": 8476341,
+      "starter_name": "A. Forsberg",
+      "all": [
+       {
+        "player_id": 8476341,
+        "name": "A. Forsberg",
+        "starter": true,
+        "toi": "60:00",
+        "shots_against": 31,
+        "saves": 29,
+        "goals_against": 2,
+        "decision": "W"
+       },
+       {
+        "player_id": 8484857,
+        "name": "C. George",
+        "starter": false,
+        "toi": "00:00",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       }
+      ]
+     }
+    },
+    "skaters": {
+     "8476925": {
+      "name": "C. Sissons",
+      "team": "TOR",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "14:45"
+     },
+     "8477426": {
+      "name": "N. Paul",
+      "team": "TOR",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "02:51"
+     },
+     "8479520": {
+      "name": "B. Duhaime",
+      "team": "TOR",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "09:01"
+     },
+     "8479318": {
+      "name": "A. Matthews",
+      "team": "TOR",
+      "position": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "22:57"
+     },
+     "8484158": {
+      "name": "E. Cowan",
+      "team": "TOR",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "17:07"
+     },
+     "8476927": {
+      "name": "T. Blueger",
+      "team": "TOR",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "11:09"
+     },
+     "8478057": {
+      "name": "D. Joshua",
+      "team": "TOR",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "12:21"
+     },
+     "8480893": {
+      "name": "K. Marchenko",
+      "team": "TOR",
+      "position": "R",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 3,
+      "toi": "18:02"
+     },
+     "8477939": {
+      "name": "W. Nylander",
+      "team": "TOR",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "21:28"
+     },
+     "8475166": {
+      "name": "J. Tavares",
+      "team": "TOR",
+      "position": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 3,
+      "toi": "13:18"
+     },
+     "8486067": {
+      "name": "G. McKenna",
+      "team": "TOR",
+      "position": "L",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 0,
+      "toi": "16:59"
+     },
+     "8478458": {
+      "name": "J. Roslovic",
+      "team": "TOR",
+      "position": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 5,
+      "toi": "16:20"
+     },
+     "8475690": {
+      "name": "C. Tanev",
+      "team": "TOR",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "15:41"
+     },
+     "8476931": {
+      "name": "J. McCabe",
+      "team": "TOR",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "19:32"
+     },
+     "8479442": {
+      "name": "T. Stecher",
+      "team": "TOR",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "19:37"
+     },
+     "8478178": {
+      "name": "D. Raddysh",
+      "team": "TOR",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "23:12"
+     },
+     "8476853": {
+      "name": "M. Rielly",
+      "team": "TOR",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 4,
+      "toi": "20:05"
+     },
+     "8475171": {
+      "name": "O. Ekman-Larsson",
+      "team": "TOR",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "17:18"
+     },
+     "8477960": {
+      "name": "A. Kempe",
+      "team": "LAK",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "19:47"
+     },
+     "8478550": {
+      "name": "A. Panarin",
+      "team": "LAK",
+      "position": "L",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 3,
+      "toi": "22:15"
+     },
+     "8479675": {
+      "name": "T. Moore",
+      "team": "LAK",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "13:56"
+     },
+     "8482155": {
+      "name": "A. Laferriere",
+      "team": "LAK",
+      "position": "R",
+      "goals": 2,
+      "assists": 0,
+      "points": 2,
+      "shots": 3,
+      "toi": "21:57"
+     },
+     "8481532": {
+      "name": "A. Turcotte",
+      "team": "LAK",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "12:22"
+     },
+     "8476872": {
+      "name": "S. Laughton",
+      "team": "LAK",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "09:04"
+     },
+     "8477942": {
+      "name": "K. Fiala",
+      "team": "LAK",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "18:09"
+     },
+     "8475692": {
+      "name": "M. Zuccarello",
+      "team": "LAK",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "15:16"
+     },
+     "8476469": {
+      "name": "J. Armia",
+      "team": "LAK",
+      "position": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 3,
+      "toi": "12:34"
+     },
+     "8481732": {
+      "name": "A. Lee",
+      "team": "LAK",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "07:58"
+     },
+     "8475287": {
+      "name": "E. Haula",
+      "team": "LAK",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "16:01"
+     },
+     "8470621": {
+      "name": "C. Perry",
+      "team": "LAK",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "08:35"
+     },
+     "8475208": {
+      "name": "B. Dumoulin",
+      "team": "LAK",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "15:19"
+     },
+     "8476879": {
+      "name": "C. Ceci",
+      "team": "LAK",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "16:11"
+     },
+     "8476441": {
+      "name": "J. Edmundson",
+      "team": "LAK",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "22:17"
+     },
+     "8474563": {
+      "name": "D. Doughty",
+      "team": "LAK",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "22:05"
+     },
+     "8476979": {
+      "name": "E. Gustafsson",
+      "team": "LAK",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "18:43"
+     },
+     "8482730": {
+      "name": "B. Clarke",
+      "team": "LAK",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "21:31"
+     }
+    }
+   }
   },
   "2026020665": {
    "game_id": 2026020665,
@@ -259771,12 +261022,429 @@
    "start_time_utc": "2026-12-30T21:00:00Z",
    "away": "WSH",
    "home": "NYI",
-   "state": "FUT",
+   "state": "OFF",
    "schedule_state": "OK",
-   "away_score": null,
-   "home_score": null,
-   "outcome": null,
-   "box": null
+   "away_score": 4,
+   "home_score": 2,
+   "outcome": "REG",
+   "box": {
+    "goalies": {
+     "away": {
+      "starter_id": 8480313,
+      "starter_name": "L. Thompson",
+      "all": [
+       {
+        "player_id": 8480313,
+        "name": "L. Thompson",
+        "starter": true,
+        "toi": "59:19",
+        "shots_against": 20,
+        "saves": 18,
+        "goals_against": 2,
+        "decision": "W"
+       },
+       {
+        "player_id": 8479292,
+        "name": "C. Lindgren",
+        "starter": false,
+        "toi": "00:00",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       }
+      ]
+     },
+     "home": {
+      "starter_id": 8478009,
+      "starter_name": "I. Sorokin",
+      "all": [
+       {
+        "player_id": 8478009,
+        "name": "I. Sorokin",
+        "starter": true,
+        "toi": "59:34",
+        "shots_against": 38,
+        "saves": 35,
+        "goals_against": 3,
+        "decision": "L"
+       },
+       {
+        "player_id": 8473575,
+        "name": "S. Varlamov",
+        "starter": false,
+        "toi": "00:00",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       }
+      ]
+     }
+    },
+    "skaters": {
+     "8471214": {
+      "name": "A. Ovechkin",
+      "team": "WSH",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "11:34"
+     },
+     "8484186": {
+      "name": "R. Leonard",
+      "team": "WSH",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 4,
+      "toi": "18:05"
+     },
+     "8478440": {
+      "name": "D. Strome",
+      "team": "WSH",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "14:34"
+     },
+     "8481656": {
+      "name": "A. Protas",
+      "team": "WSH",
+      "position": "L",
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "shots": 3,
+      "toi": "16:34"
+     },
+     "8479385": {
+      "name": "J. Kyrou",
+      "team": "WSH",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "11:03"
+     },
+     "8482088": {
+      "name": "J. Sourdif",
+      "team": "WSH",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "11:41"
+     },
+     "8476880": {
+      "name": "T. Wilson",
+      "team": "WSH",
+      "position": "R",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "17:03"
+     },
+     "8484999": {
+      "name": "I. Protas",
+      "team": "WSH",
+      "position": "L",
+      "goals": 0,
+      "assists": 2,
+      "points": 2,
+      "shots": 2,
+      "toi": "20:28"
+     },
+     "8483491": {
+      "name": "I. Miroshnichenko",
+      "team": "WSH",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "07:20"
+     },
+     "8478463": {
+      "name": "A. Beauvillier",
+      "team": "WSH",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 4,
+      "toi": "15:10"
+     },
+     "8479400": {
+      "name": "P. Dubois",
+      "team": "WSH",
+      "position": "C",
+      "goals": 2,
+      "assists": 1,
+      "points": 3,
+      "shots": 3,
+      "toi": "18:59"
+     },
+     "8477949": {
+      "name": "A. Tuch",
+      "team": "WSH",
+      "position": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 5,
+      "toi": "21:33"
+     },
+     "8478911": {
+      "name": "M. Roy",
+      "team": "WSH",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "19:14"
+     },
+     "8479345": {
+      "name": "J. Chychrun",
+      "team": "WSH",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "20:38"
+     },
+     "8480873": {
+      "name": "R. Sandin",
+      "team": "WSH",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "19:10"
+     },
+     "8480796": {
+      "name": "M. Fehérváry",
+      "team": "WSH",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 4,
+      "toi": "20:03"
+     },
+     "8484873": {
+      "name": "C. Hutson",
+      "team": "WSH",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 3,
+      "toi": "20:54"
+     },
+     "8479576": {
+      "name": "V. Desharnais",
+      "team": "WSH",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "14:38"
+     },
+     "8475170": {
+      "name": "B. Schenn",
+      "team": "NYI",
+      "position": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 2,
+      "toi": "16:55"
+     },
+     "8483441": {
+      "name": "Q. Finley",
+      "team": "NYI",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "15:46"
+     },
+     "8478445": {
+      "name": "M. Barzal",
+      "team": "NYI",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "17:56"
+     },
+     "8478115": {
+      "name": "P. Engvall",
+      "team": "NYI",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "07:56"
+     },
+     "8481237": {
+      "name": "K. MacLean",
+      "team": "NYI",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "10:47"
+     },
+     "8485388": {
+      "name": "V. Eklund",
+      "team": "NYI",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "05:16"
+     },
+     "8476419": {
+      "name": "J. Pageau",
+      "team": "NYI",
+      "position": "C",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 5,
+      "toi": "17:42"
+     },
+     "8482476": {
+      "name": "E. Heineman",
+      "team": "NYI",
+      "position": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 1,
+      "toi": "19:45"
+     },
+     "8475231": {
+      "name": "C. Cizikas",
+      "team": "NYI",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "15:57"
+     },
+     "8481711": {
+      "name": "M. Maccelli",
+      "team": "NYI",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "15:47"
+     },
+     "8476292": {
+      "name": "O. Palat",
+      "team": "NYI",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "16:44"
+     },
+     "8481601": {
+      "name": "S. Holmstrom",
+      "team": "NYI",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "17:25"
+     },
+     "8476917": {
+      "name": "A. Pelech",
+      "team": "NYI",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 2,
+      "toi": "27:03"
+     },
+     "8477506": {
+      "name": "R. Pulock",
+      "team": "NYI",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "06:34"
+     },
+     "8479378": {
+      "name": "L. Stanley",
+      "team": "NYI",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "28:39"
+     },
+     "8476429": {
+      "name": "S. Mayfield",
+      "team": "NYI",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 0,
+      "toi": "22:09"
+     },
+     "8485366": {
+      "name": "M. Schaefer",
+      "team": "NYI",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 4,
+      "toi": "29:38"
+     },
+     "8477018": {
+      "name": "B. Hutton",
+      "team": "NYI",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "03:00"
+     }
+    }
+   }
   },
   "2026020668": {
    "game_id": 2026020668,
@@ -291286,12 +292954,429 @@
    "start_time_utc": "2026-12-31T02:30:00Z",
    "away": "SEA",
    "home": "VAN",
-   "state": "FUT",
+   "state": "OFF",
    "schedule_state": "OK",
-   "away_score": null,
-   "home_score": null,
-   "outcome": null,
-   "box": null
+   "away_score": 1,
+   "home_score": 3,
+   "outcome": "REG",
+   "box": {
+    "goalies": {
+     "away": {
+      "starter_id": 8478916,
+      "starter_name": "J. Daccord",
+      "all": [
+       {
+        "player_id": 8475831,
+        "name": "P. Grubauer",
+        "starter": false,
+        "toi": "00:00",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       },
+       {
+        "player_id": 8478916,
+        "name": "J. Daccord",
+        "starter": true,
+        "toi": "57:50",
+        "shots_against": 21,
+        "saves": 18,
+        "goals_against": 3,
+        "decision": "L"
+       }
+      ]
+     },
+     "home": {
+      "starter_id": 8482447,
+      "starter_name": "L. Meriläinen",
+      "all": [
+       {
+        "player_id": 8482447,
+        "name": "L. Meriläinen",
+        "starter": true,
+        "toi": "57:01",
+        "shots_against": 29,
+        "saves": 28,
+        "goals_against": 1,
+        "decision": "W"
+       },
+       {
+        "player_id": 8480947,
+        "name": "K. Lankinen",
+        "starter": false,
+        "toi": "02:59",
+        "shots_against": 0,
+        "saves": 0,
+        "goals_against": 0,
+        "decision": null
+       }
+      ]
+     }
+    },
+    "skaters": {
+     "8474586": {
+      "name": "J. Eberle",
+      "team": "SEA",
+      "position": "R",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 3,
+      "toi": "17:30"
+     },
+     "8476905": {
+      "name": "C. Stephenson",
+      "team": "SEA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "19:28"
+     },
+     "8482665": {
+      "name": "M. Beniers",
+      "team": "SEA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "18:58"
+     },
+     "8482713": {
+      "name": "M. Samoskevich",
+      "team": "SEA",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "16:07"
+     },
+     "8477955": {
+      "name": "J. McCann",
+      "team": "SEA",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "18:59"
+     },
+     "8482751": {
+      "name": "R. Winterton",
+      "team": "SEA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "09:42"
+     },
+     "8483442": {
+      "name": "J. Firkus",
+      "team": "SEA",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "12:20"
+     },
+     "8482874": {
+      "name": "J. Melanson",
+      "team": "SEA",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "10:23"
+     },
+     "8484241": {
+      "name": "M. Wood",
+      "team": "SEA",
+      "position": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 3,
+      "toi": "14:44"
+     },
+     "8482259": {
+      "name": "B. McMann",
+      "team": "SEA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "17:09"
+     },
+     "8481554": {
+      "name": "K. Kakko",
+      "team": "SEA",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "15:05"
+     },
+     "8477919": {
+      "name": "F. Gaudreau",
+      "team": "SEA",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "13:04"
+     },
+     "8476457": {
+      "name": "A. Larsson",
+      "team": "SEA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "18:19"
+     },
+     "8479985": {
+      "name": "C. Fleury",
+      "team": "SEA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "13:53"
+     },
+     "8479372": {
+      "name": "J. Mahura",
+      "team": "SEA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "16:24"
+     },
+     "8478407": {
+      "name": "V. Dunn",
+      "team": "SEA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "24:13"
+     },
+     "8479324": {
+      "name": "R. Lindgren",
+      "team": "SEA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "14:30"
+     },
+     "8477986": {
+      "name": "B. Montour",
+      "team": "SEA",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "27:22"
+     },
+     "8478444": {
+      "name": "B. Boeser",
+      "team": "VAN",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "21:21"
+     },
+     "8475848": {
+      "name": "B. Gallagher",
+      "team": "VAN",
+      "position": "R",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 3,
+      "toi": "08:15"
+     },
+     "8482055": {
+      "name": "D. O'Connor",
+      "team": "VAN",
+      "position": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 1,
+      "toi": "19:30"
+     },
+     "8481163": {
+      "name": "C. Wouters",
+      "team": "VAN",
+      "position": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 0,
+      "toi": "11:17"
+     },
+     "8482079": {
+      "name": "M. Rossi",
+      "team": "VAN",
+      "position": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 2,
+      "toi": "19:28"
+     },
+     "8484406": {
+      "name": "T. Mueller",
+      "team": "VAN",
+      "position": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "15:16"
+     },
+     "8481032": {
+      "name": "P. Cotter",
+      "team": "VAN",
+      "position": "L",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "08:53"
+     },
+     "8484901": {
+      "name": "J. Quillan",
+      "team": "VAN",
+      "position": "C",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "12:17"
+     },
+     "8480441": {
+      "name": "T. Fix-Wolansky",
+      "team": "VAN",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "11:10"
+     },
+     "8483476": {
+      "name": "J. Lekkerimäki",
+      "team": "VAN",
+      "position": "R",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "12:25"
+     },
+     "8483499": {
+      "name": "L. Ohgren",
+      "team": "VAN",
+      "position": "L",
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "shots": 4,
+      "toi": "20:38"
+     },
+     "8481024": {
+      "name": "L. Karlsson",
+      "team": "VAN",
+      "position": "C",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 0,
+      "toi": "15:59"
+     },
+     "8474568": {
+      "name": "L. Schenn",
+      "team": "VAN",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "14:35"
+     },
+     "8476467": {
+      "name": "J. Oleksiak",
+      "team": "VAN",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "20:29"
+     },
+     "8484240": {
+      "name": "T. Willander",
+      "team": "VAN",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 2,
+      "toi": "15:44"
+     },
+     "8479425": {
+      "name": "F. Hronek",
+      "team": "VAN",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "29:59"
+     },
+     "8483678": {
+      "name": "E. Pettersson",
+      "team": "VAN",
+      "position": "D",
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "19:39"
+     },
+     "8483467": {
+      "name": "K. Kudryavtsev",
+      "team": "VAN",
+      "position": "D",
+      "goals": 0,
+      "assists": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "17:05"
+     }
+    }
+   }
   },
   "2026020673": {
    "game_id": 2026020673,

@@ -1,39 +1,39 @@
 {
-  "total_logged": 633,
-  "total_graded": 613,
+  "total_logged": 641,
+  "total_graded": 621,
   "void": 6,
   "pending": 14,
   "overall": {
-    "n": 613,
-    "wins": 276,
-    "hit_rate": 45.0,
-    "roi": -10.9,
+    "n": 621,
+    "wins": 279,
+    "hit_rate": 44.9,
+    "roi": -11.0,
     "roi_ci95": [
-      -19.8,
-      -3.7
+      -19.9,
+      -3.9
     ],
     "sample_ok": true
   },
   "by_market": {
     "player_assists": {
-      "n": 102,
-      "wins": 44,
-      "hit_rate": 43.1,
-      "roi": -10.5,
+      "n": 106,
+      "wins": 46,
+      "hit_rate": 43.4,
+      "roi": -10.2,
       "roi_ci95": [
-        -31.6,
+        -30.7,
         9.2
       ],
       "sample_ok": true
     },
     "player_goal_scorer_anytime": {
-      "n": 57,
+      "n": 59,
       "wins": 16,
-      "hit_rate": 28.1,
-      "roi": -21.1,
+      "hit_rate": 27.1,
+      "roi": -23.8,
       "roi_ci95": [
-        -56.1,
-        13.9
+        -57.7,
+        10.2
       ],
       "sample_ok": true
     },
@@ -49,12 +49,12 @@
       "sample_ok": true
     },
     "player_shots_on_goal": {
-      "n": 275,
-      "wins": 140,
+      "n": 277,
+      "wins": 141,
       "hit_rate": 50.9,
       "roi": -2.6,
       "roi_ci95": [
-        -15.1,
+        -15.0,
         7.7
       ],
       "sample_ok": true

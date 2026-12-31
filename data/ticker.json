@@ -1,52 +1,79 @@
 {
-  "date": "2026-12-30",
-  "odds_as_of": "2026-12-30T11:56:10+00:00",
+  "date": "2026-12-31",
+  "odds_as_of": "2026-12-31T11:56:11+00:00",
   "odds_as_of_label": "5:56 AM MT",
   "games": [
     {
-      "away": "WSH",
-      "home": "NYI",
-      "time": "3:00 PM MT",
-      "away_ml": "-142",
-      "home_ml": "+122",
+      "away": "PIT",
+      "home": "OTT",
+      "time": "1:00 PM MT",
+      "away_ml": "+176",
+      "home_ml": "-205",
+      "away_ml_book": "fanduel",
+      "home_ml_book": "draftkings"
+    },
+    {
+      "away": "CAR",
+      "home": "DET",
+      "time": "1:00 PM MT",
+      "away_ml": "-278",
+      "home_ml": "+225",
+      "away_ml_book": "draftkings",
+      "home_ml_book": "draftkings"
+    },
+    {
+      "away": "MTL",
+      "home": "TBL",
+      "time": "1:00 PM MT",
+      "away_ml": "-105",
+      "home_ml": "-108",
       "away_ml_book": "draftkings",
       "home_ml_book": "fanduel"
     },
     {
-      "away": "BUF",
-      "home": "FLA",
-      "time": "6:00 PM MT",
-      "away_ml": "+146",
-      "home_ml": "-170",
+      "away": "WSH",
+      "home": "CBJ",
+      "time": "1:00 PM MT",
+      "away_ml": "-111",
+      "home_ml": "-102",
       "away_ml_book": "fanduel",
       "home_ml_book": "draftkings"
     },
     {
-      "away": "EDM",
-      "home": "BOS",
-      "time": "6:30 PM MT",
-      "away_ml": "-132",
-      "home_ml": "+114",
-      "away_ml_book": "fanduel",
-      "home_ml_book": "draftkings"
-    },
-    {
-      "away": "SEA",
-      "home": "VAN",
-      "time": "8:30 PM MT",
-      "away_ml": "-110",
-      "home_ml": "-106",
+      "away": "STL",
+      "home": "VGK",
+      "time": "2:00 PM MT",
+      "away_ml": "+135",
+      "home_ml": "-155",
       "away_ml_book": "betmgm",
-      "home_ml_book": "fanduel"
+      "home_ml_book": "draftkings"
     },
     {
-      "away": "TOR",
-      "home": "LAK",
-      "time": "9:00 PM MT",
-      "away_ml": "+152",
-      "home_ml": "-175",
+      "away": "COL",
+      "home": "UTA",
+      "time": "5:00 PM MT",
+      "away_ml": "-128",
+      "home_ml": "+110",
       "away_ml_book": "fanduel",
       "home_ml_book": "draftkings"
+    },
+    {
+      "away": "WPG",
+      "home": "CGY",
+      "time": "7:00 PM MT",
+      "away_ml": "-134",
+      "home_ml": "+115",
+      "away_ml_book": "fanduel",
+      "home_ml_book": "betmgm"
+    },
+    {
+      "away": "NYR",
+      "home": "DAL",
+      "time": "8:00 PM MT",
+      "away_ml": "+136",
+      "home_ml": "-160",
+      "away_ml_book": "draftkings",
+      "home_ml_book": "fanduel"
     }
   ]
 }
