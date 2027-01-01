@@ -3,10 +3,10 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2026-12-31",
- "fetched_at": "2026-12-31T11:56:09+00:00",
+ "for_date": "2027-01-01",
+ "fetched_at": "2027-01-01T11:56:10+00:00",
  "meta": {
-  "players": 805
+  "players": 803
  },
  "data": {
   "ANA": {
@@ -1069,6 +1069,13 @@
     "position": "G",
     "group": "goalies",
     "name": "Dustin Wolf"
+   },
+   "8485012": {
+    "first_name": "Kirill",
+    "last_name": "Zarubin",
+    "position": "G",
+    "group": "goalies",
+    "name": "Kirill Zarubin"
    }
   },
   "CHI": {
@@ -2302,13 +2309,6 @@
     "group": "goalies",
     "name": "Anton Forsberg"
    },
-   "8484857": {
-    "first_name": "Carter",
-    "last_name": "George",
-    "position": "G",
-    "group": "goalies",
-    "name": "Carter George"
-   },
    "8475311": {
     "first_name": "Darcy",
     "last_name": "Kuemper",
@@ -2373,6 +2373,13 @@
     "position": "L",
     "group": "forwards",
     "name": "Kirill Kaprizov"
+   },
+   "8483478": {
+    "first_name": "Rieger",
+    "last_name": "Lorenz",
+    "position": "L",
+    "group": "forwards",
+    "name": "Rieger Lorenz"
    },
    "8477446": {
     "first_name": "Michael",
@@ -3272,13 +3279,6 @@
     "position": "R",
     "group": "forwards",
     "name": "Gabe Perreault"
-   },
-   "8479390": {
-    "first_name": "Taylor",
-    "last_name": "Raddysh",
-    "position": "R",
-    "group": "forwards",
-    "name": "Taylor Raddysh"
    },
    "8482460": {
     "first_name": "Matt",
@@ -4442,13 +4442,6 @@
    }
   },
   "TBL": {
-   "8481720": {
-    "first_name": "Nick",
-    "last_name": "Abruzzese",
-    "position": "C",
-    "group": "forwards",
-    "name": "Nick Abruzzese"
-   },
    "8478519": {
     "first_name": "Anthony",
     "last_name": "Cirelli",
@@ -5248,6 +5241,13 @@
     "group": "forwards",
     "name": "Tomas Hertl"
    },
+   "8482125": {
+    "first_name": "Alexander",
+    "last_name": "Holtz",
+    "position": "R",
+    "group": "forwards",
+    "name": "Alexander Holtz"
+   },
    "8479353": {
     "first_name": "Brett",
     "last_name": "Howden",
@@ -5283,13 +5283,6 @@
     "group": "forwards",
     "name": "Victor Olofsson"
    },
-   "8480007": {
-    "first_name": "Jonas",
-    "last_name": "Rondbjerg",
-    "position": "R",
-    "group": "forwards",
-    "name": "Jonas Rondbjerg"
-   },
    "8475913": {
     "first_name": "Mark",
     "last_name": "Stone",
@@ -5317,13 +5310,6 @@
     "position": "D",
     "group": "defensemen",
     "name": "Noah Hanifin"
-   },
-   "8485138": {
-    "first_name": "Viliam",
-    "last_name": "Kmec",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Viliam Kmec"
    },
    "8478468": {
     "first_name": "Jeremy",

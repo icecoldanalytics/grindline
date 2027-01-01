@@ -8245,9 +8245,9 @@
       "side": "Over",
       "price": "-115",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-31",
@@ -8258,9 +8258,9 @@
       "side": "Over",
       "price": "+100",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-31",
@@ -8271,9 +8271,9 @@
       "side": "Over",
       "price": "+135",
       "book": "betmgm",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-31",
@@ -8284,9 +8284,9 @@
       "side": "Over",
       "price": "-135",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-31",
@@ -8297,9 +8297,9 @@
       "side": "Over",
       "price": "-130",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 2,
+      "hit": true
     },
     {
       "date": "2026-12-31",
@@ -8310,9 +8310,9 @@
       "side": "Over",
       "price": "-111",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 5,
+      "hit": true
     },
     {
       "date": "2026-12-31",
@@ -8323,9 +8323,9 @@
       "side": "Over",
       "price": "+130",
       "book": "fanatics",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2026-12-31",
@@ -8336,6 +8336,110 @@
       "side": "Yes",
       "price": "+380",
       "book": "draftkings",
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
+    },
+    {
+      "date": "2027-01-01",
+      "game": "Florida Panthers @ Nashville Predators",
+      "player": "Roman Josi",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+100",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-01",
+      "game": "New Jersey Devils @ Anaheim Ducks",
+      "player": "Luke Hughes",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+128",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-01",
+      "game": "Boston Bruins @ Chicago Blackhawks",
+      "player": "Charlie McAvoy",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-125",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-01",
+      "game": "Florida Panthers @ Nashville Predators",
+      "player": "Seth Jones",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "-102",
+      "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-01",
+      "game": "Boston Bruins @ Chicago Blackhawks",
+      "player": "Sam Rinzel",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+117",
+      "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-01",
+      "game": "Philadelphia Flyers @ San Jose Sharks",
+      "player": "Jamie Drysdale",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "+100",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-01",
+      "game": "Philadelphia Flyers @ San Jose Sharks",
+      "player": "Travis Sanheim",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+178",
+      "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-01",
+      "game": "Minnesota Wild @ Pittsburgh Penguins",
+      "player": "Brock Faber",
+      "market": "player_points",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+130",
+      "book": "betmgm",
       "graded": false,
       "actual_stat": null,
       "hit": null
