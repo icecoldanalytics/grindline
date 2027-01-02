@@ -8349,9 +8349,9 @@
       "side": "Over",
       "price": "+100",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2027-01-01",
@@ -8362,9 +8362,9 @@
       "side": "Over",
       "price": "+128",
       "book": "williamhill_us",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 1,
+      "hit": true
     },
     {
       "date": "2027-01-01",
@@ -8375,9 +8375,9 @@
       "side": "Over",
       "price": "-125",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2027-01-01",
@@ -8388,9 +8388,9 @@
       "side": "Over",
       "price": "-102",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2027-01-01",
@@ -8401,9 +8401,9 @@
       "side": "Over",
       "price": "+117",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2027-01-01",
@@ -8414,9 +8414,9 @@
       "side": "Over",
       "price": "+100",
       "book": "draftkings",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 2,
+      "hit": true
     },
     {
       "date": "2027-01-01",
@@ -8427,9 +8427,9 @@
       "side": "Over",
       "price": "+178",
       "book": "betonlineag",
-      "graded": false,
-      "actual_stat": null,
-      "hit": null
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
     },
     {
       "date": "2027-01-01",
@@ -8440,6 +8440,110 @@
       "side": "Over",
       "price": "+130",
       "book": "betmgm",
+      "graded": true,
+      "actual_stat": 0,
+      "hit": false
+    },
+    {
+      "date": "2027-01-02",
+      "game": "Buffalo Sabres @ Tampa Bay Lightning",
+      "player": "Rasmus Dahlin",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+135",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-02",
+      "game": "Colorado Avalanche @ Vegas Golden Knights",
+      "player": "Cale Makar",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+105",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-02",
+      "game": "St Louis Blues @ Minnesota Wild",
+      "player": "Quinn Hughes",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+102",
+      "book": "betonlineag",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-02",
+      "game": "Edmonton Oilers @ Detroit Red Wings",
+      "player": "Moritz Seider",
+      "market": "player_shots_on_goal",
+      "line": "2.5",
+      "side": "Over",
+      "price": "+154",
+      "book": "fanduel",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-02",
+      "game": "Vancouver Canucks @ Utah Mammoth",
+      "player": "Filip Hronek",
+      "market": "player_shots_on_goal",
+      "line": "1.5",
+      "side": "Over",
+      "price": "-105",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-02",
+      "game": "Nashville Predators @ Carolina Hurricanes",
+      "player": "Roman Josi",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+130",
+      "book": "draftkings",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-02",
+      "game": "Calgary Flames @ Winnipeg Jets",
+      "player": "Josh Morrissey",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+103",
+      "book": "williamhill_us",
+      "graded": false,
+      "actual_stat": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-02",
+      "game": "Vancouver Canucks @ Utah Mammoth",
+      "player": "Filip Hronek",
+      "market": "player_assists",
+      "line": "0.5",
+      "side": "Over",
+      "price": "+135",
+      "book": "draftkings",
       "graded": false,
       "actual_stat": null,
       "hit": null

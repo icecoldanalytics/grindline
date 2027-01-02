@@ -3,10 +3,10 @@
  "service": "espn_injuries",
  "endpoint": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/injuries",
  "params": {},
- "for_date": "2027-01-01",
- "fetched_at": "2027-01-01T11:56:12+00:00",
+ "for_date": "2027-01-02",
+ "fetched_at": "2027-01-02T11:56:05+00:00",
  "meta": {
-  "espn_timestamp": "2027-01-01T11:56:10Z",
+  "espn_timestamp": "2027-01-02T11:55:56Z",
   "season": "2026-27",
   "teams_listed": [
    "ANA",
@@ -24,7 +24,6 @@
    "MIN",
    "MTL",
    "NJD",
-   "NSH",
    "NYI",
    "NYR",
    "OTT",
@@ -44,6 +43,17 @@
   "skipped_entries": 0
  },
  "data": [
+  {
+   "team": "ANA",
+   "player": "Alex Killorn",
+   "position": "LW",
+   "status": "Day-To-Day",
+   "injury": "Lower Body",
+   "return_date": "2027-01-03",
+   "updated": "2027-01-01T23:09Z",
+   "comment": "day-to-day",
+   "espn_player_id": "4968"
+  },
   {
    "team": "ANA",
    "player": "Ville Husso",
@@ -191,22 +201,22 @@
    "team": "CGY",
    "player": "Adam Klapka",
    "position": "RW",
-   "status": "Day-To-Day",
+   "status": "Injured Reserve",
    "injury": "Upper Body",
-   "return_date": "2027-01-02",
-   "updated": "2027-01-01T01:47Z",
-   "comment": "Klapka (upper body) won't return to Thursday's game versus the Jets, Eric Francis of Sportsnet reports.",
+   "return_date": "2027-01-07",
+   "updated": "2027-01-01T23:17Z",
+   "comment": "ir",
    "espn_player_id": "5073306"
   },
   {
    "team": "CGY",
    "player": "Devin Cooley",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Undisclosed",
    "return_date": "2027-01-02",
-   "updated": "2026-12-31T18:39Z",
-   "comment": "Cooley (undisclosed) will miss Thursday's game against Winnipeg.",
+   "updated": "2027-01-01T18:09Z",
+   "comment": "day-to-day",
    "espn_player_id": "4319911"
   },
   {
@@ -222,14 +232,14 @@
   },
   {
    "team": "CHI",
-   "player": "Patrick Kane",
-   "position": "RW",
+   "player": "Anton Frondell",
+   "position": "C",
    "status": "Day-To-Day",
-   "injury": "Foot",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-30T21:41Z",
+   "injury": "Lower Body",
+   "return_date": "2027-01-02",
+   "updated": "2027-01-01T23:07Z",
    "comment": "day-to-day",
-   "espn_player_id": "3735"
+   "espn_player_id": "5291935"
   },
   {
    "team": "CHI",
@@ -288,6 +298,17 @@
   },
   {
    "team": "DAL",
+   "player": "Arttu Hyry",
+   "position": "RW",
+   "status": "Day-To-Day",
+   "injury": "Lower Body",
+   "return_date": "2027-01-02",
+   "updated": "2027-01-01T18:09Z",
+   "comment": "day-to-day",
+   "espn_player_id": "5209793"
+  },
+  {
+   "team": "DAL",
    "player": "Jake Oettinger",
    "position": "G",
    "status": "Day-To-Day",
@@ -342,17 +363,6 @@
    "espn_player_id": "2976842"
   },
   {
-   "team": "DAL",
-   "player": "Arttu Hyry",
-   "position": "RW",
-   "status": "Out",
-   "injury": "Lower Body",
-   "return_date": "2027-01-02",
-   "updated": "2027-01-01T01:32Z",
-   "comment": "out",
-   "espn_player_id": "5209793"
-  },
-  {
    "team": "DET",
    "player": "Viktor Arvidsson",
    "position": "LW",
@@ -362,17 +372,6 @@
    "updated": "2026-12-29T20:32Z",
    "comment": "ir",
    "espn_player_id": "3120307"
-  },
-  {
-   "team": "DET",
-   "player": "Sam Montembeault",
-   "position": "G",
-   "status": "Injured Reserve",
-   "injury": "Lower Body",
-   "return_date": "2027-01-02",
-   "updated": "2026-12-17T14:30Z",
-   "comment": "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday.",
-   "espn_player_id": "3942714"
   },
   {
    "team": "DET",
@@ -540,15 +539,15 @@
    "espn_player_id": "4697399"
   },
   {
-   "team": "NSH",
-   "player": "Ross Colton",
-   "position": "C",
-   "status": "Day-To-Day",
-   "injury": "Upper Body",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-30T21:41Z",
-   "comment": "day-to-day",
-   "espn_player_id": "4392471"
+   "team": "NJD",
+   "player": "Anthony Mantha",
+   "position": "RW",
+   "status": "Out",
+   "injury": "Lower Body",
+   "return_date": "2027-01-09",
+   "updated": "2027-01-02T00:01Z",
+   "comment": "out",
+   "espn_player_id": "3042037"
   },
   {
    "team": "NJD",
@@ -563,17 +562,6 @@
   },
   {
    "team": "NJD",
-   "player": "Luke Hughes",
-   "position": "D",
-   "status": "Day-To-Day",
-   "injury": "Lower Body",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-30T21:41Z",
-   "comment": "day-to-day",
-   "espn_player_id": "4874719"
-  },
-  {
-   "team": "NJD",
    "player": "Brett Pesce",
    "position": "D",
    "status": "Injured Reserve",
@@ -582,6 +570,17 @@
    "updated": "2026-12-27T22:04Z",
    "comment": "Pesce (throat) underwent successful surgery and is expected to miss the next four weeks, New Jersey announced Sunday.",
    "espn_player_id": "3025535"
+  },
+  {
+   "team": "NYI",
+   "player": "Scott Mayfield",
+   "position": "D",
+   "status": "Day-To-Day",
+   "injury": "Undisclosed",
+   "return_date": "2027-01-02",
+   "updated": "2027-01-01T20:37Z",
+   "comment": "Mayfield (undisclosed) is day-to-day, Andrew Gross of Newsday reports Friday.",
+   "espn_player_id": "2563069"
   },
   {
    "team": "NYI",
@@ -750,6 +749,17 @@
   },
   {
    "team": "PHI",
+   "player": "Travis Konecny",
+   "position": "RW",
+   "status": "Day-To-Day",
+   "injury": "Lower Body",
+   "return_date": "2027-01-03",
+   "updated": "2027-01-01T23:11Z",
+   "comment": "day-to-day",
+   "espn_player_id": "3900169"
+  },
+  {
+   "team": "PHI",
    "player": "Owen Tippett",
    "position": "RW",
    "status": "Injured Reserve",
@@ -772,6 +782,17 @@
   },
   {
    "team": "PIT",
+   "player": "Evgeni Malkin",
+   "position": "C",
+   "status": "Out",
+   "injury": "Not Injury Related",
+   "return_date": "2027-01-03",
+   "updated": "2027-01-01T20:57Z",
+   "comment": "Malkin won't be in the lineup Friday versus Minnesota because he missed a team meeting.",
+   "espn_player_id": "3124"
+  },
+  {
+   "team": "PIT",
    "player": "Rickard Rakell",
    "position": "RW",
    "status": "Injured Reserve",
@@ -787,7 +808,7 @@
    "position": "C",
    "status": "Injured Reserve",
    "injury": "Lower Body",
-   "return_date": "2027-01-01",
+   "return_date": "2027-01-09",
    "updated": "2026-12-18T18:28Z",
    "comment": "ir",
    "espn_player_id": "4316983"
@@ -824,28 +845,6 @@
    "updated": "2026-09-27T15:21Z",
    "comment": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
    "espn_player_id": "3042122"
-  },
-  {
-   "team": "SJS",
-   "player": "Yaroslav Askarov",
-   "position": "G",
-   "status": "Injured Reserve",
-   "injury": "Hand",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-31T21:04Z",
-   "comment": "Askarov (hand) is considered day-to-day, Sheng Peng of San Jose Hockey Now reports Thursday.",
-   "espn_player_id": "4697394"
-  },
-  {
-   "team": "SJS",
-   "player": "Michael Misa",
-   "position": "C",
-   "status": "Day-To-Day",
-   "injury": "Upper Body",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-30T21:41Z",
-   "comment": "day-to-day",
-   "espn_player_id": "5291934"
   },
   {
    "team": "SJS",
@@ -908,9 +907,9 @@
    "position": "LW",
    "status": "Out",
    "injury": "Lower Body",
-   "return_date": "2027-01-02",
-   "updated": "2026-12-31T18:13Z",
-   "comment": "out",
+   "return_date": "2027-01-05",
+   "updated": "2027-01-01T18:54Z",
+   "comment": "Hagel (lower body) will miss Saturday's tilt against Buffalo, per Erik Erlendsson of LightningInsider.com.",
    "espn_player_id": "4065019"
   },
   {
@@ -981,13 +980,35 @@
   },
   {
    "team": "TOR",
+   "player": "Jake McCabe",
+   "position": "D",
+   "status": "Day-To-Day",
+   "injury": "Undisclosed",
+   "return_date": "2027-01-02",
+   "updated": "2027-01-01T23:05Z",
+   "comment": "day-to-day",
+   "espn_player_id": "3020803"
+  },
+  {
+   "team": "TOR",
+   "player": "Zack MacEwen",
+   "position": "C",
+   "status": "Out",
+   "injury": "Personal",
+   "return_date": "2027-01-04",
+   "updated": "2027-01-01T23:01Z",
+   "comment": "out",
+   "espn_player_id": "4063569"
+  },
+  {
+   "team": "TOR",
    "player": "Nick Paul",
    "position": "LW",
-   "status": "Day-To-Day",
+   "status": "Injured Reserve",
    "injury": "Lower Body",
-   "return_date": "2027-01-02",
-   "updated": "2026-12-31T04:10Z",
-   "comment": "Paul (lower body) won't return to Wednesday's game versus the Kings.",
+   "return_date": "2027-01-14",
+   "updated": "2027-01-01T20:26Z",
+   "comment": "Paul (lower body) is considered week-by-week, David Alter of The Hockey News reports Friday.",
    "espn_player_id": "3042111"
   },
   {
@@ -1181,12 +1202,23 @@
    "team": "VGK",
    "player": "Rasmus Andersson",
    "position": "D",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Lower Body",
    "return_date": "2027-01-02",
-   "updated": "2026-12-31T19:45Z",
-   "comment": "out",
+   "updated": "2027-01-01T18:09Z",
+   "comment": "day-to-day",
    "espn_player_id": "3904186"
+  },
+  {
+   "team": "VGK",
+   "player": "Victor Olofsson",
+   "position": "LW",
+   "status": "Day-To-Day",
+   "injury": "Undisclosed",
+   "return_date": "2027-01-02",
+   "updated": "2027-01-01T18:09Z",
+   "comment": "day-to-day",
+   "espn_player_id": "3151096"
   },
   {
    "team": "VGK",

@@ -3811,6 +3811,87 @@
       "away_score": 8,
       "home_score": 3,
       "fade_won": false
+    },
+    {
+      "date": "2027-01-02",
+      "away": "BOS",
+      "home": "CBJ",
+      "away_rest": 1,
+      "home_rest": 2,
+      "signal": "rest_edge",
+      "home_ml_avg": -142.9,
+      "home_ml_best": -140,
+      "home_book_prices": {
+        "draftkings": -142,
+        "fanatics": -145,
+        "williamhill_us": -143,
+        "betrivers": -141,
+        "fanduel": -150,
+        "lowvig": -140,
+        "betonlineag": -140,
+        "betus": -140,
+        "bovada": -145,
+        "betmgm": -145,
+        "mybookieag": -144,
+        "circasports": -140
+      },
+      "n_books": 12,
+      "price_source": "live_05:56_MT",
+      "graded": false
+    },
+    {
+      "date": "2027-01-02",
+      "away": "CHI",
+      "home": "DAL",
+      "away_rest": 1,
+      "home_rest": 2,
+      "signal": "rest_edge",
+      "home_ml_avg": -285.8,
+      "home_ml_best": -273,
+      "home_book_prices": {
+        "draftkings": -298,
+        "fanatics": -285,
+        "williamhill_us": -295,
+        "betrivers": -305,
+        "fanduel": -300,
+        "lowvig": -273,
+        "betonlineag": -273,
+        "betus": -275,
+        "bovada": -285,
+        "betmgm": -295,
+        "mybookieag": -275,
+        "circasports": -275
+      },
+      "n_books": 12,
+      "price_source": "live_05:56_MT",
+      "graded": false
+    },
+    {
+      "date": "2027-01-02",
+      "away": "NSH",
+      "home": "CAR",
+      "away_rest": 1,
+      "home_rest": 2,
+      "signal": "rest_edge",
+      "home_ml_avg": -362.1,
+      "home_ml_best": -345,
+      "home_book_prices": {
+        "draftkings": -360,
+        "fanatics": -375,
+        "williamhill_us": -360,
+        "betrivers": -345,
+        "betonlineag": -350,
+        "lowvig": -350,
+        "fanduel": -385,
+        "betus": -350,
+        "bovada": -380,
+        "betmgm": -375,
+        "circasports": -359,
+        "mybookieag": -360
+      },
+      "n_books": 12,
+      "price_source": "live_05:56_MT",
+      "graded": false
     }
   ]
 }

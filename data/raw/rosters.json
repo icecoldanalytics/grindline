@@ -3,8 +3,8 @@
  "service": "nhl",
  "endpoint": "roster/{team}/current",
  "params": {},
- "for_date": "2027-01-01",
- "fetched_at": "2027-01-01T11:56:10+00:00",
+ "for_date": "2027-01-02",
+ "fetched_at": "2027-01-02T11:56:03+00:00",
  "meta": {
   "players": 803
  },
@@ -1035,13 +1035,6 @@
     "group": "defensemen",
     "name": "Simon Nemec"
    },
-   "8481167": {
-    "first_name": "Brayden",
-    "last_name": "Pachal",
-    "position": "D",
-    "group": "defensemen",
-    "name": "Brayden Pachal"
-   },
    "8484768": {
     "first_name": "Zayne",
     "last_name": "Parekh",
@@ -1771,13 +1764,6 @@
     "group": "defensemen",
     "name": "William Wallinder"
    },
-   "8476434": {
-    "first_name": "John",
-    "last_name": "Gibson",
-    "position": "G",
-    "group": "goalies",
-    "name": "John Gibson"
-   },
    "8478470": {
     "first_name": "Samuel",
     "last_name": "Montembeault",
@@ -1919,6 +1905,13 @@
     "position": "D",
     "group": "defensemen",
     "name": "Evan Bouchard"
+   },
+   "8477384": {
+    "first_name": "Joshua",
+    "last_name": "Brown",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Joshua Brown"
    },
    "8475218": {
     "first_name": "Mattias",
@@ -3068,6 +3061,13 @@
     "group": "forwards",
     "name": "Quinn Finley"
    },
+   "8480853": {
+    "first_name": "Liam",
+    "last_name": "Foudy",
+    "position": "C",
+    "group": "forwards",
+    "name": "Liam Foudy"
+   },
    "8482476": {
     "first_name": "Emil",
     "last_name": "Heineman",
@@ -3137,6 +3137,13 @@
     "position": "D",
     "group": "defensemen",
     "name": "Tony DeAngelo"
+   },
+   "8483448": {
+    "first_name": "Isaiah",
+    "last_name": "George",
+    "position": "D",
+    "group": "defensemen",
+    "name": "Isaiah George"
    },
    "8477018": {
     "first_name": "Ben",
@@ -4263,13 +4270,6 @@
     "group": "goalies",
     "name": "Yaroslav Askarov"
    },
-   "8477480": {
-    "first_name": "Eric",
-    "last_name": "Comrie",
-    "position": "G",
-    "group": "goalies",
-    "name": "Eric Comrie"
-   },
    "8477968": {
     "first_name": "Alex",
     "last_name": "Nedeljkovic",
@@ -4526,13 +4526,6 @@
     "group": "forwards",
     "name": "Sam O'Reilly"
    },
-   "8481592": {
-    "first_name": "Jakob",
-    "last_name": "Pelletier",
-    "position": "L",
-    "group": "forwards",
-    "name": "Jakob Pelletier"
-   },
    "8478010": {
     "first_name": "Brayden",
     "last_name": "Point",
@@ -4695,6 +4688,13 @@
     "position": "L",
     "group": "forwards",
     "name": "Nick Paul"
+   },
+   "8482691": {
+    "first_name": "Aatu",
+    "last_name": "Räty",
+    "position": "C",
+    "group": "forwards",
+    "name": "Aatu Räty"
    },
    "8478458": {
     "first_name": "Jack",
